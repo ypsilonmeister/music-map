@@ -10,3 +10,76 @@ COUNTERPOINT,WELL_TEMPERED_CLAVIER,実現,曲集のフーガは対位法の実�
 WELL_TEMPERAMENT,WELL_TEMPERED_CLAVIER,実現,全調で演奏できる調律の整備が、全24調の曲集を可能にした直接の土台。,seed,1722,推定,Workable all-key tuning is the direct ground for a collection in all 24 keys.
 BACH,WELL_TEMPERED_CLAVIER,制作,バッハ作曲。,seed,1722,確定,Composed by Bach.
 WELL_TEMPERED_CLAVIER,BAROQUE_MUSIC,帰属,バロック音楽を代表する作品。,seed,1722,確定,A representative work of Baroque music.
+RHYTHM,SYNCOPATION_SWING,可能にした,拍の周期構造（リズム）の存在が、あえて拍をずらして推進力を生むシンコペーションとスウィングを可能にした。,W-403,1899,推定,Regular rhythmic pulse made possible syncopation and swing by displacing accents against the beat.
+MELODY,BLUE_NOTE_SCALE,可能にした,音高の連なり（旋律）の微妙な揺らぎと抑揚の実践が、ブルーノート音階の体系化を可能にした。,W-403,1900,推定,Expressive pitch inflection within melodic practice enabled the codification of the blue note scale.
+SYNCOPATION_SWING,RAGTIME,可能にした,右手のシンコペーションと左手の定拍の対比が、ラグタイム様式の核となる構造を可能にした。,W-403,1899,確定,Right-hand syncopation against a steady bass enabled the defining structure of ragtime.
+SCOTT_JOPLIN,RAGTIME,確立,ジョプリンが洗練された形式と出版楽譜によってクラシック・ラグタイム様式を確立した。,W-403,1899,確定,Scott Joplin established classic ragtime through his formal compositions and published sheet music.
+SCOTT_JOPLIN,MAPLE_LEAF_RAG,制作,ジョプリンが1899年に『メープル・リーフ・ラグ』を作曲・出版した。,W-403,1899,確定,"Scott Joplin composed and published ""Maple Leaf Rag"" in 1899."
+SYNCOPATION_SWING,MAPLE_LEAF_RAG,実現,明快なシンコペーションの主題が『メープル・リーフ・ラグ』の楽曲構造として実現した。,W-403,1899,確定,"Crisp syncopated figures were realized in the structure of ""Maple Leaf Rag."""
+MAPLE_LEAF_RAG,RAGTIME,帰属,『メープル・リーフ・ラグ』はラグタイム様式を代表する規範的作品である。,W-403,1899,確定,"""Maple Leaf Rag"" is the canonical defining work of ragtime."
+BLUE_NOTE_SCALE,BLUES,可能にした,3度・5度・7度を低く揺らすブルーノート音階が、ブルース様式の独特の響きと感情表現を可能にした。,W-403,1900,推定,The blue note scale enabled the characteristic harmonic color and vocal expressiveness of blues.
+RAGTIME,JAZZ,系譜,ラグタイムのシンコペーションと編成が、即興演奏を取り込んだ初期ジャズへと継承された。,W-403,1917,推定,Ragtime's syncopated rhythms and ensembles fed directly into the formation of early jazz.
+BLUES,JAZZ,系譜,ブルースの12小節形式とブルーノート表現が、ジャズの和声と即興の土台として継承された。,W-403,1917,推定,The 12-bar blues form and blue-note phrasing became foundational lineages within jazz.
+SYNCOPATION_SWING,JAZZ,可能にした,拍を跳ねさせるスウィングのリズム感が、ジャズ特有のグルーヴと即興表現を可能にした。,W-403,1917,推定,Swing phrasing and syncopation enabled the rhythmic momentum central to jazz.
+DRUM_KIT,JAZZ,可能にした,1人の奏者が全身で複合リズムを刻むドラムセットの発明が、少人数コンボからビッグバンドまでのジャズ演奏を可能にした。,W-403,1917,推定,The unified drum kit allowed a single percussionist to drive jazz rhythm sections.
+KING_OLIVER,LOUIS_ARMSTRONG,師弟,アームストロングはニューオーリンズおよびシカゴでキング・オリヴァーに師事し、バンドの後継者として引き立てられた。,W-403,1918,確定,Louis Armstrong was directly mentored by King Oliver in New Orleans and Chicago.
+LOUIS_ARMSTRONG,WEST_END_BLUES,制作,アームストロングが1928年にキング・オリヴァー作曲の『ウェスト・エンド・ブルース』を歴史的ソロ名演として録音した。,W-403,1928,確定,"Louis Armstrong recorded his landmark 1928 solo performance of ""West End Blues."""
+BLUE_NOTE_SCALE,WEST_END_BLUES,実現,ブルーノートを駆使したトランペットの即興とスキャットが『ウェスト・エンド・ブルース』の名演を実現した。,W-403,1928,確定,"Expressive blue-note phrasing realized the dramatic solo arc of ""West End Blues."""
+WEST_END_BLUES,JAZZ,帰属,『ウェスト・エンド・ブルース』（1928年録音）は初期ジャズから個人即興時代への転換を象徴する代表作である。,W-403,1928,確定,"The 1928 recording of ""West End Blues"" is a landmark work of classic jazz."
+JAZZ,BEBOP,系譜,スウィング期のジャズから、より高度な和声と高速な個人即興を追求する近代ジャズ様式としてビバップが展開した。,W-403,1945,確定,"Bebop evolved out of swing-era jazz into a faster, harmonically intricate modernist style."
+HARMONY,BEBOP,可能にした,拡張されたコード進行とテンション和音（ハーモニーの深化）が、ビバップ特有の緻密な即興フレーズを可能にした。,W-403,1945,推定,Expanded harmonic substitutions and upper-structure chords enabled bebop's intricate improvisations.
+CHARLIE_PARKER,BEBOP,確立,チャーリー・パーカーが高速かつ革新的な和声的即興によってビバップ様式を確立した。,W-403,1945,確定,Charlie Parker established the harmonic and rhythmic language of bebop.
+CHARLIE_PARKER,KO_KO,制作,チャーリー・パーカーが1945年11月に『コ・コ』を録音・発表した。,W-403,1945,確定,"Charlie Parker recorded and released ""Ko-Ko"" in November 1945."
+KO_KO,BEBOP,帰属,『コ・コ』はビバップ様式の完成を示す歴史的代表録音である。,W-403,1945,確定,"""Ko-Ko"" is a defining masterwork of bebop."
+MILES_DAVIS,MODAL_JAZZ,確立,マイルス・デイヴィスが旋法に基づく即興アプローチを体系化し、モード・ジャズ様式を確立した。,W-403,1959,確定,Miles Davis established modal jazz through scale-based improvisation.
+MILES_DAVIS,KIND_OF_BLUE,制作,マイルス・デイヴィスが1959年にアルバム『カインド・オブ・ブルー』を制作・発表した。,W-403,1959,確定,"Miles Davis recorded and released the album ""Kind of Blue"" in 1959."
+KIND_OF_BLUE,MODAL_JAZZ,帰属,『カインド・オブ・ブルー』はモード・ジャズを象徴する最も代表的な作品である。,W-403,1959,確定,"""Kind of Blue"" is the quintessential exemplar of modal jazz."
+RHYTHM,FUNK,可能にした,1拍目を強調する強固な反復リズム（オン・ザ・ワン）が、和声よりグルーヴを主役にするファンク様式を可能にした。,W-403,1965,確定,"Intense rhythmic emphasis on the first beat (""on the one"") made funk's groove-first style possible."
+BLUES,FUNK,系譜,ブルースとR&Bの系譜から、リズムとシンコペーションを極限まで前面に出した様式としてファンクが派生した。,W-403,1965,推定,Funk evolved from the blues and R&B lineage by foregrounding syncopated rhythmic grooves.
+JAMES_BROWN,FUNK,確立,ジェームス・ブラウンが1960年代半ばのリズム革命によってファンク様式を確立した。,W-403,1965,確定,James Brown established funk through his mid-1960s rhythmic innovations.
+JAMES_BROWN,PAPAS_GOT_A_BRAND_NEW_BAG,制作,ジェームス・ブラウンが1965年に『パパズ・ゴット・ア・ブランド・ニュー・バッグ』を作曲・録音した。,W-403,1965,確定,"James Brown wrote and recorded ""Papa's Got a Brand New Bag"" in 1965."
+DRUM_KIT,PAPAS_GOT_A_BRAND_NEW_BAG,実現,ドラムセットによるタイトな1拍目強調とシンコペーションのビートが同曲のファンク・グルーヴを実現した。,W-403,1965,確定,Tight syncopated drum-kit accents realized the pioneering funk groove of the track.
+PAPAS_GOT_A_BRAND_NEW_BAG,FUNK,帰属,『パパズ・ゴット・ア・ブランド・ニュー・バッグ』はファンク誕生を告げた代表作である。,W-403,1965,確定,"""Papa's Got a Brand New Bag"" is the foundational track of funk."
+FUNK,HIP_HOP,系譜,ファンクのドラム・ブレイクを反復・再構築するDJ文化から、ヒップホップ様式が直接継承・誕生した。,W-403,1973,確定,Hip hop grew directly out of looping and repurposing funk drum breaks in Bronx block parties.
+DJ_KOOL_HERC,BREAKBEAT,発明,DJクール・ハークが1973年に2台のターンテーブルでドラム・ブレイクを繋ぐブレイクビーツ奏法を発明した。,W-403,1973,確定,DJ Kool Herc invented the two-turntable breakbeat loop technique in 1973.
+DJ_KOOL_HERC,HIP_HOP,確立,DJクール・ハークがブロンクスのブロックパーティでブレイクビーツとMC文化を結び、ヒップホップ様式を確立した。,W-403,1973,確定,DJ Kool Herc established hip hop at his 1973 Bronx block parties.
+BREAKBEAT,HIP_HOP,可能にした,間奏のドラム・ブレイクを無限に引き延ばすブレイクビーツ奏法が、その上でラップを乗せるヒップホップ様式を可能にした。,W-403,1973,確定,Extending drum breaks continuously via breakbeat technique made hip hop's rhythmic vocal style possible.
+IKUTARO_KAKEHASHI,TR_808,発明,梯郁太郎がローランドでの開発を指揮し、1980年にリズムマシン TR-808 を生み出した。,W-403,1980,確定,Ikutaro Kakehashi led Roland's development of the TR-808 drum machine in 1980.
+IKUTARO_KAKEHASHI,MIDI_STANDARD,発明,梯郁太郎がデイヴ・スミスらと協調し、電子楽器の共通規格 MIDI を1983年に策定・実現した。,W-403,1983,確定,Ikutaro Kakehashi co-developed and championed the universal MIDI standard in 1983.
+DAVE_SMITH,MIDI_STANDARD,発明,デイヴ・スミスが1981年にUSIFを提案し、梯郁太郎らと共に1983年のMIDI規格を設計・発明した。,W-403,1983,確定,Dave Smith architected and co-invented the MIDI standard finalized in 1983.
+TR_808,PLANET_ROCK,実現,TR-808の深いアナログ・キックと電子カウベルのビートが『プラネット・ロック』のサウンドを実現した。,W-403,1982,確定,"The Roland TR-808's booming kick and electronic percussion realized the sound of ""Planet Rock."""
+TR_808,ELECTRO_TECHNO,可能にした,自由にリズムを打ち込めるTR-808の登場が、機械ビートを主役にするエレクトロ／テクノ様式を可能にした。,W-403,1982,推定,The programmable Roland TR-808 enabled the machine-driven grooves of electro and techno.
+MIDI_STANDARD,ELECTRO_TECHNO,可能にした,異なるメーカーのシンセサイザーやドラムマシンを精密に同期させるMIDI規格が、エレクトロ／テクノと現代電子音楽の制作環境を可能にした。,W-403,1983,確定,Synchronizing diverse synthesizers and drum machines via MIDI made modern electronic dance production possible.
+PLANET_ROCK,ELECTRO_TECHNO,帰属,『プラネット・ロック』はヒップホップと電子ビートを融合しエレクトロ様式を決定づけた代表作である。,W-403,1982,確定,"""Planet Rock"" is the defining track of early electro music."
+MENSURAL_NOTATION,RHYTHM,可能にした,音符の形で長さを表せるようになり、リズムを正確に書き留め再現できるようになった。,W-404,1280,推定,"Once note shapes could express duration, rhythm could be written down and reproduced precisely."
+MENSURAL_NOTATION,ARS_NOVA,可能にした,細かい音価の記譜が、アルス・ノーヴァの多様なリズムの前提になった。,W-404,1322,推定,Notation of finer note values was the precondition for the varied rhythms of the Ars nova.
+PHILIPPE_DE_VITRY,ARS_NOVA,確立,様式名は彼に帰される論考『アルス・ノーヴァ』に由来する。,W-404,1322,推定,The style is named after the treatise Ars nova attributed to him.
+FRESCOBALDI,FROBERGER,師弟,フローベルガーは1637年頃からローマでフレスコバルディに学んだ記録がある。,W-404,1637,推定,Froberger is recorded as studying with Frescobaldi in Rome from about 1637.
+FROBERGER,DANCE_SUITE,確立,鍵盤組曲の舞曲の並びを定着させた人物とされる。,W-404,1650,推定,He is credited with fixing the sequence of dances in the keyboard suite.
+RHYTHM,DANCE_SUITE,可能にした,舞曲ごとの拍子と速さの型が、組曲の楽章の単位になった。,W-404,1650,推定,The metre-and-tempo pattern of each dance became the unit of a suite's movements.
+BACH,BACH_CELLO_SUITES,制作,バッハ作曲。,W-404,1720,推定,Composed by Bach.
+BACH_CELLO_SUITES,DANCE_SUITE,帰属,前奏曲と舞曲（アルマンド・クーラント・サラバンド・ジーグ等）で構成される組曲。,W-404,1720,推定,"Suites made of a prelude and dances (allemande, courante, sarabande, gigue, etc.)."
+BACH_CELLO_SUITES,BAROQUE_MUSIC,帰属,バロック期の代表的な器楽作品。,W-404,1720,推定,A representative instrumental work of the Baroque.
+METRONOME,RHYTHM,可能にした,テンポを1分あたりの拍数で指定・共有できるようになった。,W-404,1815,確定,Tempo could be specified and shared as beats per minute.
+JAZZ,SWING_ERA,系譜,ジャズの大編成化としてスウィングが成立した。,W-404,1935,推定,Swing arose as jazz moved to the big band.
+SWING_ERA,BEBOP,系譜,スウィングの楽団出身の奏者たちが小編成のビバップを生んだ。,W-404,1942,推定,Players from swing bands created small-group bebop.
+GILLESPIE,BEBOP,確立,ビバップの創始者のひとりとされる。,W-404,1942,推定,Regarded as one of the founders of bebop.
+RIMSKY_KORSAKOV,STRAVINSKY,師弟,ストラヴィンスキーは1902年頃からリムスキー＝コルサコフに個人的に師事した。,W-404,1902,推定,Stravinsky studied privately with Rimsky-Korsakov from about 1902.
+STRAVINSKY,RITE_OF_SPRING,制作,ストラヴィンスキー作曲。,W-404,1913,確定,Composed by Stravinsky.
+RHYTHM,RITE_OF_SPRING,実現,小節ごとに変わる拍子と不規則なアクセントで、リズムが作品の主役として実現した。,W-404,1913,確定,"With metre changing bar by bar and irregular accents, rhythm is realised as the protagonist of the work."
+CR_78,RHYTHM,可能にした,ユーザーによる反復パターンの保存・再生を可能にした。,W-405,1978,確定,Enabled storage and playback of user-programmed rhythmic patterns.
+LM_1,RHYTHM,可能にした,録音した打楽器音を機械的なタイミングで組み立てられる。,W-405,1980,確定,Enabled programmed rhythmic arrangements of sampled drums.
+TR_808,RHYTHM,可能にした,合成打楽器音による任意の反復パターンを作成できる。,W-405,1980,確定,Enabled programmable repeating patterns of synthesized percussion.
+TR_606,RHYTHM,可能にした,小型機器で打ち込みリズムを制作可能にした。,W-405,1981,確定,Enabled compact programmable rhythm production.
+TB_303,MELODY,可能にした,音高系列をプログラムし反復するベースライン制作を可能にした。,W-405,1981,確定,Enabled programming and repetition of pitched bass lines.
+LINN_DRUM,RHYTHM,可能にした,サンプル音源によるドラムパターンのプログラムを実用化した機種。,W-405,1982,確定,Provided practical programming of sampled drum patterns.
+TR_909,RHYTHM,可能にした,合成音とサンプルの組合せでリズムをプログラムできる。,W-405,1983,確定,Enabled programmed patterns mixing synthesized and sampled drums.
+MIDI_STANDARD,RHYTHM,可能にした,Timing Clockにより対応機器のテンポ同期を標準化した。,W-405,1983,確定,Standardized tempo synchronization of compatible devices using Timing Clock.
+MPC_60,RHYTHM,可能にした,サンプルとシーケンスを同一機器で組み合わせる制作ができる。,W-405,1988,確定,Enabled combined sample-based and sequenced rhythmic production.
+CR_78,IN_THE_AIR_TONIGHT,実現,当該録音でCR-78が使用された。,W-405,1981,確定,The CR-78 was used on this recording.
+TB_303,ACID_TRACKS,実現,PhutureがTB-303の操作を楽曲の中心にした。,W-405,1987,確定,Phuture made TB-303 manipulation central to the recording.
+ACID_TRACKS,ACID_HOUSE,帰属,初期の代表的アシッド・ハウス盤として位置づけられる。,W-405,1987,確定,Recognized as an early defining acid house recording.
+HOUSE_MUSIC,ACID_HOUSE,系譜,シカゴのハウス内部から分化した下位様式。,W-405,1985,推定,A substyle emerging within Chicago house.
+TR_909,HOUSE_MUSIC,可能にした,1980年代中盤以降のハウス制作で広く採用されたリズム音源。起源ではなく発展の基盤。,W-405,1985,推定,"Widely adopted in house production from the mid-1980s; an enabling tool, not the origin."
+TR_909,DETROIT_TECHNO,可能にした,デトロイトの制作者が採用した音源で、成立後の制作を支えた。,W-405,1985,推定,Adopted by Detroit producers as a tool supporting the developing style.
+TB_303,ACID_HOUSE,可能にした,その特徴的なフィルター操作が様式の核となる音響を実現した。,W-405,1985,推定,Its filter manipulation enabled the distinctive sound of acid house.

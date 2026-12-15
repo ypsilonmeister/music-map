@@ -1,0 +1,65 @@
+﻿W-405｜リズムをプログラムする技術
+第1ラウンド／なぎ テーマ：1978–1988年の電子リズム制作
+統合担当向け。TSVはタブ区切り（各行一レコード）、型は日本語名の末尾に明記。参照番号は⑤に対応。機器は技法ノードとして扱う。年は技法の商用発売・公開実用化、作品の発表、様式の概略開始。リズムを生み出したという意味ではなく、新しいリズム制作の実践を可能にしたという意味で要素へ接続する。
+設計正本：https://github.com/ypsilonmeister/music-map/blob/main/DESIGN.md
+統合規律：https://github.com/ypsilonmeister/music-map/blob/main/RECONCILIATION.md
+① 新規ノード一覧（15件・TSV）
+id        日本語名        name_en        分野        年        年確度        説明        desc_en
+CR_78        CR-78（技法）        Roland CR-78        電子音楽        1978        確定        パターンの作成・保存を可能にしたプログラム式リズムマシン。[1]        Programmable rhythm machine with user pattern storage. [1]
+LM_1        LM-1（技法）        Linn LM-1        電子音楽        1980        確定        デジタル録音したドラム音を使う商用リズムマシン。発売年を採用。[2][3]        Commercial drum machine using digitally recorded drum sounds; year of release. [2][3]
+TR_808        TR-808（技法）        Roland TR-808        電子音楽        1980        確定        アナログ合成音をパターンとして打ち込むリズムマシン。[4]        Rhythm machine for programming patterns of synthesized percussion. [4]
+TR_606        TR-606（技法）        Roland TR-606        電子音楽        1981        確定        小型のプログラム式リズムマシン。TB-303と組み合わせて使える。[5]        Compact programmable drum machine designed to accompany the TB-303. [5]
+TB_303        TB-303（技法）        Roland TB-303        電子音楽        1981        確定        音高とアクセントなどを順次指定するベースシーケンサー付き合成楽器。[6]        Bass synthesizer with a sequencer for pitch and articulation. [6]
+LINN_DRUM        LinnDrum（技法）        LinnDrum        電子音楽        1982        確定        LM-1に続くサンプル音源式ドラムマシン。[2]        Sample-based drum machine following the LM-1. [2]
+TR_909        TR-909（技法）        Roland TR-909        電子音楽        1983        確定        合成音とデジタル録音音を併用し、MIDIに対応したリズムマシン。[4][7]        Drum machine combining synthesized and sampled sounds with MIDI support. [4][7]
+MIDI_1        MIDI 1.0（技法）        MIDI 1.0        電子音楽        1983        確定        電子楽器間で演奏情報を交換する規格。公開実演・初期仕様の年。[8]        Instrument-control communication standard, publicly demonstrated in 1983. [8]
+MPC_60        MPC60（技法）        Akai MPC60        電子音楽        1988        確定        サンプリングとMIDIシーケンスを一体化した制作機器。[2]        Production instrument integrating sampling and MIDI sequencing. [2]
+HOUSE_MUSIC        ハウス（様式）        House music        電子音楽        1980        推定        1980年代初頭のシカゴのクラブ文化に育ったダンス音楽。年は時期の代理値。[9]        Dance music emerging from early-1980s Chicago club culture; approximate onset. [9]
+DETROIT_TECHNO        デトロイト・テクノ（様式）        Detroit techno        電子音楽        1983        推定        1980年代前半のデトロイトで形成された電子ダンス音楽。境界年は固定しない。[9]        Electronic dance music forming in early-1980s Detroit; approximate onset. [9]
+ACID_HOUSE        アシッド・ハウス（様式）        Acid house        電子音楽        1985        推定        シカゴでTB-303の音色操作を中心に成立。1987年の代表盤以前の制作時期を採用。[10]        Chicago house substyle centred on TB-303 manipulation; anchored to pre-release development around 1985. [10]
+IN_THE_AIR_TONIGHT        In the Air Tonight（作品）        In the Air Tonight        ポップス        1981        確定        フィル・コリンズの曲。機械的な脈動と生ドラムの対比が顕著。[1]        Phil Collins recording contrasting a machine pulse with live drums. [1]
+PLANET_ROCK        Planet Rock（作品）        Planet Rock        ポップス        1982        確定        Afrika Bambaataa and the Soulsonic Forceの録音。TR-808を使った転換点。[11]        Landmark recording by Afrika Bambaataa and the Soulsonic Force featuring the TR-808. [11]
+ACID_TRACKS        Acid Tracks（作品）        Acid Tracks        電子音楽        1987        確定        Phutureのシングル。TB-303の音色変化を中心とする代表作。発売年を採用。[10]        Phuture single built around changing TB-303 timbres; release year. [10]
+② 新規エッジ一覧（17件・TSV）
+始点        終点        種別        根拠        basis_en        関係年        年確度
+CR_78        RHYTHM        可能にした        ユーザーによる反復パターンの保存・再生を可能にした。[1]        Enabled storage and playback of user-programmed rhythmic patterns. [1]        1978        確定
+LM_1        RHYTHM        可能にした        録音した打楽器音を機械的なタイミングで組み立てられる。[2][3]        Enabled programmed rhythmic arrangements of sampled drums. [2][3]        1980        確定
+TR_808        RHYTHM        可能にした        合成打楽器音による任意の反復パターンを作成できる。[4]        Enabled programmable repeating patterns of synthesized percussion. [4]        1980        確定
+TR_606        RHYTHM        可能にした        小型機器で打ち込みリズムを制作可能にした。[5]        Enabled compact programmable rhythm production. [5]        1981        確定
+LINN_DRUM        RHYTHM        可能にした        サンプル音源によるドラムパターンのプログラムを実用化した機種。[2]        Provided practical programming of sampled drum patterns. [2]        1982        確定
+TR_909        RHYTHM        可能にした        合成音とサンプルの組合せでリズムをプログラムできる。[4][7]        Enabled programmed patterns mixing synthesized and sampled drums. [4][7]        1983        確定
+MIDI_1        RHYTHM        可能にした        Timing Clockにより対応機器のテンポ同期を標準化した。[8][12]        Standardized tempo synchronization of compatible devices using Timing Clock. [8][12]        1983        確定
+MPC_60        RHYTHM        可能にした        サンプルとシーケンスを同一機器で組み合わせる制作ができる。[2]        Enabled combined sample-based and sequenced rhythmic production. [2]        1988        確定
+TB_303        MELODY        可能にした        音高系列をプログラムし反復するベースライン制作を可能にした。[6]        Enabled programming and repetition of pitched bass lines. [6]        1981        確定
+CR_78        IN_THE_AIR_TONIGHT        実現        当該録音でCR-78が使用された。[1]        The CR-78 was used on this recording. [1]        1981        確定
+TR_808        PLANET_ROCK        実現        制作にTR-808を使用したことが資料で確認できる。[11]        Documented use of the TR-808 in the production. [11]        1982        確定
+TB_303        ACID_TRACKS        実現        PhutureがTB-303の操作を楽曲の中心にした。[10]        Phuture made TB-303 manipulation central to the recording. [10]        1987        確定
+ACID_TRACKS        ACID_HOUSE        帰属        初期の代表的アシッド・ハウス盤として位置づけられる。[10]        Recognized as an early defining acid house recording. [10]        1987        確定
+HOUSE_MUSIC        ACID_HOUSE        系譜        シカゴのハウス内部から分化した下位様式。[10]        A substyle emerging within Chicago house. [10]        1985        推定
+TR_909        HOUSE_MUSIC        可能にした        1980年代中盤以降のハウス制作で広く採用されたリズム音源。起源ではなく発展の基盤。[4][7]        Widely adopted in house production from the mid-1980s; an enabling tool, not the origin. [4][7]        1985        推定
+TR_909        DETROIT_TECHNO        可能にした        デトロイトの制作者が採用した音源で、成立後の制作を支えた。[7]        Adopted by Detroit producers as a tool supporting the developing style. [7]        1985        推定
+TB_303        ACID_HOUSE        可能にした        その特徴的なフィルター操作が様式の核となる音響を実現した。[10]        Its filter manipulation enabled the distinctive sound of acid house. [10]        1985        推定
+③ エポック候補
+1980年／TR-808・LM-1：打楽器の時間配置を機械に記述し、合成音と録音音の異なる制作方法が商用化された。1983年／MIDI 1.0：複数機器の演奏とテンポを同期する共通規格が公開実用化。1987年／Acid Tracks：ベース伴奏用機器の音色操作が様式の中心に転化した。いずれも地図上の節目候補であり最初のリズムや電子音楽の発明とはしない。
+④ 保留・見送り
+・CR-78→TR-808、LM-1→LinnDrum→MPC60：製品の発展だが技法→技法の継承エッジは未定義のため見送る。
+・TR-808→TR-909：後継機種という関係も同じ理由で保留。
+・TR-808→ヒップホップ：ヒップホップは発売前に成立しており、起源と混同しないため今回は特定作品への実現だけを採用。
+・Planet Rock→他の楽曲：影響、引用、サンプリングの関係は許可8種では表現しない。
+・人物やグループのノードは今回は追加しない。グループ結成年を人物生年に代用しない。
+・様式の年は概略開始の代理値であり、単一の発明日を意味しない。ハウスからテクノへの単純な系譜も保留。
+⑤ 根拠資料
+[1] Roland, CR-78: The Whole Story — https://articles.roland.com/cr-78-the-whole-story/
+[2] Roger Linn Design, Museum — https://www.rogerlinndesign.com/about/about-museum
+[3] Computer History Museum, Computer Graphics, Music and Art — https://www.computerhistory.org/revolution/computer-graphics-music-and-art/15/224
+[4] Roland, TR-808 / TR-909 の製品史 — https://www.roland.com/jp/news/0789/
+[5] Roland, TR-606 — https://www.roland.com/global/products/rc_tr-606/
+[6] Roland, 50th Anniversary 1980s — https://www.roland.com/au/roland-50th-anniversary/1980s/
+[7] Roland, The TR-909 Story — https://www.roland.com/jp/promos/roland_tr-909/
+[8] MIDI Association, MIDI History Chapter 6 — https://midi.org/midi-history-chapter-6-midi-begins-1981-1983
+[9] Denise Dalphond, Detroit House and Techno, Oxford Handbook of Electronic Dance Music (2025), abstract — https://doi.org/10.1093/oxfordhb/9780190093723.013.2
+[10] Roland, 303 Day（発売と先行制作） — https://www.roland.com/jp/promos/303day/ ; Sound Behind the Song: Acid Tracks — https://articles.roland.com/acid-tracks-by-phuture/
+[11] Smithsonian Magazine, The TR-808 Drum Machine Changed the Sound of Pop Music Forever — https://www.smithsonianmag.com/arts-culture/history-tr-808-drum-machine-180975205/
+[12] MIDI Association, About MIDI Part 3: MIDI Messages — https://midi.org/about-midi-part-3midi-messages
+⑥ 統合前検証
+正本 nodes_merged.csv（blob 6fadfab5054c304121337b2843790a4bfc9a9f63）15件、edges_merged.csv（blob a3449ffb37a76a0a9fd912e18a5af3ee231eb3b8）11件と照合。新規15 IDの重複なし、全17エッジの端点・種別・型・年確度・複合キー・孤立ノードを機械検証：エラー0。要素接続先はRHYTHMとMELODY。作品・技法の年は公表年に統一し、様式及び発展関係の年代は推定とした。資料にはメーカーの回顧記事が多く、ジャンル開始年や普及の因果を厳密な単年事実としない。統合時に他担当の追加分と再照合が必要。リポジトリは変更していない。

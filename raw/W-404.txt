@@ -1,0 +1,488 @@
+﻿W-404 音楽の関連地図 第1ラウンド（かなめ）
+テーマ：リズムの枝。シードで未接続だった RHYTHM を、①リズムを書く（定量記譜・アルス・ノーヴァ）②リズムで組む（舞曲組曲）③リズムを測る（メトロノーム）④リズムを外す・揺らす（ラグタイム→ジャズ→ビバップ）⑤リズムで壊す（春の祭典）⑥リズムを切り出す（ブレイクビーツ・TR-808→ヒップホップ）の6本でつなぐ。
+既存IDは music-map の nodes_merged.csv（2026-12-15 時点、シード15）で確認。新規ノード27・新規エッジ30・保留/見送り10。年は記憶と通説によるもので一次文献は未照合。不確かなものは年確度「推定」とした。
+① 新規ノード一覧（27）
+id
+	日本語名
+	name_en
+	分野
+	年
+	年確度
+	説明
+	desc_en
+	MENSURAL_NOTATION
+	定量記譜法（技法）
+	Mensural notation
+	理論
+	1280
+	推定
+	音符の形で長さの比を表す記譜法。ケルンのフランコの論考（1280年頃）で体系化され、リズムが初めて正確に書き留められるようになった。
+	Notation in which note shapes express ratios of duration. Systematised in Franco of Cologne's treatise (c. 1280), it let rhythm be written down precisely for the first time.
+	PHILIPPE_DE_VITRY
+	フィリップ・ド・ヴィトリ（人物）
+	Philippe de Vitry
+	理論
+	1291
+	推定
+	フランスの作曲家・理論家。論考『アルス・ノーヴァ』に名を残し、2分割のリズムを3分割と対等に扱った。
+	French composer and theorist whose name is tied to the treatise Ars nova; he treated duple division of time as equal to triple.
+	ARS_NOVA
+	アルス・ノーヴァ（様式）
+	Ars nova
+	クラシック
+	1322
+	推定
+	14世紀フランスの「新しい技法」。細かく多様なリズムとイソリズムが特徴。
+	The "new art" of 14th-century France, marked by finer, more varied rhythms and isorhythm.
+	FRESCOBALDI
+	ジローラモ・フレスコバルディ（人物）
+	Girolamo Frescobaldi
+	クラシック
+	1583
+	確定
+	ローマで活躍した鍵盤音楽の大家。テンポを曲想に応じて揺らす奏法を序文で説いた。
+	Master of keyboard music in Rome, whose prefaces describe flexible tempo according to the character of the music.
+	FROBERGER
+	ヨハン・ヤーコプ・フローベルガー（人物）
+	Johann Jakob Froberger
+	クラシック
+	1616
+	確定
+	ドイツの鍵盤奏者・作曲家。アルマンド・クーラント・サラバンド（後にジーグ）の組曲の型を定着させた。
+	German keyboard composer who established the suite pattern of allemande, courante and sarabande (later with gigue).
+	DANCE_SUITE
+	舞曲組曲（様式）
+	Dance suite
+	クラシック
+	1650
+	推定
+	拍子と速さの違う舞曲を並べてひとまとまりにする形式。リズムの型そのものが楽章の単位になる。
+	A form that strings together dances of different metre and tempo; the rhythmic pattern itself becomes the unit of a movement.
+	BACH_CELLO_SUITES
+	無伴奏チェロ組曲（作品）
+	Cello Suites
+	クラシック
+	1720
+	推定
+	バッハの6曲の組曲。1本の弦楽器で舞曲のリズムと隠れた和声を描き分ける。
+	Bach's six suites, in which a single string instrument carries both dance rhythm and implied harmony.
+	METRONOME
+	メトロノーム（技法）
+	Metronome
+	理論
+	1815
+	確定
+	一定の拍を刻む機械。1815年にメルツェルが特許を得た。テンポを数値で指定できるようになった。
+	A device that ticks a steady beat, patented by Maelzel in 1815. Tempo could now be specified as a number.
+	RAGTIME
+	ラグタイム（様式）
+	Ragtime
+	ジャズ
+	1897
+	推定
+	左手の規則的な拍に、右手のシンコペーションを重ねるピアノ音楽。最初の出版ラグは1897年。
+	Piano music layering right-hand syncopation over a steady left-hand beat; the first published rags date from 1897.
+	MAPLE_LEAF_RAG
+	メイプル・リーフ・ラグ（作品）
+	Maple Leaf Rag
+	ジャズ
+	1899
+	確定
+	スコット・ジョプリンの出版作品。ラグタイムを全米に広めた1曲。
+	Scott Joplin's published rag that spread ragtime across the United States.
+	BLUES
+	ブルース（様式）
+	Blues
+	ジャズ
+	1900
+	推定
+	アメリカ南部のアフリカ系の人々の歌から生まれた様式。12小節の形とブルー・ノートが特徴。
+	A style born from the songs of African Americans in the US South, marked by the 12-bar form and blue notes.
+	JAZZ
+	ジャズ（様式）
+	Jazz
+	ジャズ
+	1910
+	推定
+	ニューオーリンズで生まれた、即興とスウィングするリズムを核にした様式。最初の録音は1917年。
+	A style born in New Orleans with improvisation and swinging rhythm at its core; first recorded in 1917.
+	ARMSTRONG
+	ルイ・アームストロング（人物）
+	Louis Armstrong
+	ジャズ
+	1901
+	確定
+	トランペット奏者・歌手。ソロの即興とスウィングの感覚をジャズの中心に据えた。
+	Trumpeter and singer who put solo improvisation and swing feel at the centre of jazz.
+	WEST_END_BLUES
+	ウェスト・エンド・ブルース（作品）
+	West End Blues
+	ジャズ
+	1928
+	確定
+	アームストロングの1928年の録音。冒頭の無伴奏カデンツァはジャズのソロの転換点とされる。
+	Armstrong's 1928 recording; its unaccompanied opening cadenza is regarded as a turning point for the jazz solo.
+	SWING_ERA
+	スウィング（様式）
+	Swing
+	ジャズ
+	1935
+	推定
+	ビッグバンドが踊るためのジャズを演奏した時代の様式。1935年のグッドマン楽団の成功が始まりとされる。
+	The big-band dance jazz of its era; Benny Goodman's 1935 success is taken as its start.
+	BEBOP
+	ビバップ（様式）
+	Bebop
+	ジャズ
+	1942
+	推定
+	速いテンポと複雑な和声、細かく前後にずれるアクセントで、踊る音楽から聴く音楽へ移ったジャズ。
+	Jazz of fast tempi, complex harmony and shifting accents, moving from music for dancing to music for listening.
+	PARKER
+	チャーリー・パーカー（人物）
+	Charlie Parker
+	ジャズ
+	1920
+	確定
+	アルト・サックス奏者。ビバップの創始者のひとり。
+	Alto saxophonist, one of the founders of bebop.
+	GILLESPIE
+	ディジー・ガレスピー（人物）
+	Dizzy Gillespie
+	ジャズ
+	1917
+	確定
+	トランペット奏者。パーカーとともにビバップを形づくり、のちにアフロ・キューバンのリズムをジャズに持ち込んだ。
+	Trumpeter who shaped bebop with Parker and later brought Afro-Cuban rhythm into jazz.
+	KO_KO
+	コ・コ（作品）
+	Ko-Ko
+	ジャズ
+	1945
+	確定
+	パーカーの1945年の録音。「チェロキー」の和声の上に新しい旋律を置いた、ビバップの代表的な録音。
+	Parker's 1945 recording, a new line over the chords of "Cherokee"; a defining bebop record.
+	RIMSKY_KORSAKOV
+	ニコライ・リムスキー＝コルサコフ（人物）
+	Nikolai Rimsky-Korsakov
+	クラシック
+	1844
+	確定
+	ロシアの作曲家・教育者。管弦楽法の大家で、ストラヴィンスキーの師。
+	Russian composer and teacher, master of orchestration and Stravinsky's teacher.
+	STRAVINSKY
+	イーゴリ・ストラヴィンスキー（人物）
+	Igor Stravinsky
+	クラシック
+	1882
+	確定
+	ロシア出身の作曲家。変わり続ける拍子と強いアクセントで、リズムを音楽の前面に出した。
+	Russian-born composer who brought rhythm to the foreground through constantly changing metres and sharp accents.
+	RITE_OF_SPRING
+	春の祭典（作品）
+	The Rite of Spring
+	クラシック
+	1913
+	確定
+	1913年パリ初演のバレエ音楽。小節ごとに拍子が変わる「いけにえの踊り」で、リズムが主役になった。
+	Ballet score premiered in Paris in 1913; in the "Sacrificial Dance", with metre changing bar by bar, rhythm takes the lead.
+	KOOL_HERC
+	DJクール・ハーク（人物）
+	DJ Kool Herc
+	ポップス
+	1955
+	確定
+	ジャマイカ出身のDJ。2枚の同じレコードで間奏の打楽器部分（ブレイク）をつないで延ばした。
+	Jamaican-born DJ who used two copies of a record to loop and extend the percussion break.
+	BREAKBEAT
+	ブレイクビーツ（技法）
+	Breakbeat
+	電子音楽
+	1973
+	推定
+	既存の録音からリズムだけの部分を切り出し、ループして新しい曲の土台にする技法。
+	A technique of cutting the rhythm-only section from an existing record and looping it as the base of new music.
+	HIP_HOP
+	ヒップホップ（様式）
+	Hip hop
+	ポップス
+	1973
+	推定
+	ブロンクスのパーティーで生まれた様式。ブレイクのループの上にラップを乗せる。
+	A style born at Bronx parties, laying rap over looped breaks.
+	TR_808
+	TR-808（技法）
+	Roland TR-808
+	電子音楽
+	1980
+	確定
+	ローランドのリズムマシン。打ち込みで組んだ太い低音とハンドクラップが、ヒップホップや電子音楽の音色になった。
+	Roland's rhythm machine; its programmed booming bass drum and handclap became sounds of hip hop and electronic music.
+	PLANET_ROCK
+	プラネット・ロック（作品）
+	Planet Rock
+	ポップス
+	1982
+	確定
+	アフリカ・バンバータ＆ソウルソニック・フォースの1982年の曲。TR-808のリズムを全面に使った。
+	Afrika Bambaataa & the Soulsonic Force's 1982 track, built on TR-808 rhythm.
+	② 新規エッジ一覧（30）
+始点
+	終点
+	種別
+	根拠
+	basis_en
+	関係年
+	年確度
+	MENSURAL_NOTATION
+	RHYTHM
+	可能にした
+	音符の形で長さを表せるようになり、リズムを正確に書き留め再現できるようになった。
+	Once note shapes could express duration, rhythm could be written down and reproduced precisely.
+	1280
+	推定
+	MENSURAL_NOTATION
+	ARS_NOVA
+	可能にした
+	細かい音価の記譜が、アルス・ノーヴァの多様なリズムの前提になった。
+	Notation of finer note values was the precondition for the varied rhythms of the Ars nova.
+	1322
+	推定
+	PHILIPPE_DE_VITRY
+	ARS_NOVA
+	確立
+	様式名は彼に帰される論考『アルス・ノーヴァ』に由来する。
+	The style is named after the treatise Ars nova attributed to him.
+	1322
+	推定
+	FRESCOBALDI
+	FROBERGER
+	師弟
+	フローベルガーは1637年頃からローマでフレスコバルディに学んだ記録がある。
+	Froberger is recorded as studying with Frescobaldi in Rome from about 1637.
+	1637
+	推定
+	FROBERGER
+	DANCE_SUITE
+	確立
+	鍵盤組曲の舞曲の並びを定着させた人物とされる。
+	He is credited with fixing the sequence of dances in the keyboard suite.
+	1650
+	推定
+	RHYTHM
+	DANCE_SUITE
+	可能にした
+	舞曲ごとの拍子と速さの型が、組曲の楽章の単位になった。
+	The metre-and-tempo pattern of each dance became the unit of a suite's movements.
+	1650
+	推定
+	BACH
+	BACH_CELLO_SUITES
+	制作
+	バッハ作曲。
+	Composed by Bach.
+	1720
+	推定
+	BACH_CELLO_SUITES
+	DANCE_SUITE
+	帰属
+	前奏曲と舞曲（アルマンド・クーラント・サラバンド・ジーグ等）で構成される組曲。
+	Suites made of a prelude and dances (allemande, courante, sarabande, gigue, etc.).
+	1720
+	推定
+	BACH_CELLO_SUITES
+	BAROQUE_MUSIC
+	帰属
+	バロック期の代表的な器楽作品。
+	A representative instrumental work of the Baroque.
+	1720
+	推定
+	METRONOME
+	RHYTHM
+	可能にした
+	テンポを1分あたりの拍数で指定・共有できるようになった。
+	Tempo could be specified and shared as beats per minute.
+	1815
+	確定
+	MAPLE_LEAF_RAG
+	RAGTIME
+	帰属
+	ラグタイムを代表する作品。
+	A representative ragtime piece.
+	1899
+	確定
+	RAGTIME
+	JAZZ
+	系譜
+	ラグタイムのシンコペーションはジャズの源流のひとつとされる。
+	Ragtime syncopation is held to be one of the sources of jazz.
+	1910
+	推定
+	BLUES
+	JAZZ
+	系譜
+	ブルースの形式と音階はジャズの源流のひとつとされる。
+	The forms and scale of the blues are held to be one of the sources of jazz.
+	1910
+	推定
+	ARMSTRONG
+	WEST_END_BLUES
+	制作
+	アームストロングのホット・ファイヴによる録音。
+	Recorded by Armstrong's Hot Five.
+	1928
+	確定
+	WEST_END_BLUES
+	JAZZ
+	帰属
+	初期ジャズを代表する録音。
+	A representative early jazz recording.
+	1928
+	確定
+	JAZZ
+	SWING_ERA
+	系譜
+	ジャズの大編成化としてスウィングが成立した。
+	Swing arose as jazz moved to the big band.
+	1935
+	推定
+	SWING_ERA
+	BEBOP
+	系譜
+	スウィングの楽団出身の奏者たちが小編成のビバップを生んだ。
+	Players from swing bands created small-group bebop.
+	1942
+	推定
+	PARKER
+	BEBOP
+	確立
+	ビバップの創始者のひとりとされる。
+	Regarded as one of the founders of bebop.
+	1942
+	推定
+	GILLESPIE
+	BEBOP
+	確立
+	ビバップの創始者のひとりとされる。
+	Regarded as one of the founders of bebop.
+	1942
+	推定
+	PARKER
+	KO_KO
+	制作
+	パーカー名義の1945年のサヴォイ録音。
+	Parker's 1945 Savoy recording under his own name.
+	1945
+	確定
+	KO_KO
+	BEBOP
+	帰属
+	ビバップを代表する録音。
+	A representative bebop recording.
+	1945
+	確定
+	RIMSKY_KORSAKOV
+	STRAVINSKY
+	師弟
+	ストラヴィンスキーは1902年頃からリムスキー＝コルサコフに個人的に師事した。
+	Stravinsky studied privately with Rimsky-Korsakov from about 1902.
+	1902
+	推定
+	STRAVINSKY
+	RITE_OF_SPRING
+	制作
+	ストラヴィンスキー作曲。
+	Composed by Stravinsky.
+	1913
+	確定
+	RHYTHM
+	RITE_OF_SPRING
+	実現
+	小節ごとに変わる拍子と不規則なアクセントで、リズムが作品の主役として実現した。
+	With metre changing bar by bar and irregular accents, rhythm is realised as the protagonist of the work.
+	1913
+	確定
+	KOOL_HERC
+	BREAKBEAT
+	発明
+	2台のターンテーブルでブレイクを延ばす手法はクール・ハークに帰される。
+	Extending the break with two turntables is attributed to Kool Herc.
+	1973
+	推定
+	KOOL_HERC
+	HIP_HOP
+	確立
+	1973年のブロンクスのパーティーがヒップホップの始まりとされる。
+	His 1973 Bronx party is taken as the start of hip hop.
+	1973
+	推定
+	BREAKBEAT
+	HIP_HOP
+	可能にした
+	ブレイクのループがラップとダンスの土台になった。
+	The looped break became the base for rap and dance.
+	1973
+	推定
+	TR_808
+	PLANET_ROCK
+	実現
+	曲のリズムはTR-808で組まれた。
+	The track's rhythm was programmed on the TR-808.
+	1982
+	確定
+	PLANET_ROCK
+	HIP_HOP
+	帰属
+	初期ヒップホップ（エレクトロ）を代表する曲。
+	A representative track of early hip hop (electro).
+	1982
+	確定
+	BACH
+	BAROQUE_MUSIC
+	確立
+	（任意・統合側判断）シードに BACH→BAROQUE_MUSIC の直接線がないため候補として挙げる。バッハはバロックを「始めた」人ではないので、確立が強すぎるなら見送り。
+	(Optional, for the integrator) The seed lacks a direct BACH→BAROQUE_MUSIC edge. Bach did not start the Baroque, so drop this if "establish" is too strong.
+	1700
+	推定
+	③ エポック候補（任意）
+* RITE_OF_SPRING（1913）：初演の騒ぎの中心にあったのは旋律でも和声でもなく、拍子だった。リズムが音楽の主役に立った夜。
+en: At the centre of the premiere's uproar was neither melody nor harmony but metre: the night rhythm took the stage.
+* BREAKBEAT（1973）：曲の一番「つまらない」はずの間奏を、DJが延ばして主役にした。リズムだけで一晩踊れる音楽の始まり。
+en: A DJ stretched the supposedly dullest bit of a record, the break, into the main event: the start of music you could dance to all night on rhythm alone.
+* MENSURAL_NOTATION（1280頃）：音の高さの次に、音の長さが紙に書けるようになった。
+en: After pitch, duration too could be written on the page.
+④ 保留・見送り（理由つき）
+候補
+	扱い
+	理由
+	スコット・ジョプリン（人物）→MAPLE_LEAF_RAG 制作
+	見送り
+	生年が1867年説と1868年説で割れており「確かな生年」が置けない。作品ノードのみ採用。
+	キング・オリヴァー→アームストロング 師弟
+	保留
+	師弟関係は広く語られるが、オリヴァーの生年が1881/1885年頃で不確か。人物ノードを置けない。
+	ケルンのフランコ（人物）→MENSURAL_NOTATION 発明
+	見送り
+	生年不明。活動年を生年に代入しない原則に従う。
+	メルツェル（人物）→METRONOME 発明
+	保留
+	機構の考案はヴィンケルで、メルツェルは改良と特許取得とされる。発明者の帰属が割れている。
+	TR-808 の発明者（菊本忠男・梯郁太郎）
+	保留
+	設計担当と会社側の帰属を一次資料で確認できていない。
+	STAFF_NOTATION→MENSURAL_NOTATION
+	保留
+	技法→技法の発展を表す種別が8種にない（DESIGN.md 未決事項）。
+	アルス・アンティクア→ARS_NOVA 系譜
+	保留
+	アルス・アンティクアのノードを今回置いていない。置く場合は系譜で結べる。
+	ジェームス・ブラウンのブレイク→BREAKBEAT
+	保留
+	素材として使われた録音で、様式の系譜ではない。種別が合わない（ファンク様式を置けば FUNK→HIP_HOP 系譜が候補）。
+	RITE_OF_SPRING の帰属様式
+	保留
+	20世紀のモダニズム（原始主義）の様式ノードがまだない。ロシア民謡からの影響は「影響」なので線にしない。
+	インドのターラ、西アフリカのポリリズム
+	保留
+	リズムの枝として重要だが、技法・様式としての始まりの年を根拠をもって置けない。分野「民族・伝統」の次ラウンド候補。
+	注：年はすべて記憶と通説に基づき、一次文献とは未照合です。Wikipedia へはこの作業環境から接続できず、wiki 列は空欄です。
