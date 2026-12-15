@@ -1,0 +1,12 @@
+始点,終点,種別,根拠,出所W番号,関係発見年,年確度（エッジ）,basis_en
+PYTHAGORAS,PYTHAGOREAN_TUNING,発明,弦の比から音程を決める調律はピタゴラスに帰される。,seed,-500,推定,The tuning that fixes intervals by string ratios is attributed to Pythagoras.
+PYTHAGOREAN_TUNING,MELODY,可能にした,音程を比で記述できるようになり、旋律が再現可能な骨格を持った。,seed,-500,推定,"Once intervals could be described as ratios, melody gained a reproducible skeleton."
+MELODY,HURRIAN_HYMN,実現,現存する最古の記譜された旋律として実現している。,seed,-1400,推定,It survives as the oldest notated melody.
+MELODY,GREGORIAN_CHANT,実現,グレゴリオ聖歌は単旋律の歌として、メロディがそのまま様式の本体になった。,seed,600,推定,"In Gregorian chant, a single melodic line is itself the body of the style."
+GUIDO,STAFF_NOTATION,発明,階名唱法と譜表の原型はグイードに帰される。,seed,1025,推定,Solmisation and the prototype staff are attributed to Guido.
+STAFF_NOTATION,GREGORIAN_CHANT,可能にした,記譜の整備で聖歌が正確に記録・統一され、広く伝承されるようになった（様式の成立自体は記譜より前）。,seed,1025,推定,"Organised notation let chant be recorded, standardised and transmitted widely (the style itself predates notation)."
+HARMONY,COUNTERPOINT,可能にした,複数の声部を重ねる実践が積み重なり、対位法の体系化を可能にした。,seed,1477,推定,Centuries of layering voices made the systematisation of counterpoint possible.
+COUNTERPOINT,WELL_TEMPERED_CLAVIER,実現,曲集のフーガは対位法の実現である。,seed,1722,確定,The fugues of the collection are counterpoint realised.
+WELL_TEMPERAMENT,WELL_TEMPERED_CLAVIER,実現,全調で演奏できる調律の整備が、全24調の曲集を可能にした直接の土台。,seed,1722,推定,Workable all-key tuning is the direct ground for a collection in all 24 keys.
+BACH,WELL_TEMPERED_CLAVIER,制作,バッハ作曲。,seed,1722,確定,Composed by Bach.
+WELL_TEMPERED_CLAVIER,BAROQUE_MUSIC,帰属,バロック音楽を代表する作品。,seed,1722,確定,A representative work of Baroque music.
