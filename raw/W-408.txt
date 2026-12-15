@@ -1,0 +1,59 @@
+﻿W-408｜民族・伝統と日本の音楽
+統合用データ。発祥年が分からない口承の技法・様式は全件推定。1959は西アフリカの実践の発明・始まりではなく、記録された下限の代理値。日本・インドも時期の代理値を明記。年代精度より根拠を優先。
+① 新規ノード一覧（TSV）
+id        日本語名        name_en        分野        年        年確度        説明        desc_en
+GAGAKU        雅楽（様式）        Gagaku        民族・伝統        800        推定        大陸伝来の宮廷楽が7〜9世紀に形成。800は期間内の代理値。 [1]        Court music formed through transmission in the seventh to ninth centuries; 800 is a proxy. [1]
+KOTO_JAPAN        箏（技法）        Japanese koto        民族・伝統        750        推定        奈良時代に伝来した箏の日本での実用化。 [2]        Japanese use of the imported zither in the Nara period. [2]
+SHOMYO        声明（様式）        Shomyo        民族・伝統        650        推定        仏教伝来後の読経歌唱。飛鳥期の普及を代理値にする。 [3]        Buddhist liturgical chant; proxy for transmission in the Asuka period. [3]
+HEIKYOKU        平曲（様式）        Heikyoku        民族・伝統        1300        推定        平家物語の琵琶伴奏による語り。14世紀の普及期を代理値にする。 [3]        Biwa-accompanied narration of the Heike tales; proxy for its fourteenth-century flourishing. [3]
+NOH_MUSIC        能楽の音楽（様式）        Noh music        民族・伝統        1400        推定        14〜15世紀の能の成熟期を採用。謡と囃子で構成。 [4]        Chant and instrumental accompaniment of Noh; proxy for its fourteenth- and fifteenth-century maturity. [4]
+SHAMISEN        三味線（技法）        Shamisen        民族・伝統        1560        推定        16世紀半ばに琉球から伝来した楽器を改変。 [5]        Adaptation of a lute introduced via Ryukyu in the mid-sixteenth century. [5]
+JIUTA        地歌（様式）        Jiuta        民族・伝統        1600        推定        16世紀末頃からの三味線歌。 [6]        Early shamisen song tradition emerging around the late sixteenth century. [6]
+BUNRAKU_MUSIC        人形浄瑠璃の音楽（様式）        Bunraku music        民族・伝統        1600        推定        17世紀初頭に人形と語り・三味線が融合。 [7]        Narration and shamisen combined with puppetry in the early seventeenth century. [7]
+KABUKI_MUSIC        歌舞伎音楽（様式）        Kabuki music        民族・伝統        1603        推定        17世紀初頭に成立した歌舞伎の音楽。年は慣用的な起点。 [8]        Music of kabuki theatre, conventionally anchored to the early seventeenth century. [8]
+SHAKUHACHI_EDO        江戸尺八（技法）        Edo-period shakuhachi practice        民族・伝統        1650        推定        虚無僧の吹奏実践が普及した江戸期の代理値。古代の尺八自体の発明年ではない。 [9]        Proxy for Edo-period komuso flute practice, not the invention of the flute itself. [9]
+RAGA        ラーガ（技法）        Raga        民族・伝統        800        推定        旋律の音列・進行・特徴句の枠組み。ブリハッデーシーの年代幅を代表する値。 [10]        Melodic framework of notes, motion and characteristic phrases; proxy for the Brihaddeshi era. [10]
+TALA        ターラ（技法）        Tala        民族・伝統        300        推定        拍の循環構造。ナーティヤ・シャーストラ等の古い記述がある時期の代理値。 [11]        Cyclic rhythmic framework; proxy for early textual attestation in the first millennium. [11]
+HINDUSTANI_MUSIC        ヒンドゥスターニー音楽（様式）        Hindustani music        民族・伝統        1250        推定        北インドの芸術音楽。12〜13世紀の南北分化を代理値にする。 [12]        North Indian art music; proxy for the twelfth- to thirteenth-century divergence. [12]
+CARNATIC_MUSIC        カルナータカ音楽（様式）        Carnatic music        民族・伝統        1250        推定        南インドの芸術音楽。北との分化の時期を代理値にする。 [12]        South Indian art music; proxy for the divergence from northern traditions. [12]
+EWE_CROSS_RHYTHM        エウェの交差リズム（技法）        Ewe cross-rhythm        民族・伝統        1959        推定        複数の周期的打奏の組合せ。Jonesの民族音楽学的記録年を代理値にする。実践はそれ以前。 [13]        Interlocking rhythmic patterns; 1959 is a documentary anchor, not the origin of the practice. [13]
+EWE_DANCE_DRUMMING        エウェ舞踊打楽器音楽（様式）        Ewe dance drumming        民族・伝統        1959        推定        ガーナ等のエウェの舞踊伴奏。Jonesの記録年を代理値にする。 [13]        Ewe dance percussion tradition; 1959 is a documentary anchor for an older practice. [13]
+② 新規エッジ一覧（TSV）
+始点        終点        種別        根拠        basis_en        関係年        年確度
+KOTO_JAPAN        GAGAKU        可能にした        奈良期の箏が宮廷楽の楽器として用いられた。 [2]        The imported zither was used in court music.        800        推定
+MELODY        SHOMYO        可能にした        音高の連なりが読経歌唱の旋律を構成する。 [3]        Pitch sequences organize liturgical chant.        650        推定
+SHOMYO        HEIKYOKU        系譜        声明の旋律・語りの伝統が平曲に継承されたとの資料。単一の起源とはしない。 [3]        Sources document chant traditions inherited in Heikyoku, without asserting a sole origin.        1300        推定
+MELODY        NOH_MUSIC        可能にした        謡の旋律が能の歌唱を担う。 [4]        Melodic chanting forms part of Noh music.        1400        推定
+RHYTHM        NOH_MUSIC        可能にした        囃子の打楽器が謡・舞と時間構造を作る。 [5]        Percussion organizes the timing of chant and dance.        1400        推定
+SHAMISEN        JIUTA        可能にした        三味線を伴奏とする歌の実践。 [6]        Shamisen accompaniment underpins the song tradition.        1600        推定
+SHAMISEN        BUNRAKU_MUSIC        可能にした        語りと三味線が人形浄瑠璃の演奏を構成。 [7]        Shamisen accompanies narrative in puppet theatre.        1600        推定
+SHAMISEN        KABUKI_MUSIC        可能にした        三味線を使う劇場音楽が発展。 [5]        Shamisen supports the development of theatrical music.        1650        推定
+SHAKUHACHI_EDO        MELODY        可能にした        息と指孔による独奏の旋律表現。 [9]        Breath and finger holes enable solo melodic expression.        1650        推定
+RAGA        MELODY        可能にした        ラーガが旋律展開の規則と素材を与える。 [10]        Raga provides a framework for melodic development.        800        推定
+TALA        RHYTHM        可能にした        拍の反復周期により時間を組織する。 [11]        Tala organizes musical time through recurring beat cycles.        300        推定
+RAGA        HINDUSTANI_MUSIC        可能にした        北インド芸術音楽の旋律基盤。 [12]        Raga provides the melodic framework of northern art music.        1250        推定
+RAGA        CARNATIC_MUSIC        可能にした        南インド芸術音楽の旋律基盤。 [12]        Raga provides the melodic framework of southern art music.        1250        推定
+TALA        HINDUSTANI_MUSIC        可能にした        即興と演奏の拍節を組織する。 [12]        Tala structures rhythmic performance and improvisation.        1250        推定
+TALA        CARNATIC_MUSIC        可能にした        南インドの反復拍節を組織する。 [12]        Tala structures recurring rhythmic cycles in southern music.        1250        推定
+EWE_CROSS_RHYTHM        RHYTHM        可能にした        異なる反復パターンの組合せを実現。 [13]        Interlocking patterns enable layered rhythmic organization.        1959        推定
+EWE_CROSS_RHYTHM        EWE_DANCE_DRUMMING        可能にした        複数の打奏パターンが舞踊伴奏を構成する。 [13]        Interlocking rhythmic parts organize dance accompaniment.        1959        推定
+MELODY        GAGAKU        可能にした        管弦の旋律が宮廷音楽の楽曲を構成する。 [1]        Instrumental melodies constitute the court repertoire.        800        推定
+③ エポック候補
+800頃：宮廷の響きと寺院の声が、それぞれの伝承を育てる。1250頃：旋律と拍の共通理論を保ちつつインドの北と南の音楽が分かれ始める。
+④ 保留・見送り
+ジェンベの発祥年代は確かな根拠を得られず保留。エウェの交差リズムからジャズへの単一系譜は立証できないため見送り。声明→能は影響の可能性と直接系譜を区別し見送り。箏→三味線など楽器間の技法継承は未定義。古い伝承の人物生年を推定だけで置かない。西アフリカの各地域を一つの様式とみなさない。
+根拠資料（参照番号）
+[1] https://ich.unesco.org/en/RL/gagaku-00265 ; https://www.gov-online.go.jp/hlj/en/september_2025/september_2025-00.html
+[2] https://www.metmuseum.org/art/collection/search/503340
+[3] https://www2.ntj.jac.go.jp/dglib/contents/learn/edc29/about/en.html ; https://academic.oup.com/em/article/47/2/183/5481544 ; https://performingarts.jpf.go.jp/en/article/6919/
+[4] https://ich.unesco.org/en/lists?RL=00012
+[5] https://www.gov-online.go.jp/hlj/en/september_2025/september_2025-00.html
+[6] https://kyoto.travel/en/travel-inspiration/hogaku/ ; https://performingarts.jpf.go.jp/en/article/6953/
+[7] https://ich.unesco.org/en/RL/bunraku-00064
+[8] https://ich.unesco.org/en/RL/kabuki-theatre-00163
+[9] https://www.metmuseum.org/art/collection/search/500684
+[10] https://academic.oup.com/edited-volume/34363/chapter-abstract/291486506 ; https://pustakalaya-org.github.io/vol09_sangita_natya/chapter04_svara_raga.html
+[11] https://doi.org/10.1093/jrma/107.1.132
+[12] https://pmc.ncbi.nlm.nih.gov/articles/PMC10157032/ ; https://doi.org/10.1017/9781108631730.020
+[13] https://mtosmt.org/issues/mto.10.16.4/mto.10.16.4.burns.html ; https://journal.ru.ac.za/index.php/africanmusic/article/view/1165
+照合：nodes_merged.csv a365fa7a6222a589b402e9ab852f6353855714c1、既存69ノード。新規16、エッジ18、型・ID・端点・孤立の機械検査エラー0。直接の起源ではなく実践の成立を支える関係に限定。repo未変更。

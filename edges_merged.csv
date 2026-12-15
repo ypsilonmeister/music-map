@@ -83,3 +83,17 @@ HOUSE_MUSIC,ACID_HOUSE,系譜,シカゴのハウス内部から分化した下�
 TR_909,HOUSE_MUSIC,可能にした,1980年代中盤以降のハウス制作で広く採用されたリズム音源。起源ではなく発展の基盤。,W-405,1985,推定,"Widely adopted in house production from the mid-1980s; an enabling tool, not the origin."
 TR_909,DETROIT_TECHNO,可能にした,デトロイトの制作者が採用した音源で、成立後の制作を支えた。,W-405,1985,推定,Adopted by Detroit producers as a tool supporting the developing style.
 TB_303,ACID_HOUSE,可能にした,その特徴的なフィルター操作が様式の核となる音響を実現した。,W-405,1985,推定,Its filter manipulation enabled the distinctive sound of acid house.
+KOTO_JAPAN,GAGAKU,可能にした,奈良期の箏が宮廷楽の楽器として用いられた,W-408,800,推定,The imported zither was used in court music.
+MELODY,SHOMYO,可能にした,音高の連なりが読経歌唱の旋律を構成する,W-408,650,推定,Pitch sequences organize liturgical chant.
+SHOMYO,HEIKYOKU,系譜,声明の旋律・語りの伝統が平曲に継承された。単一の起源とはしない,W-408,1300,推定,"Chant and narration traditions were inherited by Heikyoku, without asserting a sole origin."
+MELODY,NOH_MUSIC,可能にした,謡の旋律が能の歌唱を担う,W-408,1400,推定,Melodic chanting forms the singing of Noh.
+RHYTHM,NOH_MUSIC,可能にした,囃子の打楽器が謡・舞と時間構造を作る,W-408,1400,推定,Percussion organizes the timing of chant and dance.
+SHAMISEN,JIUTA,可能にした,三味線を伴奏とする歌の実践,W-408,1600,推定,Shamisen accompaniment underpins the song tradition.
+SHAMISEN,BUNRAKU_MUSIC,可能にした,語りと三味線が人形浄瑠璃の演奏を構成する,W-408,1600,推定,Shamisen accompanies narrative in puppet theatre.
+SHAMISEN,KABUKI_MUSIC,可能にした,三味線を使う劇場音楽が発展した,W-408,1650,推定,Shamisen supports the development of theatrical music.
+RAGA,HINDUSTANI_MUSIC,可能にした,北インド芸術音楽の旋律基盤,W-408,1250,推定,Raga provides the melodic framework of northern art music.
+RAGA,CARNATIC_MUSIC,可能にした,南インド芸術音楽の旋律基盤,W-408,1250,推定,Raga provides the melodic framework of southern art music.
+TALA,HINDUSTANI_MUSIC,可能にした,即興と演奏の拍節を組織する,W-408,1250,推定,Tala structures rhythmic performance and improvisation.
+TALA,CARNATIC_MUSIC,可能にした,南インドの反復拍節を組織する,W-408,1250,推定,Tala structures recurring rhythmic cycles in southern music.
+EWE_CROSS_RHYTHM,EWE_DANCE_DRUMMING,可能にした,複数の打奏パターンが舞踊伴奏を構成する,W-408,1959,推定,Interlocking rhythmic parts organize dance accompaniment.
+MELODY,GAGAKU,可能にした,管弦の旋律が宮廷音楽の楽曲を構成する,W-408,800,推定,Instrumental melodies constitute the court repertoire.
