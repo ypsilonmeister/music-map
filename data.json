@@ -3126,7 +3126,7 @@
    "field": "理論",
    "group": "理論",
    "desc": "グレゴリオ聖歌を分類した8つの旋法。中世からルネサンスの旋律の文法となり、名前はギリシャ旋法から受け継がれた。",
-   "year": 900,
+   "year": 800,
    "yearConf": "推定",
    "source": "手動",
    "step": 1,
@@ -3290,8 +3290,8 @@
    "yearConf": "確定",
    "source": "W-421",
    "step": 9,
-   "wiki": "ミュージック・コンクレート",
-   "wiki_en": "Musique concrète",
+   "wiki": null,
+   "wiki_en": null,
    "field_en": "Theory & Elements",
    "name_en": "Magnetic tape manipulation",
    "epoch": null,
@@ -3990,7 +3990,7 @@
    "yearConf": "確定",
    "source": "W-423",
    "step": 10,
-   "wiki": "ギヨーム・デュファイ",
+   "wiki": null,
    "wiki_en": "Nuper rosarum flores",
    "field_en": "Classical",
    "name_en": "Nuper rosarum flores",
@@ -4050,8 +4050,8 @@
    "yearConf": "確定",
    "source": "W-425",
    "step": 11,
-   "wiki": "フュージョン (音楽)",
-   "wiki_en": "Jazz fusion",
+   "wiki": null,
+   "wiki_en": null,
    "field_en": "Jazz",
    "name_en": "Electric jazz fusion ensemble",
    "epoch": null,
@@ -4399,6 +4399,26 @@
    "nobel": null,
    "nobel_en": null,
    "desc_en": "Herbie Hancock's 1973 landmark fusion album pairing synthesizers with deep funk rhythms."
+  },
+  {
+   "id": "FOUR_ASPECTS",
+   "name": "『フォー・アスペクツ』（作品）",
+   "field": "電子音楽",
+   "group": "電子音楽",
+   "desc": "ダフネ・オラムのテープ作品とされる作品。年（1960）と制作手法は要確認（かなめ監査 W-427 の未確認事項）。",
+   "year": 1960,
+   "yearConf": "推定",
+   "source": "手動",
+   "step": 1,
+   "wiki": null,
+   "wiki_en": null,
+   "field_en": "Electronic",
+   "name_en": "Four Aspects",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "A tape work attributed to Daphne Oram; its year (1960) and production method are unverified (flagged as unconfirmed in the W-427 audit)."
   }
  ],
  "edges": [
@@ -6521,7 +6541,7 @@
    "basis": "教会旋法はドリア、フリギアなどのギリシャ旋法の名と枠組みを受け継ぎ、聖歌の実践に合わせて再編された",
    "basis_en": "The church modes inherited the names and framework of the Greek modes such as Dorian and Phrygian, reorganized for the practice of chant.",
    "source": "手動",
-   "year": 900,
+   "year": 800,
    "yearConf": "推定",
    "step": 1
   },
@@ -6532,7 +6552,7 @@
    "basis": "膨大なグレゴリオ聖歌のレパートリーが、8つの教会旋法への分類によって体系として確立した",
    "basis_en": "The vast repertory of Gregorian chant was established as a system through classification into the eight church modes.",
    "source": "手動",
-   "year": 900,
+   "year": 800,
    "yearConf": "推定",
    "step": 1
   },
@@ -7153,17 +7173,6 @@
    "step": 10
   },
   {
-   "s": "JOHN_DUNSTAPLE",
-   "t": "FAUXBOURDON",
-   "type": "発明",
-   "basis": "ジョン・ダンスタブルら英国の協和音程書法が大陸のフォーブルドン技法成立の契機となった。",
-   "basis_en": "John Dunstaple's English consonant style catalyzed the development of continental fauxbourdon.",
-   "source": "W-423",
-   "year": 1425,
-   "yearConf": "推定",
-   "step": 10
-  },
-  {
    "s": "GUILLAUME_DU_FAY",
    "t": "NUPER_ROSARUM_FLORES",
    "type": "制作",
@@ -7187,11 +7196,11 @@
   },
   {
    "s": "NUPER_ROSARUM_FLORES",
-   "t": "ARS_NOVA",
+   "t": "MEDIEVAL_MOTET",
    "type": "帰属",
-   "basis": "『薔薇の花々が』は中世アルス・ノーヴァのイソリズム技法を総括しルネサンスへ渡す記念碑的作品である。",
-   "basis_en": "Nuper rosarum flores stands as the culminating monument of medieval isorhythmic motet tradition.",
-   "source": "W-423",
+   "basis": "デュファイの『薔薇の花々が』（1436）はイソリズム・モテトゥスの伝統に属する記念碑的作品で、その比例的な構造設計で知られる。",
+   "basis_en": "Du Fay's Nuper rosarum flores (1436) is a monumental work in the isorhythmic motet tradition, famed for its proportional structural design.",
+   "source": "手動",
    "year": 1436,
    "yearConf": "確定",
    "step": 10
@@ -7525,6 +7534,83 @@
    "year": 1973,
    "yearConf": "確定",
    "step": 11
+  },
+  {
+   "s": "WAYNE_SHORTER",
+   "t": "JAZZ_FUSION",
+   "type": "確立",
+   "basis": "1970年にジョー・ザヴィヌルとウェザー・リポートを結成し、1970年代フュージョンを代表するバンドとして率いた。",
+   "basis_en": "In 1970 Shorter co-founded Weather Report with Joe Zawinul and led it as a defining band of 1970s fusion.",
+   "source": "手動",
+   "year": 1970,
+   "yearConf": "確定",
+   "step": 11
+  },
+  {
+   "s": "WAYNE_SHORTER",
+   "t": "BITCHES_BREW",
+   "type": "制作",
+   "basis": "『ビッチェズ・ブリュー』（1970）にソプラノ・サックスで参加し、収録曲『サンクチュアリ』を作曲した。",
+   "basis_en": "Shorter played soprano saxophone on Bitches Brew (1970) and composed 'Sanctuary', a track on the album.",
+   "source": "手動",
+   "year": 1970,
+   "yearConf": "確定",
+   "step": 11
+  },
+  {
+   "s": "DAPHNE_ORAM",
+   "t": "FOUR_ASPECTS",
+   "type": "制作",
+   "basis": "ダフネ・オラムがBBC在職期に制作したとされるテープ作品。",
+   "basis_en": "A tape work said to have been produced by Daphne Oram during her years at the BBC.",
+   "source": "手動",
+   "year": 1960,
+   "yearConf": "推定",
+   "step": 9
+  },
+  {
+   "s": "TAPE_MANIPULATION",
+   "t": "FOUR_ASPECTS",
+   "type": "実現",
+   "basis": "テープの切り貼り・ループ・速度変更といった操作の技法によって実現された作品とされる。",
+   "basis_en": "Said to have been realized through tape manipulation techniques such as splicing, looping, and speed change.",
+   "source": "手動",
+   "year": 1960,
+   "yearConf": "推定",
+   "step": 9
+  },
+  {
+   "s": "GUILLAUME_DU_FAY",
+   "t": "FAUXBOURDON",
+   "type": "発明",
+   "basis": "フォーブルドンを書かれた音楽に最初に用いたのはデュファイとされ、最初の明記例は『聖ヤコブのミサ』（1430年頃）。",
+   "basis_en": "Du Fay is regarded as the first to use fauxbourdon in written music; the earliest notated example is his Missa Sancti Jacobi (c. 1430).",
+   "source": "手動",
+   "year": 1430,
+   "yearConf": "推定",
+   "step": 10
+  },
+  {
+   "s": "MEDIEVAL_MOTET",
+   "t": "ARS_NOVA",
+   "type": "系譜",
+   "basis": "14世紀のイソリズム・モテトゥスはモテトゥスの発展形であり、アルス・ノーヴァを代表するジャンルとなった。",
+   "basis_en": "The fourteenth-century isorhythmic motet was a development of the motet and became a defining genre of the Ars Nova.",
+   "source": "手動",
+   "year": 1322,
+   "yearConf": "推定",
+   "step": 10
+  },
+  {
+   "s": "ARS_NOVA",
+   "t": "COUNTERPOINT",
+   "type": "可能にした",
+   "basis": "アルス・ノーヴァ期の定量記譜とイソリズムの精密化が、対位法の理論化の土台になった。",
+   "basis_en": "The mensural notation and refined isorhythm of the Ars Nova period laid the groundwork for the theorization of counterpoint.",
+   "source": "手動",
+   "year": 1350,
+   "yearConf": "推定",
+   "step": 3
   }
  ],
  "palette": {

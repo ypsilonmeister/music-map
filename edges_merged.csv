@@ -191,8 +191,8 @@ NEVERMIND,GRUNGE,帰属,グランジ様式を世界へ決定づけた代表作,W
 PYTHAGOREAN_TUNING,EQUAL_TEMPERAMENT,系譜,ピタゴラス以来、音程を数比で捉える調律の探究の到達点として、朱載堉が1584年にオクターヴの12等分を精密に計算した,手動,1584,確定,"As a culmination of the tuning tradition that grasps intervals as ratios since Pythagoras, Zhu Zaiyu precisely computed the division of the octave into twelve equal parts in 1584."
 MELODY,SHAKUHACHI_EDO,可能にした,一管の単旋律の吹奏が江戸尺八の表現を構成する,手動,1650,推定,Single-line melodic blowing constitutes the expression of the Edo shakuhachi.
 MELODY,GREEK_MODES,実現,音高の連なりを性格を持つ型として捉える古代ギリシャの旋法は、旋律の体系化の最初の形だった,手動,-400,推定,"The ancient Greek modes, grasping pitch sequences as types with character, were the first systematization of melody."
-GREEK_MODES,CHURCH_MODES,系譜,教会旋法はドリア、フリギアなどのギリシャ旋法の名と枠組みを受け継ぎ、聖歌の実践に合わせて再編された,手動,900,推定,"The church modes inherited the names and framework of the Greek modes such as Dorian and Phrygian, reorganized for the practice of chant."
-GREGORIAN_CHANT,CHURCH_MODES,確立,膨大なグレゴリオ聖歌のレパートリーが、8つの教会旋法への分類によって体系として確立した,手動,900,推定,The vast repertory of Gregorian chant was established as a system through classification into the eight church modes.
+GREEK_MODES,CHURCH_MODES,系譜,教会旋法はドリア、フリギアなどのギリシャ旋法の名と枠組みを受け継ぎ、聖歌の実践に合わせて再編された,手動,800,推定,"The church modes inherited the names and framework of the Greek modes such as Dorian and Phrygian, reorganized for the practice of chant."
+GREGORIAN_CHANT,CHURCH_MODES,確立,膨大なグレゴリオ聖歌のレパートリーが、8つの教会旋法への分類によって体系として確立した,手動,800,推定,The vast repertory of Gregorian chant was established as a system through classification into the eight church modes.
 GUIDO,SOLMIZATION,発明,グイードは『聖ヨハネ賛歌』の各行の頭の音節（ウト、レ、ミ…）を音階の読みに転用し、階名唱法を考案した,手動,1025,推定,"Guido devised solmization by turning the opening syllables of the hymn to St. John (ut, re, mi...) into a way of reading scales."
 CHURCH_MODES,MAJOR_MINOR_TONALITY,系譜,教会旋法のうちイオニア旋法とエオリア旋法が、近世に長調と短調として調性の中核になった,手動,1680,推定,"Of the church modes, the Ionian and Aeolian became the core of tonality as the major and minor keys in the early modern era."
 GREEK_MODES,MAQAM,系譜,古代ギリシャの音楽理論はアラビア語への翻訳を通じてアラブ世界に継承され、マカーム理論の土台になった,手動,900,推定,Ancient Greek music theory was transmitted to the Arab world through Arabic translations and became a foundation of maqam theory.
@@ -249,10 +249,9 @@ MESSE_DE_NOSTRE_DAME,ARS_NOVA,帰属,『ノートルダム・ミサ曲』はア�
 ARS_NOVA,TRECENTO_MADRIGAL,系譜,フランス・アルス・ノーヴァの定量記譜と多声書法の刺激が、14世紀イタリアのトレチェント音楽へと波及した。,W-423,1340,推定,French Ars Nova notation and polyphony influenced and parallelled Italian Trecento music.
 FRANCESCO_LANDINI,TRECENTO_MADRIGAL,確立,フランチェスコ・ランディーニが多数のバッラータと終止形によりイタリア・トレチェント音楽を確立した。,W-423,1370,推定,Francesco Landini defined the golden age of Italian Trecento polyphony.
 FAUXBOURDON,COUNTERPOINT,可能にした,3度・6度の並行協和を重視するフォーブルドン技法が、15世紀の滑らかなルネサンス対位法の成立を可能にした。,W-423,1430,推定,Fauxbourdon's parallel thirds and sixths helped shape Renaissance contrapuntal harmony.
-JOHN_DUNSTAPLE,FAUXBOURDON,発明,ジョン・ダンスタブルら英国の協和音程書法が大陸のフォーブルドン技法成立の契機となった。,W-423,1425,推定,John Dunstaple's English consonant style catalyzed the development of continental fauxbourdon.
 GUILLAUME_DU_FAY,NUPER_ROSARUM_FLORES,制作,ギヨーム・デュファイが1436年にモテトゥス『薔薇の花々が』を作曲した。,W-423,1436,確定,Guillaume Du Fay composed the motet Nuper rosarum flores in 1436.
 ISORHYTHM,NUPER_ROSARUM_FLORES,実現,中世以来のイソリズムと比例構造が『薔薇の花々が』の建築的音響設計を実現した。,W-423,1436,確定,Isorhythmic proportional design realized the architectural structure of Nuper rosarum flores.
-NUPER_ROSARUM_FLORES,ARS_NOVA,帰属,『薔薇の花々が』は中世アルス・ノーヴァのイソリズム技法を総括しルネサンスへ渡す記念碑的作品である。,W-423,1436,確定,Nuper rosarum flores stands as the culminating monument of medieval isorhythmic motet tradition.
+NUPER_ROSARUM_FLORES,MEDIEVAL_MOTET,帰属,デュファイの『薔薇の花々が』（1436）はイソリズム・モテトゥスの伝統に属する記念碑的作品で、その比例的な構造設計で知られる。,手動,1436,確定,"Du Fay's Nuper rosarum flores (1436) is a monumental work in the isorhythmic motet tradition, famed for its proportional structural design."
 THELONIOUS_MONK,BEBOP,確立,セロニアス・モンクがミントンズ・プレイハウスでの実験を通じてビバップの和声語法を確立した。,W-425,1945,推定,Thelonious Monk helped establish bebop's harmonic vocabulary at Minton's Playhouse.
 BEBOP,COOL_JAZZ,系譜,ビバップの革新を基盤に、抑制された音色と緻密な編曲を加えたクール・ジャズが1940年代末に展開した。,W-425,1949,確定,Cool jazz grew out of bebop with restrained tone and chamber-like arrangements.
 MILES_DAVIS,COOL_JAZZ,確立,マイルス・デイヴィスがギル・エヴァンスらとの9人編成録音でクール・ジャズ様式を確立した。,W-425,1949,確定,Miles Davis led the 1949–1950 nonet sessions that established cool jazz.
@@ -283,3 +282,10 @@ BITCHES_BREW,JAZZ_FUSION,帰属,『ビッチェズ・ブリュー』はジャズ
 HERBIE_HANCOCK,HEAD_HUNTERS,制作,ハービー・ハンコックが1973年に『ヘッド・ハンターズ』を制作・発表した。,W-425,1973,確定,Herbie Hancock recorded and released Head Hunters in 1973.
 ELECTRIC_FUSION_ENSEMBLE,HEAD_HUNTERS,実現,シンセサイザーとエレクトリック・ファンク編成が『ヘッド・ハンターズ』を実現した。,W-425,1973,確定,Synthesizers and electric funk instrumentation realized Head Hunters.
 HEAD_HUNTERS,JAZZ_FUSION,帰属,『ヘッド・ハンターズ』は1970年代ジャズ・フュージョンの金字塔的ヒット作である。,W-425,1973,確定,Head Hunters is a landmark album of 1970s jazz fusion.
+WAYNE_SHORTER,JAZZ_FUSION,確立,1970年にジョー・ザヴィヌルとウェザー・リポートを結成し、1970年代フュージョンを代表するバンドとして率いた。,手動,1970,確定,In 1970 Shorter co-founded Weather Report with Joe Zawinul and led it as a defining band of 1970s fusion.
+WAYNE_SHORTER,BITCHES_BREW,制作,『ビッチェズ・ブリュー』（1970）にソプラノ・サックスで参加し、収録曲『サンクチュアリ』を作曲した。,手動,1970,確定,"Shorter played soprano saxophone on Bitches Brew (1970) and composed 'Sanctuary', a track on the album."
+DAPHNE_ORAM,FOUR_ASPECTS,制作,ダフネ・オラムがBBC在職期に制作したとされるテープ作品。,手動,1960,推定,A tape work said to have been produced by Daphne Oram during her years at the BBC.
+TAPE_MANIPULATION,FOUR_ASPECTS,実現,テープの切り貼り・ループ・速度変更といった操作の技法によって実現された作品とされる。,手動,1960,推定,"Said to have been realized through tape manipulation techniques such as splicing, looping, and speed change."
+GUILLAUME_DU_FAY,FAUXBOURDON,発明,フォーブルドンを書かれた音楽に最初に用いたのはデュファイとされ、最初の明記例は『聖ヤコブのミサ』（1430年頃）。,手動,1430,推定,Du Fay is regarded as the first to use fauxbourdon in written music; the earliest notated example is his Missa Sancti Jacobi (c. 1430).
+MEDIEVAL_MOTET,ARS_NOVA,系譜,14世紀のイソリズム・モテトゥスはモテトゥスの発展形であり、アルス・ノーヴァを代表するジャンルとなった。,手動,1322,推定,The fourteenth-century isorhythmic motet was a development of the motet and became a defining genre of the Ars Nova.
+ARS_NOVA,COUNTERPOINT,可能にした,アルス・ノーヴァ期の定量記譜とイソリズムの精密化が、対位法の理論化の土台になった。,手動,1350,推定,The mensural notation and refined isorhythm of the Ars Nova period laid the groundwork for the theorization of counterpoint.
