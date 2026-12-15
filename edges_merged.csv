@@ -202,3 +202,84 @@ PENTATONIC_SCALE,BLUE_NOTE_SCALE,系譜,ブルースの旋律は五音音階を�
 CHURCH_MODES,MODAL_JAZZ,系譜,ドリア旋法などの教会旋法の語彙が、コード進行に縛られないジャズの即興の土台として再発見された,手動,1959,推定,The vocabulary of church modes such as Dorian was rediscovered as a foundation for jazz improvisation freed from chord progressions.
 EQUAL_TEMPERAMENT,TWELVE_TONE,可能にした,12の半音を等しい音程として扱う平均律が、すべての音を対等な素材とする十二音技法を可能にした,手動,1923,推定,"Equal temperament, treating the twelve semitones as equal steps, made possible the twelve-tone technique in which all notes are equal material."
 SCHOENBERG,TWELVE_TONE,発明,シェーンベルクは1920年代初頭に、12音すべてを一度ずつ使う音列による作曲法を創始した,手動,1923,推定,In the early 1920s Schoenberg founded the method of composing with a row using each of the twelve notes once.
+LEON_THEREMIN,THEREMIN_INST,発明,レフ・テルミンが1920年に非接触型の電子楽器テルミンを発明した。,W-421,1920,確定,Leon Theremin invented the non-contact electronic theremin in 1920.
+PIERRE_SCHAEFFER,TAPE_MANIPULATION,発明,ピエール・シェフェールが録音盤・磁気テープの切り貼り・速度変換による音響合成技法を確立した。,W-421,1948,確定,"Pierre Schaeffer pioneered sound composition through cutting, splicing, and speed-altering recordings."
+TAPE_MANIPULATION,MUSIQUE_CONCRETE,可能にした,録音素材の編集・変調技法が、日常音を素材とするミュージック・コンクレートの作曲を可能にした。,W-421,1948,確定,Tape manipulation techniques made musique concrète composition with recorded sounds possible.
+PIERRE_SCHAEFFER,MUSIQUE_CONCRETE,確立,ピエール・シェフェールが1948年にミュージック・コンクレート様式を提唱・確立した。,W-421,1948,確定,Pierre Schaeffer founded and established musique concrète in 1948.
+PIERRE_SCHAEFFER,ETUDE_CHEMINS_DE_FER,制作,ピエール・シェフェールが1948年に『鉄道のエチュード』を制作・放送した。,W-421,1948,確定,"Pierre Schaeffer composed ""Étude aux chemins de fer"" in 1948."
+TAPE_MANIPULATION,ETUDE_CHEMINS_DE_FER,実現,列車の録音テープの反復と編集技法が『鉄道のエチュード』を実現した。,W-421,1948,確定,"Tape splicing and looping realized ""Étude aux chemins de fer."""
+ETUDE_CHEMINS_DE_FER,MUSIQUE_CONCRETE,帰属,『鉄道のエチュード』はミュージック・コンクレート様式の原点となる代表作である。,W-421,1948,確定,"""Étude aux chemins de fer"" is the inaugural work of musique concrète."
+TAPE_MANIPULATION,ELEKTRONISCHE_MUSIK,可能にした,磁気テープへの録音・切り貼り技法が、純電子発振音を厳密に構成するケルン電子音楽を可能にした。,W-421,1951,確定,Magnetic tape splicing enabled the precise construction of Elektronische Musik.
+KARLHEINZ_STOCKHAUSEN,ELEKTRONISCHE_MUSIK,確立,シュトックハウゼンがケルン電子音楽スタジオでの創作を通じて電子音楽様式を確立した。,W-421,1956,確定,Karlheinz Stockhausen established Elektronische Musik as a major compositional discipline.
+KARLHEINZ_STOCKHAUSEN,GESANG_DER_JUNGLINGE,制作,シュトックハウゼンが1956年に『少年の歌』を完成・初演した。,W-421,1956,確定,"Stockhausen completed and premiered ""Gesang der Jünglinge"" in 1956."
+TAPE_MANIPULATION,GESANG_DER_JUNGLINGE,実現,複数トラックのテープ合成と空間配置編集が『少年の歌』を実現した。,W-421,1956,確定,"Multitrack tape editing and spatial projection realized ""Gesang der Jünglinge."""
+GESANG_DER_JUNGLINGE,ELEKTRONISCHE_MUSIK,帰属,『少年の歌』はケルン電子音楽の頂点を示す代表作である。,W-421,1956,確定,"""Gesang der Jünglinge"" is a landmark masterpiece of Elektronische Musik."
+ROBERT_MOOG,MOOG_SYNTHESIZER,発明,ロバート・モーグが1964年に電圧制御のモーグ・シンセサイザーを発明した。,W-421,1964,確定,Robert Moog invented the voltage-controlled Moog synthesizer in 1964.
+WENDY_CARLOS,SWITCHED_ON_BACH,制作,ウェンディ・カルロスが1968年に『スウィッチト・オン・バッハ』を制作・発表した。,W-421,1968,確定,"Wendy Carlos recorded and released ""Switched-On Bach"" in 1968."
+MOOG_SYNTHESIZER,SWITCHED_ON_BACH,実現,モーグ・シンセサイザーによる多彩な電子音色合成が『スウィッチト・オン・バッハ』を実現した。,W-421,1968,確定,"The Moog synthesizer's expressive timbre synthesis realized ""Switched-On Bach."""
+ELEKTRONISCHE_MUSIK,SYNTH_POP,系譜,ドイツの電子音楽の実験が、クラフトワークを経て旋律と反復ビートを持つシンセポップへと継承された。,W-421,1974,推定,German electronic music traditions evolved through Kraftwerk into melodic synth-pop.
+MOOG_SYNTHESIZER,SYNTH_POP,可能にした,鍵盤で直感的に演奏できるアナログ・シンセサイザーの普及がシンセポップ様式を可能にした。,W-421,1974,推定,Accessible keyboard synthesizers made the synth-pop genre possible.
+RALF_HUTTER,SYNTH_POP,確立,ラルフ・ヒュッターがクラフトワークの音楽的中心としてシンセポップ様式を確立した。,W-421,1974,確定,Ralf Hütter established synth-pop as co-founder and creative core of Kraftwerk.
+RALF_HUTTER,AUTOBAHN_ALBUM,制作,ラルフ・ヒュッターがクラフトワークとして1974年に『アウトバーン』を制作した。,W-421,1974,確定,"Ralf Hütter co-created Kraftwerk's ""Autobahn"" in 1974."
+MOOG_SYNTHESIZER,AUTOBAHN_ALBUM,実現,ミニモーグ等のシンセサイザーが『アウトバーン』の電子サウンドを実現した。,W-421,1974,確定,"Analog synthesizers including the Minimoog realized the sound of ""Autobahn."""
+AUTOBAHN_ALBUM,SYNTH_POP,帰属,『アウトバーン』はシンセポップと現代電子音楽の扉を開いた代表作である。,W-421,1974,確定,"""Autobahn"" is a foundational masterpiece of synth-pop."
+SYNTH_POP,ELECTRO_TECHNO,系譜,シンセポップの反復電子ビートと機械美学が、1980年代のエレクトロ／テクノへと直接継承された。,W-421,1982,推定,Synth-pop's machine-like rhythmic aesthetics fed directly into 1980s electro and techno.
+BRIAN_ENO,AMBIENT_MUSIC,確立,ブライアン・イーノが1978年に「アンビエント・ミュージック」の概念と様式を確立した。,W-421,1978,確定,Brian Eno coined and established ambient music in 1978.
+BRIAN_ENO,MUSIC_FOR_AIRPORTS,制作,ブライアン・イーノが1978年に『アンビエント1：ミュージック・フォー・エアポーツ』を制作した。,W-421,1978,確定,"Brian Eno composed and produced ""Ambient 1: Music for Airports"" in 1978."
+TAPE_MANIPULATION,MUSIC_FOR_AIRPORTS,実現,長さの異なるテープループの非同期再生が同作の静謐な音響構造を実現した。,W-421,1978,確定,"Asynchronous tape-loop playback realized the shifting soundscape of ""Music for Airports."""
+MUSIC_FOR_AIRPORTS,AMBIENT_MUSIC,帰属,『アンビエント1：ミュージック・フォー・エアポーツ』はアンビエント様式の象徴的作品である。,W-421,1978,確定,"""Ambient 1: Music for Airports"" is the defining work of ambient music."
+DIGITAL_SAMPLER,HIP_HOP,可能にした,既成録音のドラムやフレーズを自在に切り出して再演奏できるデジタル・サンプラーが、1980年代以降のヒップホップ制作を可能にした。,W-421,1979,推定,Digital sampling enabled hip-hop producers to chop and replay recorded breaks with precision.
+GREGORIAN_CHANT,ORGANUM,可能にした,グレゴリオ聖歌の単旋律定旋律が存在したことで、そこに別声部を重ねるオルガヌムが生まれた。,W-423,895,推定,Gregorian chant provided the cantus firmus foundation that made organum polyphony possible.
+CHURCH_MODES,ORGANUM,可能にした,教会旋法の音階体系が初期オルガヌムの声部進行と協和音程の選択を可能にした。,W-423,895,推定,The church modes supplied the pitch framework for early organum voice leading.
+ORGANUM,NOTRE_DAME_SCHOOL,可能にした,オルガヌム書法の発展が、パリ・ノートルダム楽派の3声・4声多声音楽を可能にした。,W-423,1160,推定,Organum techniques enabled the multi-voice polyphony of the Notre-Dame school.
+MODAL_RHYTHM,NOTRE_DAME_SCHOOL,可能にした,リズム・モードの導入が、複数声部を精密に噛み合わせるノートルダム楽派の作曲を可能にした。,W-423,1180,推定,Rhythmic modes allowed the Notre-Dame school to coordinate complex multi-voice polyphony.
+MODAL_RHYTHM,MAGNUS_LIBER_ORGANI,実現,リズム・モード記法が『オルガヌム大全』の2声オルガヌム集成の記録と演奏を実現した。,W-423,1180,推定,Rhythmic modal notation realized the transcription and performance of the Magnus Liber Organi.
+MAGNUS_LIBER_ORGANI,NOTRE_DAME_SCHOOL,帰属,『オルガヌム大全』はノートルダム楽派の典礼多声楽を代表する基本曲集である。,W-423,1180,推定,The Magnus Liber Organi is the core repertoire monument of the Notre-Dame school.
+MODAL_RHYTHM,VIDERUNT_OMNES,実現,リズム・モードの厳密な拍節分割が『ヴィデルント・オムネス』の4声オルガヌム構築を実現した。,W-423,1198,推定,Modal rhythm realized the four-voice rhythmic coordination of Viderunt omnes.
+VIDERUNT_OMNES,NOTRE_DAME_SCHOOL,帰属,『ヴィデルント・オムネス』はノートルダム楽派4声オルガヌムの頂点を示す作品である。,W-423,1198,推定,Viderunt omnes represents the summit of Notre-Dame school four-voice organum.
+NOTRE_DAME_SCHOOL,ARS_ANTIQUA,系譜,ノートルダム楽派の多声技法とレパートリーは13世紀のアルス・アンティクヮへと継承・体系化された。,W-423,1250,推定,The Notre-Dame school tradition evolved directly into 13th-century Ars Antiqua polyphony.
+NOTRE_DAME_SCHOOL,MEDIEVAL_MOTET,系譜,ノートルダム楽派のクラウスラに歌詞を付す実践から、13世紀の中世モテトゥスが展開した。,W-423,1220,推定,The medieval motet grew directly out of text-added clausulae of the Notre-Dame school.
+MENSURAL_NOTATION,ARS_ANTIQUA,可能にした,音価を明示する定量記譜法の発展が、アルス・アンティクヮ後期の精密な多声モテトゥスを可能にした。,W-423,1280,推定,Mensural notation enabled the rhythmic precision of late Ars Antiqua motets.
+ARS_ANTIQUA,ARS_NOVA,系譜,アルス・アンティクヮの多声様式と定量記譜を基盤に、2拍子分割を認めた14世紀のアルス・ノーヴァが展開した。,W-423,1322,推定,Ars Nova built upon and expanded the polyphonic foundation of Ars Antiqua.
+ISORHYTHM,ARS_NOVA,可能にした,タレアとコロルを分離して構成するイソリズム技法が、アルス・ノーヴァの大規模モテトゥスを可能にした。,W-423,1320,推定,Isorhythm enabled the large-scale structural architecture of Ars Nova motets.
+GUILLAUME_DE_MACHAUT,ARS_NOVA,確立,ギヨーム・ド・マショーがミサ曲・モテトゥス・世俗曲を通じてフランス・アルス・ノーヴァ様式を確立した。,W-423,1365,推定,Guillaume de Machaut brought French Ars Nova polyphony to its artistic peak.
+GUILLAUME_DE_MACHAUT,MESSE_DE_NOSTRE_DAME,制作,ギヨーム・ド・マショーが1365年頃に『ノートルダム・ミサ曲』を作曲した。,W-423,1365,推定,Guillaume de Machaut composed the Messe de Nostre Dame around 1365.
+ISORHYTHM,MESSE_DE_NOSTRE_DAME,実現,イソリズムによる構造統制が4声通作『ノートルダム・ミサ曲』の統一的建築美を実現した。,W-423,1365,推定,Isorhythmic structuring realized the large-scale unity of the Messe de Nostre Dame.
+MESSE_DE_NOSTRE_DAME,ARS_NOVA,帰属,『ノートルダム・ミサ曲』はアルス・ノーヴァ期を代表する宗教多声音楽の最高傑作である。,W-423,1365,推定,Messe de Nostre Dame is the defining sacred masterpiece of the Ars Nova.
+ARS_NOVA,TRECENTO_MADRIGAL,系譜,フランス・アルス・ノーヴァの定量記譜と多声書法の刺激が、14世紀イタリアのトレチェント音楽へと波及した。,W-423,1340,推定,French Ars Nova notation and polyphony influenced and parallelled Italian Trecento music.
+FRANCESCO_LANDINI,TRECENTO_MADRIGAL,確立,フランチェスコ・ランディーニが多数のバッラータと終止形によりイタリア・トレチェント音楽を確立した。,W-423,1370,推定,Francesco Landini defined the golden age of Italian Trecento polyphony.
+FAUXBOURDON,COUNTERPOINT,可能にした,3度・6度の並行協和を重視するフォーブルドン技法が、15世紀の滑らかなルネサンス対位法の成立を可能にした。,W-423,1430,推定,Fauxbourdon's parallel thirds and sixths helped shape Renaissance contrapuntal harmony.
+JOHN_DUNSTAPLE,FAUXBOURDON,発明,ジョン・ダンスタブルら英国の協和音程書法が大陸のフォーブルドン技法成立の契機となった。,W-423,1425,推定,John Dunstaple's English consonant style catalyzed the development of continental fauxbourdon.
+GUILLAUME_DU_FAY,NUPER_ROSARUM_FLORES,制作,ギヨーム・デュファイが1436年にモテトゥス『薔薇の花々が』を作曲した。,W-423,1436,確定,Guillaume Du Fay composed the motet Nuper rosarum flores in 1436.
+ISORHYTHM,NUPER_ROSARUM_FLORES,実現,中世以来のイソリズムと比例構造が『薔薇の花々が』の建築的音響設計を実現した。,W-423,1436,確定,Isorhythmic proportional design realized the architectural structure of Nuper rosarum flores.
+NUPER_ROSARUM_FLORES,ARS_NOVA,帰属,『薔薇の花々が』は中世アルス・ノーヴァのイソリズム技法を総括しルネサンスへ渡す記念碑的作品である。,W-423,1436,確定,Nuper rosarum flores stands as the culminating monument of medieval isorhythmic motet tradition.
+THELONIOUS_MONK,BEBOP,確立,セロニアス・モンクがミントンズ・プレイハウスでの実験を通じてビバップの和声語法を確立した。,W-425,1945,推定,Thelonious Monk helped establish bebop's harmonic vocabulary at Minton's Playhouse.
+BEBOP,COOL_JAZZ,系譜,ビバップの革新を基盤に、抑制された音色と緻密な編曲を加えたクール・ジャズが1940年代末に展開した。,W-425,1949,確定,Cool jazz grew out of bebop with restrained tone and chamber-like arrangements.
+MILES_DAVIS,COOL_JAZZ,確立,マイルス・デイヴィスがギル・エヴァンスらとの9人編成録音でクール・ジャズ様式を確立した。,W-425,1949,確定,Miles Davis led the 1949–1950 nonet sessions that established cool jazz.
+MILES_DAVIS,BIRTH_OF_THE_COOL,制作,マイルス・デイヴィスが『クールの誕生』のセッションを主導し1957年にアルバム発表した。,W-425,1957,確定,Miles Davis led and released Birth of the Cool in 1957.
+BIRTH_OF_THE_COOL,COOL_JAZZ,帰属,『クールの誕生』はクール・ジャズ様式を定義づけた記念碑的作品である。,W-425,1957,確定,Birth of the Cool is the defining work of the cool jazz style.
+BEBOP,HARD_BOP,系譜,ビバップの即興語法にブルースやゴスペルの力強いビートを取り込んでハード・バップへと展開した。,W-425,1955,推定,Hard bop evolved from bebop by reconnecting with blues and gospel rhythms.
+CHARLES_MINGUS,HARD_BOP,確立,チャールズ・ミンガスが豪放な集団即興とブルース感覚でハード・バップ／ポスト・バップの一翼を担った。,W-425,1959,確定,Charles Mingus shaped hard bop and post-bop through blues-infused collective composition.
+CHARLES_MINGUS,MINGUS_AH_UM,制作,チャールズ・ミンガスが1959年に『ミンガス・アー・ウム』を制作・発表した。,W-425,1959,確定,Charles Mingus recorded and released Mingus Ah Um in 1959.
+MINGUS_AH_UM,HARD_BOP,帰属,『ミンガス・アー・ウム』は1950年代末ハード・バップ期を代表する傑作アルバムである。,W-425,1959,確定,Mingus Ah Um is a cornerstone album of the hard bop era.
+QUARTAL_VOICING,MODAL_JAZZ,可能にした,4度堆積ヴォイシングが従来の機能和声から解放されたモード・ジャズの響きを可能にした。,W-425,1959,確定,Quartal voicing made the open harmonic canvas of modal jazz possible.
+BILL_EVANS,QUARTAL_VOICING,発明,ビル・エヴァンスが4度堆積ヴォイシングを『カインド・オブ・ブルー』等で体系化・定着させた。,W-425,1959,確定,Bill Evans pioneered and codified quartal jazz piano voicings on Kind of Blue.
+QUARTAL_VOICING,KIND_OF_BLUE,実現,4度堆積ヴォイシングによるピアノ伴奏が『カインド・オブ・ブルー』の静謐な音響を実現した。,W-425,1959,確定,Quartal piano voicings realized the spacious modal sound of Kind of Blue.
+JOHN_COLTRANE,HARMONIC_SUBSTITUTION,発明,ジョン・コルトレーンが長3度周期の代理進行「コルトレーン・チェンジズ」を考案・実践した。,W-425,1960,確定,John Coltrane devised the third-related harmonic cycle known as Coltrane changes.
+JOHN_COLTRANE,GIANT_STEPS,制作,ジョン・コルトレーンが1960年に『ジャイアント・ステップス』を制作・発表した。,W-425,1960,確定,John Coltrane recorded and released Giant Steps in 1960.
+HARMONIC_SUBSTITUTION,GIANT_STEPS,実現,コルトレーン・チェンジズによる急速転調構造が『ジャイアント・ステップス』を実現した。,W-425,1960,確定,Coltrane changes realized the harmonic architecture of Giant Steps.
+GIANT_STEPS,HARD_BOP,帰属,『ジャイアント・ステップス』はハード・バップ期の和声技巧の極致を示す代表作である。,W-425,1960,確定,Giant Steps represents a pinnacle of hard bop harmonic virtuosity.
+JOHN_COLTRANE,A_LOVE_SUPREME,制作,ジョン・コルトレーンが1965年に組曲『至上の愛』を録音・発表した。,W-425,1965,確定,John Coltrane recorded and released A Love Supreme in 1965.
+A_LOVE_SUPREME,MODAL_JAZZ,帰属,『至上の愛』はモード・ジャズの精神的到達点を示す代表作である。,W-425,1965,確定,A Love Supreme is a monumental achievement of modal jazz.
+MODAL_JAZZ,FREE_JAZZ,系譜,和音進行の束縛を緩めたモード・ジャズが、調性や拍節そのものを解放するフリー・ジャズへの橋渡しとなった。,W-425,1959,推定,Modal jazz's loosening of chord progressions helped pave the way toward free jazz.
+ORNETTE_COLEMAN,FREE_JAZZ,確立,オーネット・コールマンが1959年『ジャズ来るべきもの』等でフリー・ジャズ様式を確立した。,W-425,1959,確定,Ornette Coleman established free jazz in the late 1950s.
+MODAL_JAZZ,JAZZ_FUSION,系譜,モード・ジャズの開放的なグルーヴと反復構造が、電化楽器を用いたジャズ・フュージョンへ継承された。,W-425,1969,推定,Modal jazz's open vamps fed directly into electric jazz fusion.
+FUNK,JAZZ_FUSION,系譜,1960年代ファンクのシンコペーションとエレクトリック・グルーヴがジャズ・フュージョンへ流れ込んだ。,W-425,1969,推定,Funk's syncopated electric grooves merged into jazz fusion.
+ELECTRIC_FUSION_ENSEMBLE,JAZZ_FUSION,可能にした,電子鍵盤・エレキベース・テープ編集の統合アンサンブルがジャズ・フュージョン様式を可能にした。,W-425,1969,確定,Electric instruments and studio editing enabled the jazz fusion idiom.
+MILES_DAVIS,JAZZ_FUSION,確立,マイルス・デイヴィスが1969〜70年の電化期作品を通じてジャズ・フュージョン様式を確立した。,W-425,1969,確定,Miles Davis spearheaded and established jazz fusion in 1969–1970.
+MILES_DAVIS,BITCHES_BREW,制作,マイルス・デイヴィスが1970年に『ビッチェズ・ブリュー』を制作・発表した。,W-425,1970,確定,Miles Davis recorded and released Bitches Brew in 1970.
+ELECTRIC_FUSION_ENSEMBLE,BITCHES_BREW,実現,複数電子鍵盤とスタジオ・テープ編集による合奏技法が『ビッチェズ・ブリュー』を実現した。,W-425,1970,確定,Electric ensemble instrumentation and tape editing realized Bitches Brew.
+BITCHES_BREW,JAZZ_FUSION,帰属,『ビッチェズ・ブリュー』はジャズ・フュージョン時代の幕開けを決定づけた代表作である。,W-425,1970,確定,Bitches Brew is the foundational masterpiece of jazz fusion.
+HERBIE_HANCOCK,HEAD_HUNTERS,制作,ハービー・ハンコックが1973年に『ヘッド・ハンターズ』を制作・発表した。,W-425,1973,確定,Herbie Hancock recorded and released Head Hunters in 1973.
+ELECTRIC_FUSION_ENSEMBLE,HEAD_HUNTERS,実現,シンセサイザーとエレクトリック・ファンク編成が『ヘッド・ハンターズ』を実現した。,W-425,1973,確定,Synthesizers and electric funk instrumentation realized Head Hunters.
+HEAD_HUNTERS,JAZZ_FUSION,帰属,『ヘッド・ハンターズ』は1970年代ジャズ・フュージョンの金字塔的ヒット作である。,W-425,1973,確定,Head Hunters is a landmark album of 1970s jazz fusion.
