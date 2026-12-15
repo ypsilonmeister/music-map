@@ -5180,6 +5180,28 @@
    "year": 1991,
    "yearConf": "確定",
    "step": 6
+  },
+  {
+   "s": "PYTHAGOREAN_TUNING",
+   "t": "EQUAL_TEMPERAMENT",
+   "type": "系譜",
+   "basis": "ピタゴラス以来、音程を数比で捉える調律の探究の到達点として、朱載堉が1584年にオクターヴの12等分を精密に計算した",
+   "basis_en": "As a culmination of the tuning tradition that grasps intervals as ratios since Pythagoras, Zhu Zaiyu precisely computed the division of the octave into twelve equal parts in 1584.",
+   "source": "手動",
+   "year": 1584,
+   "yearConf": "確定",
+   "step": 1
+  },
+  {
+   "s": "MELODY",
+   "t": "SHAKUHACHI_EDO",
+   "type": "可能にした",
+   "basis": "一管の単旋律の吹奏が江戸尺八の表現を構成する",
+   "basis_en": "Single-line melodic blowing constitutes the expression of the Edo shakuhachi.",
+   "source": "手動",
+   "year": 1603,
+   "yearConf": "推定",
+   "step": 7
   }
  ]
 }
