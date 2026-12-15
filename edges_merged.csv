@@ -190,3 +190,15 @@ AMPLIFIER_OVERDRIVE,NEVERMIND,実現,激しく歪んだディストーション�
 NEVERMIND,GRUNGE,帰属,グランジ様式を世界へ決定づけた代表作,W-407,1991,確定,"""Nevermind"" is the quintessential defining album of grunge."
 PYTHAGOREAN_TUNING,EQUAL_TEMPERAMENT,系譜,ピタゴラス以来、音程を数比で捉える調律の探究の到達点として、朱載堉が1584年にオクターヴの12等分を精密に計算した,手動,1584,確定,"As a culmination of the tuning tradition that grasps intervals as ratios since Pythagoras, Zhu Zaiyu precisely computed the division of the octave into twelve equal parts in 1584."
 MELODY,SHAKUHACHI_EDO,可能にした,一管の単旋律の吹奏が江戸尺八の表現を構成する,手動,1650,推定,Single-line melodic blowing constitutes the expression of the Edo shakuhachi.
+MELODY,GREEK_MODES,実現,音高の連なりを性格を持つ型として捉える古代ギリシャの旋法は、旋律の体系化の最初の形だった,手動,-400,推定,"The ancient Greek modes, grasping pitch sequences as types with character, were the first systematization of melody."
+GREEK_MODES,CHURCH_MODES,系譜,教会旋法はドリア、フリギアなどのギリシャ旋法の名と枠組みを受け継ぎ、聖歌の実践に合わせて再編された,手動,900,推定,"The church modes inherited the names and framework of the Greek modes such as Dorian and Phrygian, reorganized for the practice of chant."
+GREGORIAN_CHANT,CHURCH_MODES,確立,膨大なグレゴリオ聖歌のレパートリーが、8つの教会旋法への分類によって体系として確立した,手動,900,推定,The vast repertory of Gregorian chant was established as a system through classification into the eight church modes.
+GUIDO,SOLMIZATION,発明,グイードは『聖ヨハネ賛歌』の各行の頭の音節（ウト、レ、ミ…）を音階の読みに転用し、階名唱法を考案した,手動,1025,推定,"Guido devised solmization by turning the opening syllables of the hymn to St. John (ut, re, mi...) into a way of reading scales."
+CHURCH_MODES,MAJOR_MINOR_TONALITY,系譜,教会旋法のうちイオニア旋法とエオリア旋法が、近世に長調と短調として調性の中核になった,手動,1680,推定,"Of the church modes, the Ionian and Aeolian became the core of tonality as the major and minor keys in the early modern era."
+GREEK_MODES,MAQAM,系譜,古代ギリシャの音楽理論はアラビア語への翻訳を通じてアラブ世界に継承され、マカーム理論の土台になった,手動,900,推定,Ancient Greek music theory was transmitted to the Arab world through Arabic translations and became a foundation of maqam theory.
+AL_FARABI,MAQAM,確立,アル・ファーラービーの『音楽大典』が音程と旋律型の理論を整え、マカームの理論化の礎となった,手動,950,推定,"Al-Farabi's Grand Book of Music ordered the theory of intervals and melodic types, laying the foundation for maqam theory."
+MELODY,PENTATONIC_SCALE,実現,5つの音の連なりは旋律の最も古い型のひとつで、中国では三分損益法によって整えられた,手動,-350,推定,"Sequences of five notes are among the oldest shapes of melody, ordered in China by the sanfen sunyi method."
+PENTATONIC_SCALE,BLUE_NOTE_SCALE,系譜,ブルースの旋律は五音音階を土台に、3度や7度を半音低く揺らすブルーノートを加えて生まれた,手動,1900,推定,Blues melody grew from the pentatonic scale by adding blue notes that bend the third and seventh degrees down a semitone.
+CHURCH_MODES,MODAL_JAZZ,系譜,ドリア旋法などの教会旋法の語彙が、コード進行に縛られないジャズの即興の土台として再発見された,手動,1959,推定,The vocabulary of church modes such as Dorian was rediscovered as a foundation for jazz improvisation freed from chord progressions.
+EQUAL_TEMPERAMENT,TWELVE_TONE,可能にした,12の半音を等しい音程として扱う平均律が、すべての音を対等な素材とする十二音技法を可能にした,手動,1923,推定,"Equal temperament, treating the twelve semitones as equal steps, made possible the twelve-tone technique in which all notes are equal material."
+SCHOENBERG,TWELVE_TONE,発明,シェーンベルクは1920年代初頭に、12音すべてを一度ずつ使う音列による作曲法を創始した,手動,1923,推定,In the early 1920s Schoenberg founded the method of composing with a row using each of the twelve notes once.
