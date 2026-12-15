@@ -156,3 +156,35 @@ WHOLE_TONE_SCALE,VOILES,実現,ほぼ全編が全音音階で書かれている,
 VOILES,IMPRESSIONISM_MUSIC,帰属,印象主義の語法を示すピアノ曲,W-406,1909,推定,A piano piece showing the Impressionist idiom.
 WHOLE_TONE_SCALE,IMPRESSIONISM_MUSIC,可能にした,主音の定まらない音階が、浮遊する響きの素材になった,W-406,1894,推定,A scale with no fixed tonic supplied the material for a floating sound.
 TRISTAN_UND_ISOLDE,ROMANTIC_MUSIC,帰属,後期ロマン派の代表作,W-406,1859,確定,A key late-Romantic work.
+LEO_FENDER,ELECTRIC_GUITAR,発明,レオ・フェンダーが量産可能なソリッドボディ・エレキギターを設計・実用化した,W-407,1950,確定,Leo Fender engineered and commercialized the mass-produced solid-body electric guitar.
+LES_PAUL,ELECTRIC_GUITAR,発明,レス・ポールがソリッドボディ・エレキギターの試作と開発を先駆的に進めた,W-407,1950,確定,Les Paul pioneered early solid-body electric guitar prototypes and designs.
+LES_PAUL,MULTITRACK_RECORDING,発明,レス・ポールがテープによる多重録音（サウンド・オン・サウンド）と8トラック録音機の発想を実用化した,W-407,1955,確定,Les Paul pioneered overdubbing and commissioned the first 8-track multitrack tape recorder.
+BLUES,ROCK_AND_ROLL,系譜,ブルースの12小節形式と感情表現が、バックビートを強調したロックンロールへと直接継承された,W-407,1954,推定,The 12-bar blues form and vocal grit fed directly into the birth of rock and roll.
+RHYTHM,ROCK_AND_ROLL,可能にした,2拍目・4拍目を強調する強烈なバックビートがロックンロールの成立を可能にした,W-407,1954,推定,A driving backbeat on beats 2 and 4 made the rhythmic energy of rock and roll possible.
+DRUM_KIT,ROCK_AND_ROLL,可能にした,ドラムセットによる力強いバックビートの刻みがロックンロールのバンド演奏を可能にした,W-407,1954,推定,The unified drum kit enabled the forceful backbeat central to rock and roll.
+ELECTRIC_GUITAR,ROCK_AND_ROLL,可能にした,大音量バンドの中で歌やドラムに張り合えるエレキギターの登場が、ギター主導のロックンロールを可能にした,W-407,1954,推定,"The solid-body electric guitar enabled guitarists to cut through amplified bands, shaping rock and roll."
+CHUCK_BERRY,ROCK_AND_ROLL,確立,チャック・ベリーがギターリフ中心の作曲と演奏スタイルでロックンロール様式を確立した,W-407,1955,確定,Chuck Berry established the guitar-driven songwriting and riff vocabulary of rock and roll.
+ELVIS_PRESLEY,ROCK_AND_ROLL,確立,エルヴィス・プレスリーがR&Bとカントリーを融合した歌唱でロックンロールを大衆様式として確立した,W-407,1956,確定,Elvis Presley established rock and roll as a global popular style with his mid-1950s recordings.
+ELVIS_PRESLEY,HEARTBREAK_HOTEL,制作,エルヴィス・プレスリーが1956年に録音・発表した,W-407,1956,確定,"Elvis Presley recorded and released ""Heartbreak Hotel"" in 1956."
+HEARTBREAK_HOTEL,ROCK_AND_ROLL,帰属,ロックンロール確立期を代表する作品,W-407,1956,確定,"""Heartbreak Hotel"" is a foundational hit of early rock and roll."
+CHUCK_BERRY,JOHNNY_B_GOODE,制作,チャック・ベリーが1958年に作詞作曲・録音した,W-407,1958,確定,"Chuck Berry wrote and recorded ""Johnny B. Goode"" in 1958."
+ELECTRIC_GUITAR,JOHNNY_B_GOODE,実現,ソリッド・エレキギターの歯切れ良いリフとソロがこの曲を実現した,W-407,1958,確定,"Crisp amplified electric guitar riffs realized the signature sound of ""Johnny B. Goode."""
+JOHNNY_B_GOODE,ROCK_AND_ROLL,帰属,ロックンロール様式を象徴する規範的楽曲,W-407,1958,確定,"""Johnny B. Goode"" is the quintessential anthem of rock and roll."
+ROCK_AND_ROLL,ROCK_MUSIC,系譜,1950年代のロックンロールが、より多様な編成・主題・スタジオ表現を持つ1960年代以降のロック様式へと継承・発展した,W-407,1964,推定,"1950s rock and roll evolved into the broader, album-oriented rock music tradition of the 1960s."
+AMPLIFIER_OVERDRIVE,ROCK_MUSIC,可能にした,真空管アンプの歪み音色が、ロック特有の力強い持続音と攻撃的な音像を可能にした,W-407,1964,推定,"Tube amplifier overdrive enabled the sustained, aggressive electric guitar sound of rock music."
+ROCK_MUSIC,PSYCHEDELIC_ROCK,系譜,ロックのバンド表現をスタジオ技術と実験音響へ押し広げた先としてサイケデリック・ロックが展開した,W-407,1966,推定,Psychedelic rock branched out from 1960s rock through studio experimentation and expanded soundscapes.
+MULTITRACK_RECORDING,PSYCHEDELIC_ROCK,可能にした,多重録音とテープ操作技術が、生演奏では不可能な重層的音空間を作るサイケデリック・ロックを可能にした,W-407,1966,確定,Multitrack tape layering made the studio-crafted soundscapes of psychedelic rock possible.
+GEORGE_MARTIN,SGT_PEPPER,制作,ジョージ・マーティンがザ・ビートルズと共に制作・編曲を主導した,W-407,1967,確定,"George Martin produced and arranged ""Sgt. Pepper"" with The Beatles."
+JOHN_LENNON,SGT_PEPPER,制作,ジョン・レノンがザ・ビートルズの中核として制作した,W-407,1967,確定,"John Lennon co-created ""Sgt. Pepper"" as a core member of The Beatles."
+MULTITRACK_RECORDING,SGT_PEPPER,実現,4トラック多重録音機のピンポン録音とテープ編集が同アルバムの革新的な音像を実現した,W-407,1967,確定,"Four-track multitrack overdubbing and tape splicing realized the sonic architecture of ""Sgt. Pepper."""
+SGT_PEPPER,PSYCHEDELIC_ROCK,帰属,サイケデリック・ロックの頂点を示す代表作,W-407,1967,確定,"""Sgt. Pepper"" is a landmark masterpiece of psychedelic rock."
+JIMI_HENDRIX,PSYCHEDELIC_ROCK,確立,ジミ・ヘンドリックスがフィードバックと歪みギターの革新によりサイケデリック・ロックのギター表現を確立した,W-407,1967,確定,Jimi Hendrix established the electric guitar vocabulary of psychedelic rock.
+JIMI_HENDRIX,PURPLE_HAZE,制作,ジミ・ヘンドリックスが1967年に作曲・録音した,W-407,1967,確定,"Jimi Hendrix wrote and recorded ""Purple Haze"" in 1967."
+AMPLIFIER_OVERDRIVE,PURPLE_HAZE,実現,歪んだ真空管アンプとファズによる音響がこの曲の荒々しいギター音を実現した,W-407,1967,確定,"Overdriven tube amplification and fuzz distortion realized the signature tone of ""Purple Haze."""
+PURPLE_HAZE,PSYCHEDELIC_ROCK,帰属,サイケデリック・ロックを代表する名曲,W-407,1967,確定,"""Purple Haze"" is a defining single of psychedelic rock."
+RAMONES_ALBUM,PUNK_ROCK,帰属,パンク・ロックの原型を定めた代表作,W-407,1976,確定,"""Ramones"" (1976) is a foundational defining album of punk rock."
+PUNK_ROCK,GRUNGE,系譜,パンク・ロックの反商業主義と生々しいギター表現が、1980年代末のグランジへと継承された,W-407,1988,推定,"Grunge inherited punk rock's raw, anti-commercial ethos and stripped-down energy."
+KURT_COBAIN,GRUNGE,確立,カート・コバーンが静かなヴァースと爆音コーラスの対比でグランジ様式を確立した,W-407,1991,確定,Kurt Cobain established grunge's defining loud-quiet-loud dynamic and aesthetic.
+KURT_COBAIN,NEVERMIND,制作,カート・コバーンがニルヴァーナの中心として1991年に制作・発表した,W-407,1991,確定,"Kurt Cobain wrote and led the recording of Nirvana's ""Nevermind"" in 1991."
+AMPLIFIER_OVERDRIVE,NEVERMIND,実現,激しく歪んだディストーション・ギターの厚い音壁がこのアルバムのサウンドを実現した,W-407,1991,確定,"Heavy amplified guitar distortion realized the explosive sound of ""Nevermind."""
+NEVERMIND,GRUNGE,帰属,グランジ様式を世界へ決定づけた代表作,W-407,1991,確定,"""Nevermind"" is the quintessential defining album of grunge."

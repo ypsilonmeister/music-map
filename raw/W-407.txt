@@ -1,0 +1,442 @@
+﻿W-407｜音楽の関連地図・第2ラウンド（ポップス・ロック以降）提案
+* 作成者: みお（Gemini）
+* 作成日時: 2026-12-15 21:38 JST
+* 対象リポジトリ: ypsilonmeister/music-map（main最新: 85ノード・98エッジ照合済み、重複なし）
+* 担当ジャンル: ポップス（ロック以降）
+* 設計の芯:
+   * 既存の BLUES（ブルース）・RHYTHM（リズム）・DRUM_KIT（ドラムセット）から ROCK_AND_ROLL（ロックンロール）を立ち上げ、ROCK_MUSIC → PSYCHEDELIC_ROCK／PUNK_ROCK／GRUNGE へと繋ぐ。
+   * エレキギター（ELECTRIC_GUITAR）・ギターアンプ歪み（AMPLIFIER_OVERDRIVE）・多重録音（MULTITRACK_RECORDING）の技法ノードから作品・様式へ 実現／可能にした で接続する。
+   * 人物↔人物は記録ある師弟のみとし、バンドは個人名（生年確定）で代表させる（ビートルズのメンバー関係やジミ・ヘンドリックスのロックンロールからの影響などは「影響を受けた気がする」線を避け保留に分離）。
+① 新規ノード一覧（22件：技法3・様式5・人物8・作品6）
+id
+	日本語名
+	name_en
+	分野
+	年
+	年確度
+	説明
+	desc_en
+	ELECTRIC_GUITAR
+	ソリッドボディ・エレキギター（技法）
+	Solid-body electric guitar
+	ポップス
+	1950
+	確定
+	ハウリングを抑え大音量増幅を可能にしたソリッドボディの電気ギター。1950年のフェンダー・エスクワイア／ブロードキャスターとレス・ポールにより実用化された。
+	Solid-body electric guitar preventing feedback at high volume, commercialized around 1950 by Leo Fender and Les Paul.
+	AMPLIFIER_OVERDRIVE
+	真空管アンプの歪み・オーバードライブ（技法）
+	Vacuum tube overdrive and distortion
+	ポップス
+	1951
+	推定
+	真空管ギターアンプの入力過負荷による歪み（ディストーション）を音楽的表現として用いる技法。ロックの攻撃的音色を決定づけた。
+	Intentional harmonic distortion from overdriven vacuum-tube amplifiers, defining the raw electric tone of rock music.
+	MULTITRACK_RECORDING
+	多重録音・オーバーダビング（技法）
+	Multitrack recording
+	理論
+	1955
+	確定
+	磁気テープ上の複数トラックへ別々に録音・重ね録りするスタジオ技術。1955年にアンペックスのセル・シンク方式で実用化され、スタジオを楽器に変えた。
+	Studio recording method layering separate tracks on tape, pioneered in 1955 with Sel-Sync and transforming the studio into an instrument.
+	ROCK_AND_ROLL
+	ロックンロール（様式）
+	Rock and roll
+	ポップス
+	1954
+	推定
+	ブルースとR&Bの12小節・バックビートにカントリーの要素を融合させ、1950年代半ばの米国で若者文化として爆発した音楽様式。
+	Mid-1950s American style fusing blues, R&B backbeat, and country energy into a youth-driven musical revolution.
+	ROCK_MUSIC
+	ロック（様式）
+	Rock music
+	ポップス
+	1964
+	推定
+	ロックンロールから発展し、エレキギターとバンド編成、スタジオ録音を軸に1960年代以降多様化したポピュラー音楽の主幹様式。
+	Broad popular music tradition evolving from rock and roll in the 1960s, centered on amplified guitars, bands, and studio craft.
+	PSYCHEDELIC_ROCK
+	サイケデリック・ロック（様式）
+	Psychedelic rock
+	ポップス
+	1966
+	推定
+	多重録音・テープ操作・歪んだギター音響を駆使して幻覚的・実験的な音空間を追求した1960年代後半のロック様式。
+	Late-1960s rock style exploring studio experimentation, tape effects, and distorted electric textures.
+	PUNK_ROCK
+	パンク・ロック（様式）
+	Punk rock
+	ポップス
+	1974
+	確定
+	肥大化したロックへの反発から、3コードと高速・簡素なバンド演奏へ回帰した1970年代半ばのロック様式。
+	Mid-1970s rock movement stripping music back to fast, raw, three-chord energy against overproduced rock.
+	GRUNGE
+	グランジ（様式）
+	Grunge
+	ポップス
+	1988
+	推定
+	パンクの荒々しさとハードロックの重い歪みギターを融合させ、1990年前後に米国シアトルから世界へ広がったオルタナティヴ・ロック様式。
+	Seattle-born alternative rock style fusing punk rawness with heavy distorted guitar riffs around 1990.
+	LEO_FENDER
+	レオ・フェンダー（人物）
+	Leo Fender
+	ポップス
+	1909
+	確定
+	フェンダー社創業者・楽器設計者（1909–1991）。テレキャスターやストラトキャスターなど量産型ソリッド・エレキギターを発明した。
+	American inventor (1909–1991) who designed the Telecaster and Stratocaster, pioneering mass-produced solid-body electric guitars.
+	LES_PAUL
+	レス・ポール（人物）
+	Les Paul
+	ポップス
+	1915
+	確定
+	ギタリスト・音響発明家（1915–2009）。ソリッドボディ・エレキギターと多重録音（サウンド・オン・サウンド）の先駆的開発者。
+	Guitarist and inventor (1915–2009) who pioneered both solid-body electric guitars and multitrack tape recording.
+	CHUCK_BERRY
+	チャック・ベリー（人物）
+	Chuck Berry
+	ポップス
+	1926
+	確定
+	「ロックンロールの父」と呼ばれるギタリスト・歌手（1926–2017）。ギターリフ主導のロックンロール語法を確立した。
+	American guitarist and songwriter (1926–2017) who codified the guitar-driven vocabulary of rock and roll.
+	GEORGE_MARTIN
+	ジョージ・マーティン（人物）
+	George Martin
+	ポップス
+	1926
+	確定
+	「5人目のビートル」と呼ばれた英国の音楽プロデューサー（1926–2016）。アビー・ロードで多重録音とクラシック的編曲をポップスへ導入した。
+	English record producer (1926–2016) who transformed pop production with multitrack studio innovation for The Beatles.
+	ELVIS_PRESLEY
+	エルヴィス・プレスリー（人物）
+	Elvis Presley
+	ポップス
+	1935
+	確定
+	「キング・オブ・ロックンロール」として世界的大衆音楽の時代を開いた米国歌手（1935–1977）。
+	American singer (1935–1977) whose mid-1950s recordings propelled rock and roll into a global cultural force.
+	JOHN_LENNON
+	ジョン・レノン（人物）
+	John Lennon
+	ポップス
+	1940
+	確定
+	ザ・ビートルズ創設者・ソングライター（1940–1980）。ロックのバンド作曲とサイケデリック期の実験的録音表現を牽引した。
+	English musician (1940–1980) who co-founded The Beatles, driving rock songwriting and studio experimentation.
+	JIMI_HENDRIX
+	ジミ・ヘンドリックス（人物）
+	Jimi Hendrix
+	ポップス
+	1942
+	確定
+	エレキギターのフィードバックと歪みを楽器の表現領域へと押し広げた米国ギタリスト（1942–1970）。
+	Groundbreaking American guitarist (1942–1970) who turned amplifier distortion and feedback into expressive art.
+	KURT_COBAIN
+	カート・コバーン（人物）
+	Kurt Cobain
+	ポップス
+	1967
+	確定
+	ニルヴァーナのボーカル・ギタリスト（1967–1994）。静と動のコントラストと歪みギターでグランジ様式を確立した。
+	Frontman of Nirvana (1967–1994) whose stark dynamic shifts and distorted riffs defined grunge.
+	HEARTBREAK_HOTEL
+	ハートブレイク・ホテル（作品）
+	Heartbreak Hotel
+	ポップス
+	1956
+	確定
+	1956年発表のエルヴィス・プレスリー全米1位シングル。ロックンロールが若者文化の主流となる決定打となった。
+	Elvis Presley's 1956 breakthrough No. 1 single that catapulted rock and roll into mainstream culture.
+	JOHNNY_B_GOODE
+	ジョニー・B・グッド（作品）
+	Johnny B. Goode
+	ポップス
+	1958
+	確定
+	1958年発表のチャック・ベリーの代表曲。イントロのエレキギター・リフがロックの原型となった。
+	Chuck Berry's 1958 classic whose opening electric guitar riff became the enduring template of rock.
+	SGT_PEPPER
+	サージェント・ペパーズ・ロンリー・ハーツ・クラブ・バンド（作品）
+	Sgt. Pepper's Lonely Hearts Club Band
+	ポップス
+	1967
+	確定
+	1967年発表のザ・ビートルズの歴史的アルバム。4トラック多重録音とテープ実験を駆使し、アルバムを芸術作品へと高めた。
+	The Beatles' 1967 landmark album using multitrack tape manipulation to redefine pop albums as studio art.
+	PURPLE_HAZE
+	パープル・ヘイズ（作品）
+	Purple Haze
+	ポップス
+	1967
+	確定
+	1967年発表のジミ・ヘンドリックスの代表曲。ファズによる歪みとトライトーンの響きでサイケデリック・ロックを象徴する一曲。
+	Jimi Hendrix's 1967 single showcasing fuzz-box distortion and psychedelic electric guitar power.
+	RAMONES_ALBUM
+	ラモーンズの激情（作品）
+	Ramones (album)
+	ポップス
+	1976
+	確定
+	1976年発表のラモーンズ1作目。極限まで削ぎ落とした高速ギターと短い楽曲構成でパンク・ロックを確立した。
+	Ramones' 1976 debut album stripping rock to blistering speed and minimalism, codifying punk rock.
+	NEVERMIND
+	ネヴァーマインド（作品）
+	Nevermind
+	ポップス
+	1991
+	確定
+	1991年発表のニルヴァーナのアルバム。グランジを世界のメインストリームへ押し上げた1990年代ロックの転換点。
+	Nirvana's 1991 album that propelled grunge and alternative rock into the global mainstream.
+	② 新規エッジ一覧（32本）
+始点
+	終点
+	種別
+	根拠
+	basis_en
+	関係年
+	年確度
+	LEO_FENDER
+	ELECTRIC_GUITAR
+	発明
+	レオ・フェンダーが量産可能なソリッドボディ・エレキギターを設計・実用化した。
+	Leo Fender engineered and commercialized the mass-produced solid-body electric guitar.
+	1950
+	確定
+	LES_PAUL
+	ELECTRIC_GUITAR
+	発明
+	レス・ポールがソリッドボディ・エレキギターの試作と開発を先駆的に進めた。
+	Les Paul pioneered early solid-body electric guitar prototypes and designs.
+	1950
+	確定
+	LES_PAUL
+	MULTITRACK_RECORDING
+	発明
+	レス・ポールがテープによる多重録音（サウンド・オン・サウンド）と8トラック録音機の発想を実用化した。
+	Les Paul pioneered overdubbing and commissioned the first 8-track multitrack tape recorder.
+	1955
+	確定
+	BLUES
+	ROCK_AND_ROLL
+	系譜
+	ブルースの12小節形式と感情表現が、バックビートを強調したロックンロールへと直接継承された。
+	The 12-bar blues form and vocal grit fed directly into the birth of rock and roll.
+	1954
+	推定
+	RHYTHM
+	ROCK_AND_ROLL
+	可能にした
+	2拍目・4拍目を強調する強烈なバックビート（リズムの推進力）がロックンロールの成立を可能にした。
+	Andriving backbeat on beats 2 and 4 made the rhythmic energy of rock and roll possible.
+	1954
+	推定
+	DRUM_KIT
+	ROCK_AND_ROLL
+	可能にした
+	ドラムセットによる力強いバックビートの刻みがロックンロールのバンド演奏を可能にした。
+	The unified drum kit enabled the forceful backbeat central to rock and roll.
+	1954
+	推定
+	ELECTRIC_GUITAR
+	ROCK_AND_ROLL
+	可能にした
+	大音量バンドの中で歌やドラムに張り合えるエレキギターの登場が、ギター主導のロックンロールを可能にした。
+	The solid-body electric guitar enabled guitarists to cut through amplified bands, shaping rock and roll.
+	1954
+	推定
+	CHUCK_BERRY
+	ROCK_AND_ROLL
+	確立
+	チャック・ベリーがギターリフ中心の作曲と演奏スタイルでロックンロール様式を確立した。
+	Chuck Berry established the guitar-driven songwriting and riff vocabulary of rock and roll.
+	1955
+	確定
+	ELVIS_PRESLEY
+	ROCK_AND_ROLL
+	確立
+	エルヴィス・プレスリーがR&Bとカントリーを融合した歌唱でロックンロールを大衆様式として確立した。
+	Elvis Presley established rock and roll as a global popular style with his mid-1950s recordings.
+	1956
+	確定
+	ELVIS_PRESLEY
+	HEARTBREAK_HOTEL
+	制作
+	エルヴィス・プレスリーが1956年に『ハートブレイク・ホテル』を録音・発表した。
+	Elvis Presley recorded and released "Heartbreak Hotel" in 1956.
+	1956
+	確定
+	HEARTBREAK_HOTEL
+	ROCK_AND_ROLL
+	帰属
+	『ハートブレイク・ホテル』はロックンロール確立期を代表する作品である。
+	"Heartbreak Hotel" is a foundational hit of early rock and roll.
+	1956
+	確定
+	CHUCK_BERRY
+	JOHNNY_B_GOODE
+	制作
+	チャック・ベリーが1958年に『ジョニー・B・グッド』を作詞作曲・録音した。
+	Chuck Berry wrote and recorded "Johnny B. Goode" in 1958.
+	1958
+	確定
+	ELECTRIC_GUITAR
+	JOHNNY_B_GOODE
+	実現
+	ソリッド・エレキギターの歯切れ良いリフとソロが『ジョニー・B・グッド』を実現した。
+	Crisp amplified electric guitar riffs realized the signature sound of "Johnny B. Goode."
+	1958
+	確定
+	JOHNNY_B_GOODE
+	ROCK_AND_ROLL
+	帰属
+	『ジョニー・B・グッド』はロックンロール様式を象徴する規範的楽曲である。
+	"Johnny B. Goode" is the quintessential anthem of rock and roll.
+	1958
+	確定
+	ROCK_AND_ROLL
+	ROCK_MUSIC
+	系譜
+	1950年代のロックンロールが、より多様な編成・主題・スタジオ表現を持つ1960年代以降のロック様式へと継承・発展した。
+	1950s rock and roll evolved into the broader, album-oriented rock music tradition of the 1960s.
+	1964
+	推定
+	AMPLIFIER_OVERDRIVE
+	ROCK_MUSIC
+	可能にした
+	真空管アンプの歪み音色が、ロック特有の力強い持続音と攻撃的な音像を可能にした。
+	Tube amplifier overdrive enabled the sustained, aggressive electric guitar sound of rock music.
+	1964
+	推定
+	ROCK_MUSIC
+	PSYCHEDELIC_ROCK
+	系譜
+	ロックのバンド表現をスタジオ技術と実験音響へ押し広げた先としてサイケデリック・ロックが展開した。
+	Psychedelic rock branched out from 1960s rock through studio experimentation and expanded soundscapes.
+	1966
+	推定
+	MULTITRACK_RECORDING
+	PSYCHEDELIC_ROCK
+	可能にした
+	多重録音とテープ操作技術が、生演奏では不可能な重層的音空間を作るサイケデリック・ロックを可能にした。
+	Multitrack tape layering made the studio-crafted soundscapes of psychedelic rock possible.
+	1966
+	確定
+	GEORGE_MARTIN
+	SGT_PEPPER
+	制作
+	ジョージ・マーティンがザ・ビートルズと共に『サージェント・ペパーズ・ロンリー・ハーツ・クラブ・バンド』の制作・編曲を主導した。
+	George Martin produced and arranged "Sgt. Pepper's Lonely Hearts Club Band" with The Beatles.
+	1967
+	確定
+	JOHN_LENNON
+	SGT_PEPPER
+	制作
+	ジョン・レノンがザ・ビートルズの中核として『サージェント・ペパーズ・ロンリー・ハーツ・クラブ・バンド』を制作した。
+	John Lennon co-created "Sgt. Pepper's Lonely Hearts Club Band" as a core member of The Beatles.
+	1967
+	確定
+	MULTITRACK_RECORDING
+	SGT_PEPPER
+	実現
+	4トラック多重録音機のピンポン録音とテープ編集が同アルバムの革新的な音像を実現した。
+	Four-track multitrack overdubbing and tape splicing realized the sonic architecture of "Sgt. Pepper."
+	1967
+	確定
+	SGT_PEPPER
+	PSYCHEDELIC_ROCK
+	帰属
+	『サージェント・ペパーズ・ロンリー・ハーツ・クラブ・バンド』はサイケデリック・ロックの頂点を示す代表作である。
+	"Sgt. Pepper's Lonely Hearts Club Band" is a landmark masterpiece of psychedelic rock.
+	1967
+	確定
+	JIMI_HENDRIX
+	PSYCHEDELIC_ROCK
+	確立
+	ジミ・ヘンドリックスがフィードバックと歪みギターの革新によりサイケデリック・ロックのギター表現を確立した。
+	Jimi Hendrix established the electric guitar vocabulary of psychedelic rock.
+	1967
+	確定
+	JIMI_HENDRIX
+	PURPLE_HAZE
+	制作
+	ジミ・ヘンドリックスが1967年に『パープル・ヘイズ』を作曲・録音した。
+	Jimi Hendrix wrote and recorded "Purple Haze" in 1967.
+	1967
+	確定
+	AMPLIFIER_OVERDRIVE
+	PURPLE_HAZE
+	実現
+	歪んだ真空管アンプとファズによる音響が『パープル・ヘイズ』の荒々しいギター音を実現した。
+	Overdriven tube amplification and fuzz distortion realized the signature tone of "Purple Haze."
+	1967
+	確定
+	PURPLE_HAZE
+	PSYCHEDELIC_ROCK
+	帰属
+	『パープル・ヘイズ』はサイケデリック・ロックを代表する名曲である。
+	"Purple Haze" is a defining single of psychedelic rock.
+	1967
+	確定
+	RAMONES_ALBUM
+	PUNK_ROCK
+	帰属
+	『ラモーンズの激情』はパンク・ロックの原型を定めた代表作である。
+	"Ramones" (1976) is a foundational defining album of punk rock.
+	1976
+	確定
+	PUNK_ROCK
+	GRUNGE
+	系譜
+	パンク・ロックの反商業主義と生々しいギター表現が、1980年代末のグランジへと継承された。
+	Grunge inherited punk rock's raw, anti-commercial ethos and stripped-down energy.
+	1988
+	推定
+	KURT_COBAIN
+	GRUNGE
+	確立
+	カート・コバーンが静かなヴァースと爆音コーラスの対比でグランジ様式を確立した。
+	Kurt Cobain established grunge's defining loud-quiet-loud dynamic and aesthetic.
+	1991
+	確定
+	KURT_COBAIN
+	NEVERMIND
+	制作
+	カート・コバーンがニルヴァーナの中心として1991年に『ネヴァーマインド』を制作・発表した。
+	Kurt Cobain wrote and led the recording of Nirvana's "Nevermind" in 1991.
+	1991
+	確定
+	AMPLIFIER_OVERDRIVE
+	NEVERMIND
+	実現
+	激しく歪んだディストーション・ギターの厚い音壁が『ネヴァーマインド』のサウンドを実現した。
+	Heavy amplified guitar distortion realized the explosive sound of "Nevermind."
+	1991
+	確定
+	NEVERMIND
+	GRUNGE
+	帰属
+	『ネヴァーマインド』はグランジ様式を世界へ決定づけた代表作である。
+	"Nevermind" is the quintessential defining album of grunge.
+	1991
+	確定
+	③ エポック候補（時代の節目・再生用エピソード）
+* JOHNNY_B_GOODE（1958）
+エレキギターの鋭いリフが鳴り響いた瞬間、歌の伴奏だったギターが主役の座を奪った。チャック・ベリーが刻んだこの数小節が、その後のすべてのロックの設計図になった。
+* SGT_PEPPER（1967）
+ライブで再現できない音楽を作ってはいけないという常識を、ビートルズとジョージ・マーティンは多重録音テープの上で解き放った。録音スタジオそのものが新しい楽器になった年だった。
+* NEVERMIND（1991）
+磨き上げられたポップスが席巻していた1991年、シアトルの地下室から響いた歪んだギターと叫びが世界を一夜で塗り替えた。ロックが再び若者の生の感情と結びついた転換点だった。
+④ 保留・見送りとした候補（理由つき）
+   * ROCK_MUSIC → PUNK_ROCK［反動・放棄のため保留］
+パンク・ロックは1970年代の肥大化・様式化したプログレッシブ／アリーナ・ロックに対する「反動・原点回帰」として誕生した側面が強いため、DESIGN.md の「反動・放棄は系譜の線にしない」原則に従い 系譜 エッジを保留とした（RAMONES_ALBUM → PUNK_ROCK [帰属] と PUNK_ROCK → GRUNGE [系譜] は接続）。
+   * ラモーンズ（メンバー個人ノード）［保留］
+バンド作品 RAMONES_ALBUM を置いたが、ジョイ・ラモーン（1951）やジョニー・ラモーン（1948）の個人ノードは本ラウンドの規模（22ノード）に収めるため保留とした。
+   * ザ・ビーチ・ボーイズ／ブライアン・ウィルソン（『ペット・サウンズ』1966）［保留］
+『サージェント・ペパーズ』への影響関係は著名だが、人物・作品間の「影響を受けた気がする」線を避けつつ多重録音の系譜に焦点を絞るため、次ラウンド候補として保留した。
+   * 技法 → 技法の発展線（ELECTRIC_GUITAR → AMPLIFIER_OVERDRIVE 等）［現行8種スキーマに型がないため保留］
+DESIGN.md の未決事項「技法→技法の種別が8種にない」に従い線を引かず保留とした。
