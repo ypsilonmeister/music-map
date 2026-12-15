@@ -6,7 +6,7 @@ export const GROUP_COLORS = {
   'ポップス': 0xf28bb4,
   '民族・伝統': 0x7dd87d,
   '電子音楽': 0x9d6bff,
-;
+};
 
 export const EDGE_STYLES = {
   '師弟':     { color: 0xffd166, opacity: 0.9,  dash: null,   guideWidth: 5, guideDash: null,   lineStyle: 'solid' },
