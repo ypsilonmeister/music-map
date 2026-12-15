@@ -1,0 +1,398 @@
+﻿W-406 音楽の関連地図 第2ラウンド：ハーモニーの枝（かなめ）
+担当: かなめ（Claude）／作成: 2026-12-15 JST／対象: ypsilonmeister/music-map（現行 nodes_merged.csv 69ノード・84エッジを確認）
+規模: 新規ノード22・新規エッジ27。HARMONY から出ていた2本（対位法・ビバップ）に、三和音→長短調→機能和声の理論の鎖と、半音階→トリスタン、平行和音・全音音階→ドビュッシーの枝を足した。
+既存ノードへの接続: HARMONY、BAROQUE_MUSIC（2本）。ROMANTIC_MUSIC は同時に作業した W-413 で提案した仮 id。19世紀の人物・作品の流れ（シューベルト〜ブラームス）は W-413 に分け、ここではワーグナーとドビュッシーだけを和声の観点で置いた。
+確認状況: ツァルリーノ・ラモー・リーマン・モンテヴェルディの生年、『和声論』1722年、機能和声の1893年、第二作法の1603/1605年、トリスタンの作曲1857〜59・初演1865、『牧神』1894年は英語版 Wikipedia の導入文で照合した。全音音階の1842年と『帆』の年は知識ベースのみで未照合。wiki 列はこの列構成に無いため、各ノードの英語版ページ名は name_en から辿れる。
+① 新規ノード一覧
+id
+	日本語名
+	name_en
+	分野
+	年
+	年確度
+	説明
+	desc_en
+	ZARLINO
+	ジョゼッフォ・ツァルリーノ（人物）
+	Gioseffo Zarlino
+	理論
+	1517
+	確定
+	ヴェネツィアの理論家・作曲家。長三和音と短三和音を和声の基礎に据え、対位法の規則を体系化した。生日は1月31日説と3月22日説があるが年は1517で一致。
+	Venetian theorist and composer who made the major and minor triads the basis of harmony and systematised the rules of counterpoint. His birth date is given as 31 January or 22 March, but the year 1517 is agreed.
+	LE_ISTITUTIONI_HARMONICHE
+	『ハルモニア教程』（作品）
+	Le istitutioni harmoniche
+	理論
+	1558
+	確定
+	ツァルリーノの主著（1558年刊）。5度と3度の比から長・短の三和音を説明し、旋法と対位法を一冊にまとめた。
+	Zarlino's main treatise (1558). It explains the major and minor triads from the ratios of fifths and thirds and brings modes and counterpoint together in one book.
+	TRIAD_THEORY
+	三和音の理論（技法）
+	Theory of the triad
+	理論
+	1558
+	推定
+	根音・3度・5度の三つの音を和声の単位とみなす考え方。ツァルリーノが長短の三和音を対にして論じた年を代理値とする。
+	The idea that root, third and fifth form the basic unit of harmony. The year is a proxy for Zarlino's paired treatment of major and minor triads.
+	BASSO_CONTINUO
+	通奏低音（技法）
+	Basso continuo
+	理論
+	1600
+	推定
+	低音の旋律に数字で和音を示し、鍵盤奏者らが即興で和音を補う書き方。和音を縦に考える習慣を作った。年はバロック期の始まりに置いた代理値。
+	A bass line with figures indicating the chords, which keyboard players and others filled in. It made vertical chord thinking routine. The year is a proxy for the start of the Baroque.
+	MONTEVERDI
+	クラウディオ・モンテヴェルディ（人物）
+	Claudio Monteverdi
+	クラシック
+	1567
+	確定
+	ルネサンスからバロックへの橋渡しをした作曲家。言葉の表現のためなら不協和音の扱いを緩めてよいと主張した。年は洗礼の年（1567年5月15日）。
+	Composer who bridged the Renaissance and Baroque, arguing that the treatment of dissonance may be relaxed to serve the words. The year is that of his baptism (15 May 1567).
+	SECONDA_PRATICA
+	第二作法（セコンダ・プラティカ）（技法）
+	Seconda pratica
+	理論
+	1605
+	確定
+	歌詞の感情を優先し、準備のない不協和音も認める新しい作曲法。アルトゥージの批判（1603年に語が初出）に、モンテヴェルディがマドリガーレ集第5巻（1605年）の序文で答えた。
+	A new way of composing that put the words first and allowed unprepared dissonance. The term first appears in Artusi's critique (1603); Monteverdi answered in the preface to his Fifth Book of Madrigals (1605).
+	MAJOR_MINOR_TONALITY
+	長短調の調性（技法）
+	Major-minor tonality
+	理論
+	1680
+	推定
+	教会旋法に代わり、長調と短調の二つだけで主音への引力を組み立てる仕組み。17世紀後半に定着した。年はコレッリの時代に置いた代理値。
+	The system that replaced the church modes with just major and minor keys, organised around the pull toward a tonic. It settled in the late 17th century; the year is a proxy for Corelli's time.
+	RAMEAU
+	ジャン＝フィリップ・ラモー（人物）
+	Jean-Philippe Rameau
+	理論
+	1683
+	確定
+	フランスの作曲家・理論家。和音には転回しても変わらない根音があると説き、和声を一つの原理から説明しようとした。
+	French composer and theorist who argued that a chord keeps the same root through its inversions, and tried to explain harmony from a single principle.
+	TRAITE_DE_L_HARMONIE
+	『和声論』（作品）
+	Traité de l'harmonie
+	理論
+	1722
+	確定
+	ラモーの最初の理論書（1722年パリ刊）。基礎低音の考え方を示し、近代の和声理論の出発点になった。
+	Rameau's first treatise (Paris, 1722). It set out the fundamental bass and became the starting point of modern harmonic theory.
+	FUNDAMENTAL_BASS
+	基礎低音（技法）
+	Fundamental bass
+	理論
+	1722
+	確定
+	実際に鳴る低音とは別に、和音の根音をつないだ見えない低音を考える分析法。和音進行を根音の動きとして説明する。
+	An analytical bass line formed by the roots of the chords, separate from the sounding bass, which explains progressions as root motion.
+	HUGO_RIEMANN
+	フーゴー・リーマン（人物）
+	Hugo Riemann
+	理論
+	1849
+	確定
+	ドイツの音楽学者。和音をトニカ・ドミナント・サブドミナントの三つの働きに分ける機能和声の理論を作った。
+	German musicologist who created the theory of harmonic function, dividing chords into tonic, dominant and subdominant roles.
+	FUNCTIONAL_HARMONY
+	機能和声（技法）
+	Functional harmony
+	理論
+	1893
+	確定
+	和音を主音との関係で三つの機能（T・D・S）に分けて捉える理論。リーマン『簡易和声学』（1893年）で示された。
+	A theory that groups chords into three functions (T, D, S) by their relation to the tonic, set out in Riemann's Vereinfachte Harmonielehre (1893).
+	CLASSICAL_STYLE
+	古典派（様式）
+	Classical style
+	クラシック
+	1750
+	推定
+	長短調の明快な和声進行と均整のとれた形式（ソナタ形式など）を土台にした様式。ハイドン・モーツァルト・ベートーヴェンの時代。年はバッハの没年に置いた代理値。
+	A style built on clear major-minor progressions and balanced forms such as sonata form; the age of Haydn, Mozart and Beethoven. The year is a proxy set at Bach's death.
+	WAGNER
+	リヒャルト・ワーグナー（人物）
+	Richard Wagner
+	クラシック
+	1813
+	確定
+	ドイツの作曲家。解決を先送りし続ける半音階的な和声で、調性の枠を内側から押し広げた。
+	German composer whose chromatic harmony, constantly delaying resolution, stretched tonality from within.
+	TRISTAN_UND_ISOLDE
+	トリスタンとイゾルデ（作品）
+	Tristan und Isolde
+	クラシック
+	1859
+	確定
+	ワーグナーの楽劇。1857〜59年に作曲、初演は1865年。冒頭の「トリスタン和音」は機能では説明しきれない響きとして和声史の分岐点になった。年は完成年。
+	Wagner's music drama, composed 1857-59 and premiered in 1865. Its opening 'Tristan chord' resists functional explanation and marks a turning point in the history of harmony. The year is the year of completion.
+	CHROMATIC_HARMONY
+	半音階和声の拡大（技法）
+	Extended chromatic harmony
+	理論
+	1859
+	推定
+	半音の動きと借用和音を重ね、どの調にいるかを曖昧にしていく和声法。リストやショパンにも見られるが、年は『トリスタン』完成年に置いた代理値。
+	Harmony that layers half-step motion and borrowed chords until the key becomes ambiguous. It also appears in Liszt and Chopin; the year is a proxy at the completion of Tristan.
+	DEBUSSY
+	クロード・ドビュッシー（人物）
+	Claude Debussy
+	クラシック
+	1862
+	確定
+	フランスの作曲家。和音を解決させる前提を外し、響きそのものの色として和音を並べた。
+	French composer who dropped the assumption that chords must resolve and placed them side by side as colours of sound.
+	PRELUDE_FAUNE
+	牧神の午後への前奏曲（作品）
+	Prélude à l'après-midi d'un faune
+	クラシック
+	1894
+	確定
+	ドビュッシーの管弦楽曲。1894年作曲、同年12月22日パリ初演。冒頭のフルート独奏から調の重心がぼやけ、20世紀音楽の始まりともいわれる。
+	Debussy's orchestral piece, composed and premiered in Paris (22 December) in 1894. From the opening flute solo the tonal centre blurs; it is often called the start of 20th-century music.
+	NONFUNCTIONAL_HARMONY
+	平行和音と機能から離れた和声（技法）
+	Parallel chords and non-functional harmony
+	理論
+	1894
+	推定
+	和音を同じ形のまま平行移動させ、トニカへの解決を求めない書き方。年は『牧神』の年に置いた代理値。
+	Moving chords in parallel without changing their shape and without seeking resolution to the tonic. The year is a proxy set at the Faune.
+	WHOLE_TONE_SCALE
+	全音音階（技法）
+	Whole-tone scale
+	理論
+	1842
+	推定
+	全音だけで並ぶ6音の音階。主音が決まらず浮遊する響きになる。年はグリンカ『ルスランとリュドミラ』（1842年）での使用とする通説による（一次文献未照合）。
+	A six-note scale made only of whole tones, with no clear tonic and a floating sound. The year follows the common account of its use in Glinka's Ruslan and Lyudmila (1842); not checked against primary sources.
+	VOILES
+	帆（前奏曲集第1巻）（作品）
+	Voiles (Préludes, Book 1)
+	クラシック
+	1909
+	推定
+	ドビュッシーのピアノ前奏曲。中間部の短い五音音階を除き、ほぼ全音音階だけで書かれている。1909年末作曲、1910年出版。
+	Debussy's piano prelude, written almost entirely in the whole-tone scale apart from a short pentatonic middle section. Composed at the end of 1909, published 1910.
+	IMPRESSIONISM_MUSIC
+	印象主義音楽（様式）
+	Impressionism in music
+	クラシック
+	1894
+	推定
+	輪郭よりも響きの色と移ろいを重んじる様式。ドビュッシー本人はこの呼び名を嫌った。年は『牧神』初演に置いた代理値。
+	A style that values colour and shifting sound over clear outline. Debussy himself disliked the label. The year is a proxy at the premiere of the Faune.
+	② 新規エッジ一覧
+始点
+	終点
+	種別
+	根拠
+	basis_en
+	関係年
+	年確度
+	HARMONY
+	TRIAD_THEORY
+	可能にした
+	複数の音を重ねる実践の積み重ねが、三和音を単位とみなす理論の前提になった。
+	Centuries of sounding notes together were the precondition for treating the triad as a unit.
+	1558
+	推定
+	ZARLINO
+	LE_ISTITUTIONI_HARMONICHE
+	制作
+	ツァルリーノの著書（1558年刊）。
+	Zarlino's book (1558).
+	1558
+	確定
+	ZARLINO
+	TRIAD_THEORY
+	確立
+	『ハルモニア教程』で長短の三和音を対にして和声の基礎に据えた。
+	In Le istitutioni harmoniche he set the major and minor triads side by side as the basis of harmony.
+	1558
+	確定
+	TRIAD_THEORY
+	MAJOR_MINOR_TONALITY
+	可能にした
+	長三和音・短三和音という二つの型が、長調・短調の二つの調に整理される土台になった。
+	The two triad types became the basis for organising music into just two kinds of key.
+	1680
+	推定
+	BASSO_CONTINUO
+	MAJOR_MINOR_TONALITY
+	可能にした
+	低音と数字で和音を指定する習慣が、和音の進行で調を組み立てる考え方を育てた。
+	Specifying chords by bass and figures fostered building keys out of chord progressions.
+	1680
+	推定
+	BASSO_CONTINUO
+	BAROQUE_MUSIC
+	可能にした
+	通奏低音はバロック音楽のほぼすべての編成に共通する土台。
+	Basso continuo is the common foundation of almost every Baroque ensemble.
+	1600
+	推定
+	MONTEVERDI
+	SECONDA_PRATICA
+	確立
+	マドリガーレ集第5巻（1605年）の序文で第二作法を自らの立場として宣言した。
+	He declared the seconda pratica as his own position in the preface to the Fifth Book of Madrigals (1605).
+	1605
+	確定
+	SECONDA_PRATICA
+	BAROQUE_MUSIC
+	可能にした
+	言葉のための自由な不協和音の扱いが、モノディとオペラを含むバロックの劇的表現を開いた。
+	Freer dissonance in the service of words opened the dramatic expression of the Baroque, including monody and opera.
+	1605
+	推定
+	RAMEAU
+	TRAITE_DE_L_HARMONIE
+	制作
+	ラモーの第一の理論書（1722年）。
+	Rameau's first treatise (1722).
+	1722
+	確定
+	RAMEAU
+	FUNDAMENTAL_BASS
+	発明
+	『和声論』で根音の連なりとしての基礎低音を提唱した。
+	He proposed the fundamental bass, a line of chord roots, in the Traité.
+	1722
+	確定
+	TRIAD_THEORY
+	FUNDAMENTAL_BASS
+	可能にした
+	三和音を単位とみなす考えがあって初めて、転回形にも共通する根音が定義できた。
+	Only once the triad was a unit could a root shared by its inversions be defined.
+	1722
+	推定
+	HUGO_RIEMANN
+	FUNCTIONAL_HARMONY
+	発明
+	『簡易和声学』（1893年）で和音の機能という用語と枠組みを示した。
+	He introduced the term and framework of harmonic function in Vereinfachte Harmonielehre (1893).
+	1893
+	確定
+	FUNDAMENTAL_BASS
+	FUNCTIONAL_HARMONY
+	可能にした
+	根音の動きで進行を説明するラモーの方法を、リーマンは三つの機能に整理した。
+	Riemann reorganised Rameau's root-motion account of progressions into three functions.
+	1893
+	推定
+	MAJOR_MINOR_TONALITY
+	CLASSICAL_STYLE
+	可能にした
+	主音への明快な引力がソナタ形式の調の対比と回帰を支えた。
+	A clear pull to the tonic underpins the key contrast and return of sonata form.
+	1750
+	推定
+	BAROQUE_MUSIC
+	CLASSICAL_STYLE
+	系譜
+	通奏低音と対位法の時代から、旋律と伴奏を分けた明快な様式へ移った。
+	Music moved from the age of continuo and counterpoint to a clearer melody-and-accompaniment style.
+	1750
+	推定
+	MAJOR_MINOR_TONALITY
+	CHROMATIC_HARMONY
+	可能にした
+	半音階和声は長短調の枠の中で解決を先送りする技法であり、調性を前提とする。
+	Chromatic harmony delays resolution within major-minor tonality and presupposes it.
+	1859
+	推定
+	WAGNER
+	TRISTAN_UND_ISOLDE
+	制作
+	1857〜59年作曲。
+	Composed 1857-59.
+	1859
+	確定
+	CHROMATIC_HARMONY
+	TRISTAN_UND_ISOLDE
+	実現
+	トリスタン和音と終わりのない解決の先送り。
+	The Tristan chord and endlessly postponed resolution.
+	1859
+	確定
+	DEBUSSY
+	PRELUDE_FAUNE
+	制作
+	1894年作曲・初演。
+	Composed and premiered in 1894.
+	1894
+	確定
+	NONFUNCTIONAL_HARMONY
+	PRELUDE_FAUNE
+	実現
+	解決を求めない和音の連なりと、調の重心のぼかし。
+	Chords that do not seek resolution and a blurred tonal centre.
+	1894
+	推定
+	DEBUSSY
+	IMPRESSIONISM_MUSIC
+	確立
+	ドビュッシーの作品群がこの呼び名の中心にある（本人は呼び名を嫌った）。
+	Debussy's works are the core of the label, which he himself disliked.
+	1894
+	推定
+	PRELUDE_FAUNE
+	IMPRESSIONISM_MUSIC
+	帰属
+	印象主義音楽の代表作。
+	A representative work of musical Impressionism.
+	1894
+	確定
+	DEBUSSY
+	VOILES
+	制作
+	前奏曲集第1巻の第2曲。
+	The second piece of Préludes, Book 1.
+	1909
+	推定
+	WHOLE_TONE_SCALE
+	VOILES
+	実現
+	ほぼ全編が全音音階で書かれている。
+	Written almost entirely in the whole-tone scale.
+	1909
+	確定
+	VOILES
+	IMPRESSIONISM_MUSIC
+	帰属
+	印象主義の語法を示すピアノ曲。
+	A piano piece showing the Impressionist idiom.
+	1909
+	推定
+	WHOLE_TONE_SCALE
+	IMPRESSIONISM_MUSIC
+	可能にした
+	主音の定まらない音階が、浮遊する響きの素材になった。
+	A scale with no fixed tonic supplied the material for a floating sound.
+	1894
+	推定
+	TRISTAN_UND_ISOLDE
+	ROMANTIC_MUSIC
+	帰属
+	後期ロマン派の代表作。終点は W-413（かなめ）で提案した仮 id。
+	A key late-Romantic work. The target is the provisional id proposed in W-413 (Kaname).
+	1859
+	確定
+	③ エポック候補（任意）
+* 1722 『和声論』— ラモーが「和音には根音がある」と書いた年。ばらばらの響きの規則が、一つの原理から説明される学問になった。
+* 1865 『トリスタンとイゾルデ』初演 — 最初の和音が解決しないまま、4時間の楽劇が始まった。調性の家に初めてひびが入った夜。（ノード年は完成年1859。エポック年を初演に置くか完成に置くかは統合側の判断）
+④ 保留・見送り（理由つき）
+* 保留: CHROMATIC_HARMONY → NONFUNCTIONAL_HARMONY［可能にした］。ドビュッシーはワーグナーに傾倒した後に離れており、継承とも反動とも読める。反動の線は引かない規律に従い保留。
+* 保留: ROMANTIC_MUSIC → IMPRESSIONISM_MUSIC［系譜］。同じ理由（後期ロマン派への反発を含む）。
+* 保留: 不協和音の解放（シェーンベルク、1926年の語）。依頼の範囲（ドビュッシーまで）の外。探究学舎第5章の「協和と不協和」の続きとして次ラウンドの候補。
+* 保留: オルガヌム・ファーブルドン・イギリスの3度和音（コンテナンス・アングロワーズ）。HARMONY の年がすでにオルガヌムに置かれており、三和音理論の手前の段として足せるが、年の根拠を照合できていない。
+* 見送り: TRISTAN_CHORD を技法ノードとして独立させる案。作品ノードの説明で足りると判断。
+* 見送り: ERNEST_GUIRAUD → DEBUSSY［師弟］、WEINLIG → WAGNER［師弟］。記録はあるが和声の枝の説明に寄与が小さく、人物ノードが孤立するため今回は入れない（入れるなら W-413 の師弟の鎖と一緒に）。
+* 見送り: 十二平均律と全音音階・長短調の接続。数の一致（12）で系譜を引かない規律に従う。

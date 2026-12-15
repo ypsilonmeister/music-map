@@ -97,3 +97,62 @@ TALA,HINDUSTANI_MUSIC,可能にした,即興と演奏の拍節を組織する,W-
 TALA,CARNATIC_MUSIC,可能にした,南インドの反復拍節を組織する,W-408,1250,推定,Tala structures recurring rhythmic cycles in southern music.
 EWE_CROSS_RHYTHM,EWE_DANCE_DRUMMING,可能にした,複数の打奏パターンが舞踊伴奏を構成する,W-408,1959,推定,Interlocking rhythmic parts organize dance accompaniment.
 MELODY,GAGAKU,可能にした,管弦の旋律が宮廷音楽の楽曲を構成する,W-408,800,推定,Instrumental melodies constitute the court repertoire.
+HAYDN,BEETHOVEN,師弟,1792年からウィーンでハイドンに作曲を習った,W-413,1792,確定,Studied composition with Haydn in Vienna from 1792.
+SALIERI,BEETHOVEN,師弟,1799年頃から数年、イタリア語の声楽作曲をサリエリに習った,W-413,1799,推定,Studied Italian vocal composition with Salieri for some years from about 1799.
+BEETHOVEN,CZERNY,師弟,1801年頃からチェルニーにピアノを教えた,W-413,1801,推定,Taught Czerny piano from about 1801.
+CZERNY,LISZT,師弟,1822年、ウィーンで少年リストにピアノを教えた,W-413,1822,確定,Taught the boy Liszt piano in Vienna in 1822.
+SALIERI,LISZT,師弟,1822年、ウィーンでリストに作曲を教えた,W-413,1822,確定,Taught Liszt composition in Vienna in 1822.
+SALIERI,SCHUBERT,師弟,宮廷礼拝堂の少年聖歌隊員だった1808年頃から1816年頃までサリエリに学んだ,W-413,1808,推定,"Studied with Salieri from about 1808, as a court chapel choirboy, until about 1816."
+SCHUBERT,GRETCHEN_AM_SPINNRADE,制作,1814年10月19日作曲,W-413,1814,確定,Composed 19 October 1814.
+SCHUBERT,WINTERREISE,制作,1827年作曲,W-413,1827,確定,Composed 1827.
+SCHUBERT,GERMAN_LIED,確立,詩とピアノを対等に結ぶ歌曲を600曲以上書き、ドイツ・リートの型を作った,W-413,1814,推定,"His 600-plus songs, joining poem and piano as equals, set the pattern of the German Lied."
+GRETCHEN_AM_SPINNRADE,GERMAN_LIED,帰属,ドイツ・リートの出発点とされる一曲,W-413,1814,確定,Often treated as the starting point of the German Lied.
+WINTERREISE,GERMAN_LIED,帰属,連作歌曲集の代表作,W-413,1827,確定,A central song cycle.
+WIECK,SCHUMANN,師弟,1830年からヴィークの家に住み込んでピアノを習った,W-413,1830,確定,Lived and studied piano with Wieck from 1830.
+SCHUMANN,DICHTERLIEBE,制作,1840年作曲,W-413,1840,確定,Composed 1840.
+DICHTERLIEBE,GERMAN_LIED,帰属,シューベルト後のリートの代表作,W-413,1840,確定,A central Lied cycle after Schubert.
+GERMAN_LIED,ROMANTIC_MUSIC,帰属,ロマン派を代表する分野のひとつ,W-413,1820,推定,One of the defining genres of Romanticism.
+JOHN_FIELD,NOCTURNE,確立,ノクターンの名をピアノの小品に最初に用いた,W-413,1812,推定,First to give the name nocturne to a piano piece.
+ELSNER,CHOPIN,師弟,ワルシャワ音楽院（1826〜29年）で作曲を教えた,W-413,1826,確定,Taught Chopin composition at the Warsaw conservatory (1826-29).
+CHOPIN,CHOPIN_NOCTURNES_OP9,制作,1831〜32年作曲、1832年出版,W-413,1832,確定,"Written 1831-32, published 1832."
+CHOPIN_NOCTURNES_OP9,NOCTURNE,帰属,フィールドの形を受け継いだショパン最初のノクターン集,W-413,1832,確定,"Chopin's first nocturnes, in the form Field established."
+CHOPIN,CHOPIN_ETUDES_OP10,制作,1829〜32年頃作曲、1833年出版,W-413,1833,確定,"Written about 1829-32, published 1833."
+CHOPIN_ETUDES_OP10,ROMANTIC_MUSIC,帰属,ロマン派ピアノ音楽の代表作,W-413,1833,確定,A key work of Romantic piano music.
+NOCTURNE,ROMANTIC_MUSIC,帰属,ロマン派の性格的小品の代表,W-413,1812,推定,A typical Romantic character piece.
+BERLIOZ,SYMPHONIE_FANTASTIQUE,制作,1830年作曲・初演,W-413,1830,確定,Composed and premiered in 1830.
+SYMPHONIE_FANTASTIQUE,ROMANTIC_MUSIC,帰属,物語をもつロマン派の交響曲の代表作,W-413,1830,確定,A key Romantic programme symphony.
+LISZT,SYMPHONIC_POEM,確立,交響詩という名称と形式を作り、13曲を書いた,W-413,1854,確定,Created the name and form of the symphonic poem and wrote thirteen of them.
+LISZT,LES_PRELUDES,制作,1854年初演,W-413,1854,確定,Premiered 1854.
+LES_PRELUDES,SYMPHONIC_POEM,帰属,リストの交響詩第3番,W-413,1854,確定,Liszt's third symphonic poem.
+SYMPHONIC_POEM,ROMANTIC_MUSIC,帰属,ロマン派の標題音楽の形式,W-413,1854,確定,A Romantic programmatic form.
+MARXSEN,BRAHMS,師弟,少年期のブラームスにハンブルクでピアノと作曲を教えた,W-413,1843,推定,Taught the young Brahms piano and composition in Hamburg.
+BRAHMS,BRAHMS_SYMPHONY_1,制作,1876年完成・初演,W-413,1876,確定,Completed and premiered in 1876.
+BRAHMS_SYMPHONY_1,ROMANTIC_MUSIC,帰属,ロマン派の交響曲,W-413,1876,確定,A Romantic symphony.
+CLASSICAL_STYLE,ROMANTIC_MUSIC,系譜,古典派の形式と和声を土台に、感情と標題を前面に出す様式へ移った,W-413,1820,推定,Music moved from Classical form and harmony to a style foregrounding feeling and programme.
+HARMONY,TRIAD_THEORY,可能にした,複数の音を重ねる実践の積み重ねが、三和音を単位とみなす理論の前提になった,W-406,1558,推定,Centuries of sounding notes together were the precondition for treating the triad as a unit.
+ZARLINO,LE_ISTITUTIONI_HARMONICHE,制作,ツァルリーノの著書（1558年刊）,W-406,1558,確定,Zarlino's book (1558).
+ZARLINO,TRIAD_THEORY,確立,『ハルモニア教程』で長短の三和音を対にして和声の基礎に据えた,W-406,1558,確定,In Le istitutioni harmoniche he set the major and minor triads side by side as the basis of harmony.
+TRIAD_THEORY,MAJOR_MINOR_TONALITY,可能にした,長三和音・短三和音という二つの型が、長調・短調の二つの調に整理される土台になった,W-406,1680,推定,The two triad types became the basis for organising music into just two kinds of key.
+BASSO_CONTINUO,MAJOR_MINOR_TONALITY,可能にした,低音と数字で和音を指定する習慣が、和音の進行で調を組み立てる考え方を育てた,W-406,1680,推定,Specifying chords by bass and figures fostered building keys out of chord progressions.
+BASSO_CONTINUO,BAROQUE_MUSIC,可能にした,通奏低音はバロック音楽のほぼすべての編成に共通する土台,W-406,1600,推定,Basso continuo is the common foundation of almost every Baroque ensemble.
+MONTEVERDI,SECONDA_PRATICA,確立,マドリガーレ集第5巻（1605年）の序文で第二作法を自らの立場として宣言した,W-406,1605,確定,He declared the seconda pratica as his own position in the preface to the Fifth Book of Madrigals (1605).
+SECONDA_PRATICA,BAROQUE_MUSIC,可能にした,言葉のための自由な不協和音の扱いが、モノディとオペラを含むバロックの劇的表現を開いた,W-406,1605,推定,"Freer dissonance in the service of words opened the dramatic expression of the Baroque, including monody and opera."
+RAMEAU,TRAITE_DE_L_HARMONIE,制作,ラモーの第一の理論書（1722年）,W-406,1722,確定,Rameau's first treatise (1722).
+RAMEAU,FUNDAMENTAL_BASS,発明,『和声論』で根音の連なりとしての基礎低音を提唱した,W-406,1722,確定,"He proposed the fundamental bass, a line of chord roots, in the Traité."
+TRIAD_THEORY,FUNDAMENTAL_BASS,可能にした,三和音を単位とみなす考えがあって初めて、転回形にも共通する根音が定義できた,W-406,1722,推定,Only once the triad was a unit could a root shared by its inversions be defined.
+HUGO_RIEMANN,FUNCTIONAL_HARMONY,発明,『簡易和声学』（1893年）で和音の機能という用語と枠組みを示した,W-406,1893,確定,He introduced the term and framework of harmonic function in Vereinfachte Harmonielehre (1893).
+FUNDAMENTAL_BASS,FUNCTIONAL_HARMONY,可能にした,根音の動きで進行を説明するラモーの方法を、リーマンは三つの機能に整理した,W-406,1893,推定,Riemann reorganised Rameau's root-motion account of progressions into three functions.
+MAJOR_MINOR_TONALITY,CLASSICAL_STYLE,可能にした,主音への明快な引力がソナタ形式の調の対比と回帰を支えた,W-406,1750,推定,A clear pull to the tonic underpins the key contrast and return of sonata form.
+BAROQUE_MUSIC,CLASSICAL_STYLE,系譜,通奏低音と対位法の時代から、旋律と伴奏を分けた明快な様式へ移った,W-406,1750,推定,Music moved from the age of continuo and counterpoint to a clearer melody-and-accompaniment style.
+MAJOR_MINOR_TONALITY,CHROMATIC_HARMONY,可能にした,半音階和声は長短調の枠の中で解決を先送りする技法であり、調性を前提とする,W-406,1859,推定,Chromatic harmony delays resolution within major-minor tonality and presupposes it.
+WAGNER,TRISTAN_UND_ISOLDE,制作,1857〜59年作曲,W-406,1859,確定,Composed 1857-59.
+CHROMATIC_HARMONY,TRISTAN_UND_ISOLDE,実現,トリスタン和音と終わりのない解決の先送り,W-406,1859,確定,The Tristan chord and endlessly postponed resolution.
+DEBUSSY,PRELUDE_FAUNE,制作,1894年作曲・初演,W-406,1894,確定,Composed and premiered in 1894.
+NONFUNCTIONAL_HARMONY,PRELUDE_FAUNE,実現,解決を求めない和音の連なりと、調の重心のぼかし,W-406,1894,推定,Chords that do not seek resolution and a blurred tonal centre.
+DEBUSSY,IMPRESSIONISM_MUSIC,確立,ドビュッシーの作品群がこの呼び名の中心にある（本人は呼び名を嫌った）,W-406,1894,推定,"Debussy's works are the core of the label, which he himself disliked."
+PRELUDE_FAUNE,IMPRESSIONISM_MUSIC,帰属,印象主義音楽の代表作,W-406,1894,確定,A representative work of musical Impressionism.
+DEBUSSY,VOILES,制作,前奏曲集第1巻の第2曲,W-406,1909,推定,"The second piece of Préludes, Book 1."
+WHOLE_TONE_SCALE,VOILES,実現,ほぼ全編が全音音階で書かれている,W-406,1909,確定,Written almost entirely in the whole-tone scale.
+VOILES,IMPRESSIONISM_MUSIC,帰属,印象主義の語法を示すピアノ曲,W-406,1909,推定,A piano piece showing the Impressionist idiom.
+WHOLE_TONE_SCALE,IMPRESSIONISM_MUSIC,可能にした,主音の定まらない音階が、浮遊する響きの素材になった,W-406,1894,推定,A scale with no fixed tonic supplied the material for a floating sound.
+TRISTAN_UND_ISOLDE,ROMANTIC_MUSIC,帰属,後期ロマン派の代表作,W-406,1859,確定,A key late-Romantic work.

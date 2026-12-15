@@ -1,0 +1,519 @@
+﻿W-413 音楽の関連地図：19世紀クラシックの人物と作品（かなめ）
+担当: かなめ（Claude）／作成: 2026-12-15 JST／対象: ypsilonmeister/music-map（現行 nodes_merged.csv 69ノードを確認。新規 id はいずれも既存と重複しない）
+規模: 新規ノード26（人物13・作品9・様式4）・新規エッジ32（うち師弟9）。バッハ（1685）とストラヴィンスキー（1882）の間に、ハイドン→ベートーヴェン→チェルニー→リスト、サリエリ→ベートーヴェン／シューベルト／リストの師弟の網と、リート・ノクターン・交響詩の3つの様式を置いた。
+W-406 との分担: ワーグナーとドビュッシー、和声理論（機能和声・半音階）は W-406 側に置いた。古典派（CLASSICAL_STYLE）は W-406 の仮 id で、ここからロマン派への系譜を引いている。両方を取り込めば、古典派→ロマン派→（トリスタン）→印象主義の流れがつながる。
+確認状況: サリエリ・チェルニー・ヴィーク・マルクスゼン・フィールド・エルスネルの生年、『グレートヒェン』1814年10月19日、『冬の旅』、『詩人の恋』1840年、ノクターン作品9（1832年出版）、『前奏曲』1854年初演、『幻想交響曲』1830年は英語版 Wikipedia の導入文で照合した。ノクターンの1812年、師弟の関係年（1799・1801・1808・1843）、ブラームスの1876年は知識ベースで、一次文献は未照合。
+(1) ノード一覧
+id
+	名前
+	分野
+	種別
+	一言
+	年
+	年確度
+	英語名
+	英語説明
+	wikiリンク
+	HAYDN
+	ヨーゼフ・ハイドン
+	クラシック
+	人物
+	交響曲と弦楽四重奏の形を整えた古典派の作曲家。1792年から若いベートーヴェンに作曲を教えた。
+	1732
+	確定
+	Joseph Haydn
+	Classical composer who shaped the symphony and string quartet, and taught composition to the young Beethoven from 1792.
+	https://en.wikipedia.org/wiki/Joseph_Haydn
+	SALIERI
+	アントニオ・サリエリ
+	クラシック
+	人物
+	ウィーン宮廷楽長を務めたイタリアの作曲家・教師。ベートーヴェン、シューベルト、リストの3人を教えた。
+	1750
+	確定
+	Antonio Salieri
+	Italian composer and Viennese court Kapellmeister who taught Beethoven, Schubert and Liszt.
+	https://en.wikipedia.org/wiki/Antonio_Salieri
+	BEETHOVEN
+	ルートヴィヒ・ヴァン・ベートーヴェン
+	クラシック
+	人物
+	古典派の形式を限界まで押し広げ、ロマン派への橋を架けた作曲家。年は洗礼の年（1770年12月17日）。
+	1770
+	確定
+	Ludwig van Beethoven
+	Composer who pushed Classical forms to their limits and built the bridge to Romanticism. The year is that of his baptism (17 December 1770).
+	https://en.wikipedia.org/wiki/Ludwig_van_Beethoven
+	CZERNY
+	カール・チェルニー
+	クラシック
+	人物
+	ベートーヴェンの弟子で、練習曲で知られるピアノ教師。少年リストを教えた。
+	1791
+	確定
+	Carl Czerny
+	Beethoven's pupil and a piano teacher known for his études, who taught the boy Liszt.
+	https://en.wikipedia.org/wiki/Carl_Czerny
+	ROMANTIC_MUSIC
+	ロマン派音楽（様式）
+	クラシック
+	様式
+	個人の感情・自然・文学を前面に出した19世紀の音楽。歌曲やピアノの小品、標題をもつ管弦楽が育った。年はシューベルトの歌曲とベートーヴェン後期が並ぶ頃に置いた代理値。
+	1820
+	推定
+	Romantic music
+	19th-century music that foregrounded personal feeling, nature and literature, fostering the Lied, short piano pieces and programmatic orchestral music. The year is a proxy for the time of Schubert's songs and late Beethoven.
+	https://en.wikipedia.org/wiki/Romantic_music
+	SCHUBERT
+	フランツ・シューベルト
+	クラシック
+	人物
+	600曲を超える歌曲を書いたウィーンの作曲家。詩とピアノ伴奏を対等に結んだ。
+	1797
+	確定
+	Franz Schubert
+	Viennese composer of more than 600 songs, who joined poem and piano accompaniment as equals.
+	https://en.wikipedia.org/wiki/Franz_Schubert
+	GERMAN_LIED
+	ドイツ・リート（様式）
+	クラシック
+	様式
+	ドイツ語の詩にピアノ伴奏をつけた芸術歌曲。年はシューベルト『糸を紡ぐグレートヒェン』作曲の1814年に置いた代理値。
+	1814
+	推定
+	German Lied
+	Art song setting German poetry with piano. The year is a proxy at Schubert's Gretchen am Spinnrade (1814).
+	https://en.wikipedia.org/wiki/Lied
+	GRETCHEN_AM_SPINNRADE
+	糸を紡ぐグレートヒェン（作品）
+	クラシック
+	作品
+	ゲーテ『ファウスト』による歌曲。1814年10月19日、17歳のシューベルトが作曲。ピアノが糸車の回転を描く。
+	1814
+	確定
+	Gretchen am Spinnrade
+	A song on Goethe's Faust, written by the 17-year-old Schubert on 19 October 1814; the piano depicts the turning wheel.
+	https://en.wikipedia.org/wiki/Gretchen_am_Spinnrade
+	WINTERREISE
+	冬の旅（作品）
+	クラシック
+	作品
+	ミュラーの詩24編による歌曲集。1827年作曲、1828年出版。
+	1827
+	確定
+	Winterreise
+	A cycle of 24 songs on poems by Wilhelm Müller, composed 1827 and published 1828.
+	https://en.wikipedia.org/wiki/Winterreise
+	WIECK
+	フリードリヒ・ヴィーク
+	クラシック
+	人物
+	ライプツィヒのピアノ教師。シューマンと娘クララを教えた。
+	1785
+	確定
+	Friedrich Wieck
+	Leipzig piano teacher of Robert Schumann and of his daughter Clara.
+	https://en.wikipedia.org/wiki/Friedrich_Wieck
+	SCHUMANN
+	ロベルト・シューマン
+	クラシック
+	人物
+	作曲家・音楽評論家。ピアノ曲集と歌曲で文学的なロマン派を体現した。
+	1810
+	確定
+	Robert Schumann
+	Composer and critic whose piano cycles and songs embodied literary Romanticism.
+	https://en.wikipedia.org/wiki/Robert_Schumann
+	DICHTERLIEBE
+	詩人の恋（作品）
+	クラシック
+	作品
+	ハイネの詩による16曲の歌曲集。シューマンの「歌の年」1840年の作。
+	1840
+	確定
+	Dichterliebe
+	A cycle of 16 songs on Heine, from Schumann's 'year of song', 1840.
+	https://en.wikipedia.org/wiki/Dichterliebe
+	JOHN_FIELD
+	ジョン・フィールド
+	クラシック
+	人物
+	アイルランド出身のピアニスト・作曲家。ノクターンという曲名を初めてピアノの小品に用いた。
+	1782
+	確定
+	John Field
+	Irish pianist and composer, the first to use the name nocturne for a piano character piece.
+	https://en.wikipedia.org/wiki/John_Field_(composer)
+	NOCTURNE
+	ノクターン（夜想曲）（様式）
+	クラシック
+	様式
+	夜を思わせる、歌うような旋律と分散和音の伴奏によるピアノの小品。年はフィールドの最初のノクターン出版（1812年）とする通説による。
+	1812
+	推定
+	Nocturne
+	A short piano piece evoking night, with a singing melody over broken-chord accompaniment. The year follows the usual date of Field's first published nocturnes (1812).
+	https://en.wikipedia.org/wiki/Nocturne
+	ELSNER
+	ユゼフ・エルスネル
+	クラシック
+	人物
+	ワルシャワの作曲家・教師。音楽院でショパンに作曲を教えた。
+	1769
+	確定
+	Józef Elsner
+	Warsaw composer and teacher who taught Chopin composition at the conservatory.
+	https://en.wikipedia.org/wiki/J%C3%B3zef_Elsner
+	CHOPIN
+	フレデリック・ショパン
+	クラシック
+	人物
+	ピアノの詩人と呼ばれるポーランド出身の作曲家。ノクターンや練習曲を芸術作品の水準に高めた。生日は2月22日説と3月1日説があるが年は1810で一致。
+	1810
+	確定
+	Frédéric Chopin
+	Polish-born 'poet of the piano' who raised the nocturne and étude to art. His birth date is given as 22 February or 1 March, but the year 1810 is agreed.
+	https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin
+	CHOPIN_NOCTURNES_OP9
+	ノクターン 作品9（作品）
+	クラシック
+	作品
+	ショパン最初のノクターン集（3曲）。1831〜32年作曲、1832年出版。第2番が特に有名。
+	1832
+	確定
+	Nocturnes, Op. 9
+	Chopin's first published set of three nocturnes, written 1831-32 and published 1832; No. 2 is especially famous.
+	https://en.wikipedia.org/wiki/Nocturnes,_Op._9_(Chopin)
+	CHOPIN_ETUDES_OP10
+	練習曲 作品10（作品）
+	クラシック
+	作品
+	技巧の練習を演奏会の芸術曲に変えた12曲。1833年出版。「別れの曲」「革命」を含む。
+	1833
+	確定
+	Études, Op. 10
+	Twelve pieces that turned technical exercises into concert art, published 1833; includes the 'Tristesse' and 'Revolutionary' études.
+	https://en.wikipedia.org/wiki/%C3%89tudes,_Op._10_(Chopin)
+	LISZT
+	フランツ・リスト
+	クラシック
+	人物
+	ハンガリー出身のピアニスト・作曲家。交響詩という形を作った。チェルニーとサリエリに学んだ。
+	1811
+	確定
+	Franz Liszt
+	Hungarian-born pianist and composer who created the symphonic poem; a pupil of Czerny and Salieri.
+	https://en.wikipedia.org/wiki/Franz_Liszt
+	SYMPHONIC_POEM
+	交響詩（様式）
+	クラシック
+	様式
+	詩や絵画などの内容を、単一楽章の管弦楽で描く形式。リストが1854年にこの名を用いた。
+	1854
+	確定
+	Symphonic poem
+	A single-movement orchestral form portraying a poem, painting or idea; Liszt first used the name in 1854.
+	https://en.wikipedia.org/wiki/Symphonic_poem
+	LES_PRELUDES
+	前奏曲（レ・プレリュード）（作品）
+	クラシック
+	作品
+	リストの交響詩第3番。1845〜54年に作曲、1854年2月23日にリスト自身の指揮で初演。
+	1854
+	確定
+	Les préludes
+	Liszt's third symphonic poem, composed 1845-54 and premiered under Liszt on 23 February 1854.
+	https://en.wikipedia.org/wiki/Les_pr%C3%A9ludes
+	BERLIOZ
+	エクトル・ベルリオーズ
+	クラシック
+	人物
+	フランスの作曲家。物語をもつ交響曲と大胆な管弦楽法で知られる。
+	1803
+	確定
+	Hector Berlioz
+	French composer known for symphonies that tell a story and bold orchestration.
+	https://en.wikipedia.org/wiki/Hector_Berlioz
+	SYMPHONIE_FANTASTIQUE
+	幻想交響曲（作品）
+	クラシック
+	作品
+	ベルリオーズが1830年に書いた標題交響曲。恋人を表す旋律（固定楽想）が全楽章に姿を変えて現れる。同年12月5日初演。
+	1830
+	確定
+	Symphonie fantastique
+	Berlioz's programme symphony of 1830, premiered 5 December 1830; a melody standing for the beloved (the idée fixe) returns transformed in every movement.
+	https://en.wikipedia.org/wiki/Symphonie_fantastique
+	MARXSEN
+	エドゥアルト・マルクスゼン
+	クラシック
+	人物
+	ハンブルクのピアニスト・作曲家・教師。少年ブラームスにピアノと作曲を教えた。
+	1806
+	確定
+	Eduard Marxsen
+	Hamburg pianist, composer and teacher who taught the young Brahms piano and composition.
+	https://en.wikipedia.org/wiki/Eduard_Marxsen
+	BRAHMS
+	ヨハネス・ブラームス
+	クラシック
+	人物
+	ハンブルク生まれの作曲家。古典派の形式と対位法を受け継ぎ、ロマン派の響きで書いた。
+	1833
+	確定
+	Johannes Brahms
+	Hamburg-born composer who carried on Classical form and counterpoint in a Romantic voice.
+	https://en.wikipedia.org/wiki/Johannes_Brahms
+	BRAHMS_SYMPHONY_1
+	交響曲第1番 ハ短調（作品）
+	クラシック
+	作品
+	構想から約20年をかけて1876年に完成・初演したブラームス最初の交響曲。
+	1876
+	確定
+	Symphony No. 1 (Brahms)
+	Brahms's first symphony, completed and premiered in 1876 after some twenty years of work.
+	https://en.wikipedia.org/wiki/Symphony_No._1_(Brahms)
+	(2) エッジ一覧
+始点
+	終点
+	種別
+	根拠
+	関係年
+	年確度
+	英語根拠
+	HAYDN
+	BEETHOVEN
+	師弟
+	1792年からウィーンでハイドンに作曲を習った。
+	1792
+	確定
+	Studied composition with Haydn in Vienna from 1792.
+	SALIERI
+	BEETHOVEN
+	師弟
+	1799年頃から数年、イタリア語の声楽作曲をサリエリに習った。
+	1799
+	推定
+	Studied Italian vocal composition with Salieri for some years from about 1799.
+	BEETHOVEN
+	CZERNY
+	師弟
+	1801年頃からチェルニーにピアノを教えた。
+	1801
+	推定
+	Taught Czerny piano from about 1801.
+	CZERNY
+	LISZT
+	師弟
+	1822年、ウィーンで少年リストにピアノを教えた。
+	1822
+	確定
+	Taught the boy Liszt piano in Vienna in 1822.
+	SALIERI
+	LISZT
+	師弟
+	1822年、ウィーンでリストに作曲を教えた。
+	1822
+	確定
+	Taught Liszt composition in Vienna in 1822.
+	SALIERI
+	SCHUBERT
+	師弟
+	宮廷礼拝堂の少年聖歌隊員だった1808年頃から1816年頃までサリエリに学んだ。
+	1808
+	推定
+	Studied with Salieri from about 1808, as a court chapel choirboy, until about 1816.
+	SCHUBERT
+	GRETCHEN_AM_SPINNRADE
+	制作
+	1814年10月19日作曲。
+	1814
+	確定
+	Composed 19 October 1814.
+	SCHUBERT
+	WINTERREISE
+	制作
+	1827年作曲。
+	1827
+	確定
+	Composed 1827.
+	SCHUBERT
+	GERMAN_LIED
+	確立
+	詩とピアノを対等に結ぶ歌曲を600曲以上書き、ドイツ・リートの型を作った。
+	1814
+	推定
+	His 600-plus songs, joining poem and piano as equals, set the pattern of the German Lied.
+	GRETCHEN_AM_SPINNRADE
+	GERMAN_LIED
+	帰属
+	ドイツ・リートの出発点とされる一曲。
+	1814
+	確定
+	Often treated as the starting point of the German Lied.
+	WINTERREISE
+	GERMAN_LIED
+	帰属
+	連作歌曲集の代表作。
+	1827
+	確定
+	A central song cycle.
+	WIECK
+	SCHUMANN
+	師弟
+	1830年からヴィークの家に住み込んでピアノを習った。
+	1830
+	確定
+	Lived and studied piano with Wieck from 1830.
+	SCHUMANN
+	DICHTERLIEBE
+	制作
+	1840年作曲。
+	1840
+	確定
+	Composed 1840.
+	DICHTERLIEBE
+	GERMAN_LIED
+	帰属
+	シューベルト後のリートの代表作。
+	1840
+	確定
+	A central Lied cycle after Schubert.
+	GERMAN_LIED
+	ROMANTIC_MUSIC
+	帰属
+	ロマン派を代表する分野のひとつ。
+	1820
+	推定
+	One of the defining genres of Romanticism.
+	JOHN_FIELD
+	NOCTURNE
+	確立
+	ノクターンの名をピアノの小品に最初に用いた。
+	1812
+	推定
+	First to give the name nocturne to a piano piece.
+	ELSNER
+	CHOPIN
+	師弟
+	ワルシャワ音楽院（1826〜29年）で作曲を教えた。
+	1826
+	確定
+	Taught Chopin composition at the Warsaw conservatory (1826-29).
+	CHOPIN
+	CHOPIN_NOCTURNES_OP9
+	制作
+	1831〜32年作曲、1832年出版。
+	1832
+	確定
+	Written 1831-32, published 1832.
+	CHOPIN_NOCTURNES_OP9
+	NOCTURNE
+	帰属
+	フィールドの形を受け継いだショパン最初のノクターン集。
+	1832
+	確定
+	Chopin's first nocturnes, in the form Field established.
+	CHOPIN
+	CHOPIN_ETUDES_OP10
+	制作
+	1829〜32年頃作曲、1833年出版。
+	1833
+	確定
+	Written about 1829-32, published 1833.
+	CHOPIN_ETUDES_OP10
+	ROMANTIC_MUSIC
+	帰属
+	ロマン派ピアノ音楽の代表作。
+	1833
+	確定
+	A key work of Romantic piano music.
+	NOCTURNE
+	ROMANTIC_MUSIC
+	帰属
+	ロマン派の性格的小品の代表。
+	1812
+	推定
+	A typical Romantic character piece.
+	BERLIOZ
+	SYMPHONIE_FANTASTIQUE
+	制作
+	1830年作曲・初演。
+	1830
+	確定
+	Composed and premiered in 1830.
+	SYMPHONIE_FANTASTIQUE
+	ROMANTIC_MUSIC
+	帰属
+	物語をもつロマン派の交響曲の代表作。
+	1830
+	確定
+	A key Romantic programme symphony.
+	LISZT
+	SYMPHONIC_POEM
+	確立
+	交響詩という名称と形式を作り、13曲を書いた。
+	1854
+	確定
+	Created the name and form of the symphonic poem and wrote thirteen of them.
+	LISZT
+	LES_PRELUDES
+	制作
+	1854年初演。
+	1854
+	確定
+	Premiered 1854.
+	LES_PRELUDES
+	SYMPHONIC_POEM
+	帰属
+	リストの交響詩第3番。
+	1854
+	確定
+	Liszt's third symphonic poem.
+	SYMPHONIC_POEM
+	ROMANTIC_MUSIC
+	帰属
+	ロマン派の標題音楽の形式。
+	1854
+	確定
+	A Romantic programmatic form.
+	MARXSEN
+	BRAHMS
+	師弟
+	少年期のブラームスにハンブルクでピアノと作曲を教えた。
+	1843
+	推定
+	Taught the young Brahms piano and composition in Hamburg.
+	BRAHMS
+	BRAHMS_SYMPHONY_1
+	制作
+	1876年完成・初演。
+	1876
+	確定
+	Completed and premiered in 1876.
+	BRAHMS_SYMPHONY_1
+	ROMANTIC_MUSIC
+	帰属
+	ロマン派の交響曲。
+	1876
+	確定
+	A Romantic symphony.
+	CLASSICAL_STYLE
+	ROMANTIC_MUSIC
+	系譜
+	古典派の形式と和声を土台に、感情と標題を前面に出す様式へ移った。始点は W-406（かなめ）で提案した仮 id。
+	1820
+	推定
+	Music moved from Classical form and harmony to a style foregrounding feeling and programme. The source is the provisional id proposed in W-406 (Kaname).
+	(3) エポック候補（任意・最大2件）
+* 1814 糸を紡ぐグレートヒェン — 17歳の少年が一日で書いた歌が、ピアノに糸車を回させた。ドイツ・リートの誕生日と呼ばれる日。
+* 1830 幻想交響曲 — 交響曲が初めて一人の芸術家の物語を語った。恋人の旋律は、断頭台の場面まで追いかけてくる。
+(4) 保留・見送りとその理由
+* 保留: SCHUMANN → BRAHMS。1853年にシューマンが評論「新しい道」でブラームスを紹介したが、作曲の師弟ではなく推挙・交流。人物↔人物は記録のある師弟だけの規律により線にしない。
+* 保留: BERLIOZ（固定楽想）→ SYMPHONIC_POEM。リストへの影響は論じられるが「影響」の線にあたるため引かない。固定楽想を技法ノードにする案も今回は見送り。
+* 保留: BEETHOVEN → ROMANTIC_MUSIC［確立］。ベートーヴェンを古典派とロマン派のどちらに置くかは説が割れるため、師弟の線だけを置いた。
+* 見送り: モーツァルト → ベートーヴェン［師弟］。1787年の面会と指導の逸話は確かな記録がない。
+* 見送り: クララ・シューマン（1819）とヴィーク→クララの師弟。記録は確かだが26ノードの規模に収めるため次ラウンドへ。
+* 見送り: ブラームスとワーグナーの対立（いわゆる「音楽戦争」）。対立は線にしない。
+* 候補（次ラウンド）: 国民楽派（チャイコフスキー、ドヴォルザーク、ロシア五人組。既存の RIMSKY_KORSAKOV に接続できる）、マーラーとリヒャルト・シュトラウス、ピアノのダブル・エスケープメント（エラール、1821年）。
