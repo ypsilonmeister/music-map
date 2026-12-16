@@ -1,0 +1,36 @@
+W-471｜音楽の関連地図・次ラウンド① ダンスタブルの再接続（みお）
+作成者: みお（Gemini）
+作成日: 2026-12-16
+対象repo: ypsilonmeister/music-map（221ノード・290エッジ、DESIGN.md／RECONCILIATION.md 準拠）
+目的: 孤立状態にある既存ノード JOHN_DUNSTAPLE（ジョン・ダンスタブル、1390推定）を、英国の協和音（コンテナンス・アングロワーズ、3度・6度の響き）およびブルゴーニュ楽派・デュファイ・アルス・ノーヴァ等へ再接続する。
+規律遵守: 人物↔人物の直接線は記録のある師弟のみ（それ以外は様式・技法経由）、根拠の薄い影響線は引かず「保留」へ分離、名前接尾辞は（人物）（作品）（技法）（様式）、出典マーカー不使用。
+1. 新規ノード候補（7件・15列TSV）
+id	名前	分野	一言	発見年	年確度	出所W番号	wiki	name_en	desc_en	epoch	nobel	wiki_en	epoch_en	nobel_en
+CONTENANCE_ANGLOISE	コンテナンス・アングロワーズ（様式）	クラシック	15世紀前半のイングランド音楽特有の甘い3度・6度の響きを特徴とする様式。ダンスタブルがその中心人物とされる。	1420	推定	W-471	https://en.wikipedia.org/wiki/Contenance_angloise	Contenance angloise (style)	Early 15th-century English musical style characterized by sweet thirds and sixths, led by John Dunstaple.		false	https://en.wikipedia.org/wiki/Contenance_angloise		false
+THIRD_SIXTH_CONSONANCE	3度・6度の協和音（技法）	理論	完全協和音（4度・5度・8度）中心の中世理論に対し、3度・6度を協和音として重視する書法。	1420	推定	W-471	https://en.wikipedia.org/wiki/Consonance_and_dissonance	Third and Sixth Consonance (technique)	Compositional practice treating thirds and sixths as consonances alongside medieval perfect intervals.		false	https://en.wikipedia.org/wiki/Consonance_and_dissonance		false
+BURGUNDIAN_SCHOOL	ブルゴーニュ楽派（様式）	クラシック	ブルゴーニュ公国宮廷を中心に発展した15世紀の多声様式。英国様式を取り込みフランドル楽派へ連なる。	1420	推定	W-471	https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AB%E3%82%B4%E3%83%BC%E3%83%8B%E3%83%A5%E6%A5%BD%E6%B4%BE	Burgundian School (style)	15th-century polyphonic school centered at the Burgundian court, absorbing English sonorities into Continental practice.		false	https://en.wikipedia.org/wiki/Burgundian_School		false
+GILLES_BINCHOIS	ジル・バンショワ（人物）	クラシック	デュファイと並ぶブルゴーニュ楽派の代表的作曲家。優美なシャンソンで知られ、英国様式の影響を受けた。	1400	推定	W-471	https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%AB%E3%83%BB%E3%83%90%E3%83%B3%E3%82%B7%E3%83%A7%E3%83%AF	Gilles Binchois (person)	Leading Burgundian School composer alongside Du Fay, famed for courtly chansons.		false	https://en.wikipedia.org/wiki/Gilles_Binchois		false
+QUAM_PULCHRA_ES	『クァム・プルクラ・エス』（作品）	クラシック	ダンスタブルの代表作とされるモテトゥス。3度・6度の豊かな響きと滑らかな声部書法を具現化した。	1425	推定	W-471	https://en.wikipedia.org/wiki/John_Dunstaple	Quam pulchra es (work)	Representative motet by John Dunstaple embodying full triadic sonorities of thirds and sixths.		false	https://en.wikipedia.org/wiki/John_Dunstaple		false
+FRANCO_FLEMISH_SCHOOL	フランドル楽派（様式）	クラシック	ブルゴーニュ楽派を継承し、15〜16世紀のヨーロッパ音楽を主導した模倣対位法中心の楽派。	1450	推定	W-471	https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%83%B3%E3%83%89%E3%83%AB%E6%A5%BD%E6%B4%BE	Franco-Flemish School (style)	Dominant European polyphonic tradition of the 15th-16th centuries succeeding the Burgundian School.		false	https://en.wikipedia.org/wiki/Franco-Flemish_School		false
+OLD_HALL_MANUSCRIPT	『オールド・ホール写本』（作品）	クラシック	15世紀初頭のイングランド宗教多声音楽を集めた重要写本。ダンスタブル以前の英国書法を伝える。	1415	推定	W-471	https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%AB%E3%83%89%E3%83%BB%E3%83%9B%E3%83%BC%E3%83%AB%E5%86%99%E6%9C%AC	Old Hall Manuscript (work)	Major early 15th-century English sacred polyphony manuscript preserving the background to Dunstaple's style.		false	https://en.wikipedia.org/wiki/Old_Hall_Manuscript		false
+2. 新規エッジ候補（13件・8列TSV）
+始点	終点	種別	根拠	出所W番号	関係発見年	年確度（エッジ）	basis_en
+HARMONY	THIRD_SIXTH_CONSONANCE	可能にした	複数の声部を重ねる実践の蓄積から、3度・6度を協和音として重視する書法が体系化された。	W-471	1420	推定	Cumulative polyphonic practice enabled the systematic treatment of thirds and sixths as consonances.
+THIRD_SIXTH_CONSONANCE	CONTENANCE_ANGLOISE	可能にした	3度・6度の響きを重視する書法が、コンテナンス・アングロワーズ様式の音響的核となった。	W-471	1420	推定	Treating thirds and sixths as consonances enabled the distinctive sonority of the Contenance angloise.
+JOHN_DUNSTAPLE	CONTENANCE_ANGLOISE	確立	ジョン・ダンスタブルが15世紀前半にコンテナンス・アングロワーズ様式の中心としてこれを確立した。	W-471	1420	推定	John Dunstaple was the leading proponent who established the Contenance angloise style.
+JOHN_DUNSTAPLE	QUAM_PULCHRA_ES	制作	ジョン・ダンスタブルがモテトゥス『クァム・プルクラ・エス』を作曲した。	W-471	1425	推定	John Dunstaple composed the three-voice motet Quam pulchra es.
+THIRD_SIXTH_CONSONANCE	QUAM_PULCHRA_ES	実現	3度・6度の協和音書法が『クァム・プルクラ・エス』の豊かな和声的響きとして実現された。	W-471	1425	推定	Third-and-sixth consonance practice was realized in the full triadic sonorities of Quam pulchra es.
+QUAM_PULCHRA_ES	CONTENANCE_ANGLOISE	帰属	『クァム・プルクラ・エス』はコンテナンス・アングロワーズ様式を代表する作品である。	W-471	1425	推定	Quam pulchra es is a representative work of the Contenance angloise style.
+OLD_HALL_MANUSCRIPT	CONTENANCE_ANGLOISE	帰属	『オールド・ホール写本』は15世紀初頭イングランドの多声様式（コンテナンス・アングロワーズの源流）を伝える。	W-471	1415	推定	The Old Hall Manuscript preserves early 15th-century English polyphony feeding into the Contenance angloise.
+CONTENANCE_ANGLOISE	BURGUNDIAN_SCHOOL	系譜	英国のコンテナンス・アングロワーズが大陸のブルゴーニュ楽派に受け継がれた（マルタン・ル・フラン『淑女たちの擁護者』の証言）。	W-471	1425	推定	The English Contenance angloise was adopted by Continental composers of the Burgundian School.
+ARS_NOVA	BURGUNDIAN_SCHOOL	系譜	フランス・アルス・ノーヴァの定量記譜と多声書法を基盤としてブルゴーニュ楽派が展開した。	W-471	1420	推定	The Burgundian School developed out of the mensural notation and polyphony of the French Ars nova.
+GUILLAUME_DU_FAY	BURGUNDIAN_SCHOOL	確立	ギヨーム・デュファイがブルゴーニュ楽派の様式を確立した。	W-471	1425	推定	Guillaume Du Fay established the style of the Burgundian School.
+GILLES_BINCHOIS	BURGUNDIAN_SCHOOL	確立	ジル・バンショワがシャンソンを中心にブルゴーニュ楽派を確立した。	W-471	1430	推定	Gilles Binchois helped establish the Burgundian School through his courtly chansons.
+BURGUNDIAN_SCHOOL	FRANCO_FLEMISH_SCHOOL	系譜	ブルゴーニュ楽派が第1世代となり、15〜16世紀のフランドル楽派へ継承された。	W-471	1450	推定	The Burgundian School formed the first phase leading into the Franco-Flemish School.
+COUNTERPOINT	FRANCO_FLEMISH_SCHOOL	可能にした	対位法の体系化がフランドル楽派の模倣対位法書法を可能にした。	W-471	1477	推定	Systematized counterpoint enabled the imitative polyphonic writing of the Franco-Flemish School.
+3. 保留・見送り一覧（理由つき分離）
+JOHN_DUNSTAPLE → GUILLAUME_DU_FAY（直接線・保留）: デュファイがダンスタブルの様式に影響を受けたことは定説だが、両者に記録された直接の師弟関係はないため、原則（人物↔人物は師弟のみ）に従い直接線は引かず、CONTENANCE_ANGLOISE → BURGUNDIAN_SCHOOL の様式経由で表現した。
+THIRD_SIXTH_CONSONANCE → FAUXBOURDON / COUNTERPOINT（技法→技法・保留）: DESIGN.md の未決事項である「技法→技法」の発展種別が存在しないため、技法間の直接線は引かず保留とした（既存の FAUXBOURDON → COUNTERPOINT 等との整合も統合側判断に委ねる）。
+リオネル・パワー（Leonel Power、人物ノード化・保留）: 『オールド・ホール写本』の主要作曲家だが、生年が 1370〜1385 年頃と幅が広く確かな生年が置けないため、人物ノード化せず『オールド・ホール写本』で代表させた。
+JOHN_DUNSTAPLE → GUILLAUME_DE_MACHAUT / ARS_NOVA（直接線・見送り）: ダンスタブルのイソリズム・モテトゥスにフランス・アルス・ノーヴァの技法背景はあるが、年代差と直接師弟の不在により、既存の ISORHYTHM / ARS_NOVA との接続はブルゴーニュ楽派経由の ARS_NOVA → BURGUNDIAN_SCHOOL で整理した。
+

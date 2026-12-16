@@ -1,0 +1,28 @@
+W-472｜テルミン系クラスタを電子音楽の本体へ
+新規7ノード・8エッジ。橋はロバート・モーグが共同制作した、1977年発売のロックモアのLP。
+レフ・テルミン →［発明］テルミン →［実現］ロックモアのLP ←［制作］ロバート・モーグ →［発明］モーグ・シンセサイザー。両端の発明線は既存。発売盤の表記『Theremin』『The Art of the Theremin』は同じLPとして数える。録音上のつながりであり、テルミンがシンセに技術継承されたという線ではない。
+別経路：テルミン →［実現］マルティヌー『幻想曲』H.301 ←［実現］オンド・マルトノ ←［発明］モーリス・マルトノ。1944年の原編成と、トマ・ブロックが2002年6月にオンド・マルトノで録音した実例を区別した。原曲初演での使用や楽器間の系譜は主張しない。後年の録音を実現に含めない運用ならこの2002年線とマルトノ関係の2ノードを合わせて保留できる。
+1954年のモーグの製作記事と実機Model 201は確認できるが、既存テルミン一般の発明者にはしない。技法間の発展を示す種別はDESIGN.mdで未決。同時代性や交流による直接線、未立証の師弟は追加しない。
+根拠：姉妹財団 https://nadiareisenberg-clararockmore.org/clara-rockmore-biography/ と https://nadiareisenberg-clararockmore.org/nadia-reisenberg-biography/ 、再発元 https://mississippirecords.bandcamp.com/album/theremin-2 。共同制作 https://moogfoundation.org/bob-moog-interview-with-clara-rockmore/ 、製作記事 https://moogfoundation.org/celebrating-the-70-year-anniversary-of-bobs-auspicious-beginnings-1954-the-theremin-article/ 。H.301の原編成・作曲年・初演 https://www.martinu.cz/data/mrevue/000000009_1.pdf#page=11 および https://fishercenter.bard.edu/wp-content/uploads/2025/08/8-7-25_SinglePages_Martinu.pdf#page=17 、2002年の録音 https://cdn.naxosmusiclibrary.com/sharedfiles/booklets/NAC/booklet-8.555779.pdf#page=3 。マルトノの生年・実演 https://archivesmusee.philharmoniedeparis.fr/fonds-martenot-presentation.aspx 。
+検証：DESIGN.md/RECONCILIATION.md照合、nodes_merged.csv a1834175・edges_merged.csv b2e05c7a（221/290）。追加後228/298、重複・未解決端点0。方向を無視した到達範囲は既存テルミン側2点とモーグ側202点が新規7点を介して211点となる。リポジトリ未変更。
+
+ノードTSV（15列、末尾空欄を保持）
+id	名前	分野	一言	発見年	年確度	出所W番号	wiki	name_en	desc_en	epoch	nobel	wiki_en	epoch_en	nobel_en
+CLARA_ROCKMORE	クララ・ロックモア（人物）	電子音楽	指の動きで音程とフレーズを制御する独自の奏法を磨いたテルミン奏者。	1911	確定	W-472		Clara Rockmore	Theremin virtuoso who developed her own fingering to control pitch and phrasing.			Clara Rockmore		
+NADIA_REISENBERG	ナディア・ライゼンバーグ（人物）	クラシック	妹クララのテルミンとピアノで共演した。	1904	確定	W-472		Nadia Reisenberg	Pianist who accompanied her sister Clara on the theremin recital LP.			Nadia Reisenberg		
+ROCKMORE_THEREMIN_LP	クララ・ロックモアのテルミン録音（作品）	電子音楽	姉のピアノ伴奏による初の商業LP。録音年でなく発売年。	1977	確定	W-472		Theremin (Clara Rockmore)	Rockmore’s first commercial LP, with her sister at the piano. Year of release, not recording.					
+BOHUSLAV_MARTINU	ボフスラフ・マルティヌー（人物）	クラシック	テルミンとオーボエを弦楽四重奏、ピアノと組み合わせた作曲家。	1890	確定	W-472		Bohuslav Martinů	Composer who paired theremin and oboe with string quartet and piano.			Bohuslav Martinů		
+MARTINU_FANTASIA_H301	テルミンのための幻想曲 H.301（作品）	クラシック	ルーシー・ローゼンに献呈した室内楽曲。1944年作曲、翌年初演。	1944	確定	W-472		Fantasia for Theremin, H. 301	Chamber work dedicated to Lucie Bigelow Rosen. Composed in 1944, premiered in 1945.					
+MAURICE_MARTENOT	モーリス・マルトノ（人物）	電子音楽	無線の経験を生かして電子楽器を開発した音楽家・教育者。	1898	確定	W-472		Maurice Martenot	Musician and teacher who drew on his experience as a radio operator to design an electronic instrument.			Maurice Martenot		
+ONDES_MARTENOT	オンド・マルトノ（技法）	電子音楽	真空管の発振を音にした電子楽器。年はパリのオペラ座での実演。	1928	確定	W-472		Ondes Martenot	Electronic instrument based on vacuum tube oscillation, demonstrated at the Paris Opera in 1928.			Ondes Martenot		
+
+エッジTSV（8列）
+始点	終点	種別	根拠	出所W番号	関係発見年	年確度（エッジ）	basis_en
+CLARA_ROCKMORE	ROCKMORE_THEREMIN_LP	制作	1977年に発売された録音の独奏者。作曲者ではない。	W-472	1977	確定	Rockmore was the soloist on the album, not its composer.
+NADIA_REISENBERG	ROCKMORE_THEREMIN_LP	制作	ライゼンバーグがピアノで共演。	W-472	1977	確定	Reisenberg played piano on the recording.
+ROBERT_MOOG	ROCKMORE_THEREMIN_LP	制作	ロバートとシャーリー・モーグが共同プロデュース。	W-472	1977	確定	Robert and Shirleigh Moog co-produced the album.
+THEREMIN_INST	ROCKMORE_THEREMIN_LP	実現	独奏旋律を非接触のテルミンで演奏した。	W-472	1977	確定	The solo lines were played on a touchless theremin.
+BOHUSLAV_MARTINU	MARTINU_FANTASIA_H301	制作	マルティヌーが1944年に作曲。	W-472	1944	確定	Martinů composed the Fantasia in 1944.
+THEREMIN_INST	MARTINU_FANTASIA_H301	実現	原曲編成に指定。年は作曲年。	W-472	1944	確定	The original instrumentation specifies theremin. The date marks composition.
+MAURICE_MARTENOT	ONDES_MARTENOT	発明	開発者。1928年にパリのオペラ座で公開実演。	W-472	1928	確定	Martenot developed the instrument and demonstrated it at the Paris Opera.
+ONDES_MARTENOT	MARTINU_FANTASIA_H301	実現	トマ・ブロックが同曲を録音。原編成でも初使用年でもない。	W-472	2002	確定	Thomas Bloch recorded this work on ondes Martenot; it was neither the original scoring nor necessarily the first instance.
