@@ -284,8 +284,62 @@ ELECTRIC_FUSION_ENSEMBLE,HEAD_HUNTERS,実現,シンセサイザーとエレク�
 HEAD_HUNTERS,JAZZ_FUSION,帰属,『ヘッド・ハンターズ』は1970年代ジャズ・フュージョンの金字塔的ヒット作である。,W-425,1973,確定,Head Hunters is a landmark album of 1970s jazz fusion.
 WAYNE_SHORTER,JAZZ_FUSION,確立,1970年にジョー・ザヴィヌルとウェザー・リポートを結成し、1970年代フュージョンを代表するバンドとして率いた。,手動,1970,確定,In 1970 Shorter co-founded Weather Report with Joe Zawinul and led it as a defining band of 1970s fusion.
 WAYNE_SHORTER,BITCHES_BREW,制作,『ビッチェズ・ブリュー』（1970）にソプラノ・サックスで参加し、収録曲『サンクチュアリ』を作曲した。,手動,1970,確定,"Shorter played soprano saxophone on Bitches Brew (1970) and composed 'Sanctuary', a track on the album."
-DAPHNE_ORAM,FOUR_ASPECTS,制作,ダフネ・オラムがBBC在職期に制作したとされるテープ作品。,手動,1960,推定,A tape work said to have been produced by Daphne Oram during her years at the BBC.
-TAPE_MANIPULATION,FOUR_ASPECTS,実現,テープの切り貼り・ループ・速度変更といった操作の技法によって実現された作品とされる。,手動,1960,推定,"Said to have been realized through tape manipulation techniques such as splicing, looping, and speed change."
+DAPHNE_ORAM,FOUR_ASPECTS,制作,ダフネ・オラムがBBC退職（1959年）後に自宅スタジオで制作したコンサート作品。,手動,1960,確定,A concert work Oram made at her home studio after leaving the BBC in 1959.
+TAPE_MANIPULATION,FOUR_ASPECTS,実現,テープ操作によるコンサート作品と紹介されている（BBC Culture 2017）。一次資料での手法確認は未了。,手動,1960,推定,"Introduced as a concert work using tape manipulation (BBC Culture, 2017); the technique has not been confirmed in primary sources."
 GUILLAUME_DU_FAY,FAUXBOURDON,発明,フォーブルドンを書かれた音楽に最初に用いたのはデュファイとされ、最初の明記例は『聖ヤコブのミサ』（1430年頃）。,手動,1430,推定,Du Fay is regarded as the first to use fauxbourdon in written music; the earliest notated example is his Missa Sancti Jacobi (c. 1430).
 MEDIEVAL_MOTET,ARS_NOVA,系譜,14世紀のイソリズム・モテトゥスはモテトゥスの発展形であり、アルス・ノーヴァを代表するジャンルとなった。,手動,1322,推定,The fourteenth-century isorhythmic motet was a development of the motet and became a defining genre of the Ars Nova.
 ARS_NOVA,COUNTERPOINT,可能にした,アルス・ノーヴァ期の定量記譜とイソリズムの精密化が、対位法の理論化の土台になった。,手動,1350,推定,The mensural notation and refined isorhythm of the Ars Nova period laid the groundwork for the theorization of counterpoint.
+HARMONY,THIRD_SIXTH_CONSONANCE,可能にした,複数の声部を重ねる実践の蓄積から、3度・6度を協和音として重視する書法が体系化された。,W-471,1420,推定,Cumulative polyphonic practice enabled the systematic treatment of thirds and sixths as consonances.
+THIRD_SIXTH_CONSONANCE,CONTENANCE_ANGLOISE,可能にした,3度・6度の響きを重視する書法が、コンテナンス・アングロワーズ様式の音響的核となった。,W-471,1420,推定,Treating thirds and sixths as consonances enabled the distinctive sonority of the Contenance angloise.
+JOHN_DUNSTAPLE,CONTENANCE_ANGLOISE,確立,ジョン・ダンスタブルが15世紀前半にコンテナンス・アングロワーズ様式の中心としてこれを確立した。,W-471,1420,推定,John Dunstaple was the leading proponent who established the Contenance angloise style.
+JOHN_DUNSTAPLE,QUAM_PULCHRA_ES,制作,ジョン・ダンスタブルがモテトゥス『クァム・プルクラ・エス』を作曲した。,W-471,1425,推定,John Dunstaple composed the three-voice motet Quam pulchra es.
+THIRD_SIXTH_CONSONANCE,QUAM_PULCHRA_ES,実現,3度・6度の協和音書法が『クァム・プルクラ・エス』の豊かな和声的響きとして実現された。,W-471,1425,推定,Third-and-sixth consonance practice was realized in the full triadic sonorities of Quam pulchra es.
+QUAM_PULCHRA_ES,CONTENANCE_ANGLOISE,帰属,『クァム・プルクラ・エス』はコンテナンス・アングロワーズ様式を代表する作品である。,W-471,1425,推定,Quam pulchra es is a representative work of the Contenance angloise style.
+OLD_HALL_MANUSCRIPT,CONTENANCE_ANGLOISE,帰属,『オールド・ホール写本』は15世紀初頭イングランドの多声様式（コンテナンス・アングロワーズの源流）を伝える。,W-471,1415,推定,The Old Hall Manuscript preserves early 15th-century English polyphony feeding into the Contenance angloise.
+CONTENANCE_ANGLOISE,BURGUNDIAN_SCHOOL,系譜,英国のコンテナンス・アングロワーズが大陸のブルゴーニュ楽派に受け継がれた（マルタン・ル・フラン『淑女たちの擁護者』の証言）。,W-471,1425,推定,The English Contenance angloise was adopted by Continental composers of the Burgundian School.
+ARS_NOVA,BURGUNDIAN_SCHOOL,系譜,フランス・アルス・ノーヴァの定量記譜と多声書法を基盤としてブルゴーニュ楽派が展開した。,W-471,1420,推定,The Burgundian School developed out of the mensural notation and polyphony of the French Ars nova.
+GUILLAUME_DU_FAY,BURGUNDIAN_SCHOOL,確立,ギヨーム・デュファイがブルゴーニュ楽派の様式を確立した。,W-471,1425,推定,Guillaume Du Fay established the style of the Burgundian School.
+GILLES_BINCHOIS,BURGUNDIAN_SCHOOL,確立,ジル・バンショワがシャンソンを中心にブルゴーニュ楽派を確立した。,W-471,1430,推定,Gilles Binchois helped establish the Burgundian School through his courtly chansons.
+BURGUNDIAN_SCHOOL,FRANCO_FLEMISH_SCHOOL,系譜,ブルゴーニュ楽派が第1世代となり、15〜16世紀のフランドル楽派へ継承された。,W-471,1450,推定,The Burgundian School formed the first phase leading into the Franco-Flemish School.
+COUNTERPOINT,FRANCO_FLEMISH_SCHOOL,可能にした,対位法の体系化がフランドル楽派の模倣対位法書法を可能にした。,W-471,1477,推定,Systematized counterpoint enabled the imitative polyphonic writing of the Franco-Flemish School.
+CLARA_ROCKMORE,ROCKMORE_THEREMIN_LP,制作,1977年に発売された録音の独奏者。作曲者ではない。,W-472,1977,確定,"Rockmore was the soloist on the album, not its composer."
+NADIA_REISENBERG,ROCKMORE_THEREMIN_LP,制作,ライゼンバーグがピアノで共演。,W-472,1977,確定,Reisenberg played piano on the recording.
+ROBERT_MOOG,ROCKMORE_THEREMIN_LP,制作,ロバートとシャーリー・モーグが共同プロデュース。,W-472,1977,確定,Robert and Shirleigh Moog co-produced the album.
+THEREMIN_INST,ROCKMORE_THEREMIN_LP,実現,独奏旋律を非接触のテルミンで演奏した。,W-472,1977,確定,The solo lines were played on a touchless theremin.
+BOHUSLAV_MARTINU,MARTINU_FANTASIA_H301,制作,マルティヌーが1944年に作曲。,W-472,1944,確定,Martinů composed the Fantasia in 1944.
+THEREMIN_INST,MARTINU_FANTASIA_H301,実現,原曲編成に指定。年は作曲年。,W-472,1944,確定,The original instrumentation specifies theremin. The date marks composition.
+MAURICE_MARTENOT,ONDES_MARTENOT,発明,開発者。1928年にパリのオペラ座で公開実演。,W-472,1928,確定,Martenot developed the instrument and demonstrated it at the Paris Opera.
+ONDES_MARTENOT,MARTINU_FANTASIA_H301,実現,トマ・ブロックが同曲を録音。原編成でも初使用年でもない。,W-472,2002,確定,Thomas Bloch recorded this work on ondes Martenot; it was neither the original scoring nor necessarily the first instance.
+DAPHNE_ORAM,ORAMICS,発明,ダフネ・オラムが1957年に構想し、1962年からの助成で開発して1966年に動く試作機を完成させた（Science Museum 所蔵品 2010-68、Oram 資料）。,W-473,1966,確定,Daphne Oram conceived Oramics in 1957 and completed a working prototype in 1966 with Gulbenkian funding from 1962.
+ARSENY_AVRAAMOV,DRAWN_SOUND,発明,1930年8月30日の第1回アニメーション技術会議で、描いた模様を撮影して作った音を初めて公開実演した（Smirnov の研究）。同時期にドイツでも独立の試みがある。,W-473,1930,推定,Avraamov gave the first public demonstration of drawn sound in 1930; independent German experiments were nearly contemporaneous.
+EVGENY_SHOLPO,VARIOPHONE,発明,ショルポが1930年に特許を出願し、1931年末に最初の試作機を製作した。,W-473,1931,確定,Sholpo filed a patent in 1930 and built the first Variophone prototype in late 1931.
+EVGENY_MURZIN,ANS_SYNTH,発明,ムルジンがANSシンセサイザーを1957年に完成させ特許を得た。,W-473,1957,確定,Murzin completed and patented the ANS synthesizer in 1957.
+NORMAN_MCLAREN,SYNCHROMY,制作,マクラレンが1971年にカナダ国立映画庁で制作した。,W-473,1971,確定,Norman McLaren made Synchromy at the National Film Board of Canada in 1971.
+DRAWN_SOUND,SYNCHROMY,実現,音楽を縞模様のカードで光学サウンドトラックへ直接撮る方法で作られた（McLaren 自身の技術メモ）。,W-473,1971,確定,"The music was made by shooting striped cards directly onto the optical soundtrack, per McLaren's own technical notes."
+CHROMATIC_HARMONY,EMANCIPATION_OF_DISSONANCE,可能にした,属和音系の不協和音が19世紀を通じて解決を先送りされ、やがて解決なしでも立つ響きになった（サムソンの説明）。,W-478,1908,推定,"Dominant-type dissonances, ever more delayed in resolution through the 19th century, came to stand without resolution (Samson's account)."
+EMANCIPATION_OF_DISSONANCE,ATONALITY,可能にした,不協和音を解決の義務から外す考え方が、調の中心を置かない書き方の前提になった（語は無調を正当化する後からの説明として1926年に出た）。,W-478,1908,推定,"Freeing dissonance from the duty to resolve was the premise of writing without a tonal centre (the phrase came later, in 1926, as a justification of atonality)."
+SCHOENBERG,ATONALITY,発明,弦楽四重奏曲第2番（作品10、1908年）の終楽章で調性の枠を離れた。,W-478,1908,推定,"He left the frame of tonality in the finale of the String Quartet No. 2 (Op. 10, 1908)."
+ATONALITY,EXPRESSIONISM_MUSIC,可能にした,調の約束から自由な響きが、伝統的な美を避けて強い感情を出す表現の素材になった。,W-478,1908,推定,Sounds free of tonal conventions became the material for an expression that avoided conventional beauty in favour of intense feeling.
+ATONALITY,TWELVE_TONE,可能にした,十二音技法は、無調で解き放たれた12音に新しい秩序を与える方法として考案された。,W-478,1923,推定,Twelve-tone technique was devised as a way to give new order to the twelve notes set free in atonality.
+SCHOENBERG,SECOND_VIENNESE_SCHOOL,確立,1904年にベルクとウェーベルンが入門し、師と弟子たちの集団として楽派ができた。,W-478,1904,推定,"With Berg and Webern joining him in 1904, the school took shape as a teacher and his pupils."
+SCHOENBERG,ANTON_WEBERN,師弟,ウェーベルンは1904年からシェーンベルクに作曲を学んだ。,W-478,1904,推定,Webern studied composition with Schoenberg from 1904.
+SCHOENBERG,ALBAN_BERG,師弟,ベルクは1904〜11年にシェーンベルクに対位法・理論・和声を学んだ。,W-478,1904,確定,"Berg studied counterpoint, theory and harmony with Schoenberg from 1904 to 1911."
+SCHOENBERG,PIERROT_LUNAIRE,制作,シェーンベルク作曲（作品21）。,W-478,1912,推定,Composed by Schoenberg (Op. 21).
+ATONALITY,PIERROT_LUNAIRE,実現,十二音技法以前の無調で書かれた代表作。,W-478,1912,推定,A key work written in pre-twelve-tone atonality.
+PIERROT_LUNAIRE,EXPRESSIONISM_MUSIC,帰属,表現主義音楽の代表作。,W-478,1912,推定,A representative work of musical Expressionism.
+ALBAN_BERG,WOZZECK,制作,ベルク作曲（1914〜22年）。,W-478,1925,確定,Composed by Berg (1914-22).
+ATONALITY,WOZZECK,実現,無調と示導動機で人物の心理を描いた大規模なオペラ。,W-478,1925,確定,A large-scale opera depicting its characters' psychology through atonality and leitmotifs.
+WOZZECK,EXPRESSIONISM_MUSIC,帰属,表現主義的な音楽語法で書かれたオペラ。,W-478,1925,確定,An opera written in an Expressionist musical language.
+SCHOENBERG,SCHOENBERG_SUITE_OP25,制作,シェーンベルク作曲（1921〜23年）。,W-478,1923,確定,Composed by Schoenberg (1921-23).
+TWELVE_TONE,SCHOENBERG_SUITE_OP25,実現,全楽章を一つの12音の音列で書いた最初の作品。,W-478,1923,確定,The first work with every movement built on one twelve-tone row.
+SCHOENBERG_SUITE_OP25,SECOND_VIENNESE_SCHOOL,帰属,師シェーンベルクの十二音期の出発点となる作品。,W-478,1923,確定,The starting point of the master's twelve-tone period.
+ANTON_WEBERN,WEBERN_SYMPHONY_OP21,制作,ウェーベルン作曲（1927〜28年）。,W-478,1928,確定,Composed by Webern (1927-28).
+TWELVE_TONE,WEBERN_SYMPHONY_OP21,実現,ウェーベルン最初の十二音の管弦楽曲。,W-478,1928,確定,Webern's first twelve-tone orchestral work.
+WEBERN_SYMPHONY_OP21,SECOND_VIENNESE_SCHOOL,帰属,弟子ウェーベルンの十二音期の代表作。,W-478,1928,確定,A representative work of Webern's twelve-tone period.
+TWELVE_TONE,TOTAL_SERIALISM,可能にした,高さの音列の考え方を、長さ・強さ・音域などの他の要素へ広げた。,W-478,1951,推定,"The idea of the pitch row was extended to other elements such as duration, dynamics and register."
+OLIVIER_MESSIAEN,PIERRE_BOULEZ,師弟,ブーレーズはパリ音楽院でメシアンに学んだ初期の弟子。,W-478,1944,推定,Boulez was one of Messiaen's early pupils at the Paris Conservatoire.
+OLIVIER_MESSIAEN,KARLHEINZ_STOCKHAUSEN,師弟,シュトックハウゼンは1952年にメシアンに学んだ。,W-478,1952,確定,Stockhausen studied with Messiaen in 1952.
+PIERRE_BOULEZ,STRUCTURES_I,制作,ブーレーズ作曲（1952年）。,W-478,1952,確定,Composed by Boulez (1952).
+TOTAL_SERIALISM,STRUCTURES_I,実現,高さ・長さ・強さ・アタックを音列から導いた。,W-478,1952,推定,"Pitch, duration, dynamics and attack are all derived from series."
+KARLHEINZ_STOCKHAUSEN,KREUZSPIEL,制作,シュトックハウゼン作曲（1951年）。,W-478,1951,確定,Composed by Stockhausen (1951).
+TOTAL_SERIALISM,KREUZSPIEL,実現,高さと長さなど複数の要素を音列で組んだ初期の作品。,W-478,1951,推定,"An early work organising several parameters, such as pitch and duration, by series."

@@ -1,0 +1,86 @@
+W-478 音楽の関連地図 次ラウンド④：第2ウィーン楽派と十二音技法の前後（かなめ）
+担当: かなめ（Claude）／作成: 2026-12-16 JST／対象: ypsilonmeister/music-map（main 9f89cb3、nodes_merged.csv 221ノード・edges_merged.csv 290エッジを確認）
+規模: 新規ノード15・新規エッジ27（既存ノードとのID重複なし、新規ノードの孤立なし、エッジ年はすべて両端ノードの年以上、種別は8種のみ。手元のスクリプトで検査済み）。取り込み後の見込みは236ノード・317エッジ。
+既存ノードへの接続: CHROMATIC_HARMONY（入り口）、SCHOENBERG（6本）、TWELVE_TONE（5本）、KARLHEINZ_STOCKHAUSEN（2本）。WAGNER へは既存の WAGNER→TRISTAN→CHROMATIC_HARMONY を経由してつながる。
+確認状況: 英語版 Wikipedia の本文で照合したもの＝ベルク生年1885・師事1904〜11、ウェーベルン生年1883（12月3日）、メシアン生年1908・弟子にブーレーズ（初期）とシュトックハウゼン（1952）、ブーレーズ生年1925・メシアンに師事、『ヴォツェック』1914〜22作曲・1925初演、ピアノ組曲作品25 1921〜23・全楽章十二音の最初、ウェーベルン交響曲作品21 1927〜28・最初の十二音管弦楽曲、『ストリュクチュール』第1巻1952、『クロイツシュピール』1951、弦楽四重奏曲第2番作品10が1908、「不協和音の解放」の初出が1926年の論考、表現主義の呼び名が1918年頃から。
+照合が要る年（推定のまま）: 『月に憑かれたピエロ』の1912（記事の導入文に年がない）、ウェーベルンの入門1904（本文で年の文言を確認できず）、メシアン→ブーレーズの師弟の年1944（「初期の弟子」までは確認）、無調の始まりを作品10終楽章（1908）に置く点（通説。記事導入文は時期を「20世紀初頭」とするのみ）、トータル・セリアリズムの年1951（『クロイツシュピール』の年に置いた代理値）。日本語版 Wikipedia の記事名は未確認のため wiki 列は空欄、wiki_en は照合した記事名を入れた。
+
+■ 流れの要約
+① 入り口: 半音階和声の拡大（既存）→ 不協和音の解放 → 無調 → 表現主義音楽（『月に憑かれたピエロ』『ヴォツェック』が帰属）。
+② 弟子: シェーンベルク→ウェーベルン／ベルク［師弟］、シェーンベルク→第2ウィーン楽派［確立］。十二音の代表作として ピアノ組曲 作品25（師）と 交響曲 作品21（ウェーベルン）が楽派に帰属。
+③ 出口: 無調→十二音技法［可能にした］、十二音技法→トータル・セリアリズム［可能にした］→『ストリュクチュール 第1巻』（ブーレーズ新設）・『クロイツシュピール』（既存のシュトックハウゼン）［実現］。メシアン新設で、ブーレーズとシュトックハウゼンへの師弟線が引ける。
+
+■ 「不協和音の解放」の扱い（提案）
+案A（推奨・今回のTSVに採用）: 技法ノードとして置き、年は無調の始まり1908の代理値（既存の CHROMATIC_HARMONY が『トリスタン』完成年を代理値にしている前例に倣う）。一言に「語の初出は1926年」と明記。半音階和声→不協和音の解放→無調 と［可能にした］でつなぐ。
+注意: 英語版の記事は、この語を「無調を正当化するための後からの説明（メタ物語）」とも書いている。技法というより考え方なので、線の根拠文には「後からの説明」であることを書き込んだ。
+案B: ノードにせず、無調の一言に「シェーンベルクは後に（1926年）これを不協和音の解放と呼んだ」と書き込む。CHROMATIC_HARMONY→ATONALITY［可能にした］の1本に縮む。概念ノードを増やしたくない場合はこちら。
+なお W-406 で保留した第二作法（モンテヴェルディ、不協和音の扱いの緩和）との間には線を引いていない。300年を隔てた「不協和音の扱いの緩和」という主題の一致で、系譜の記録ではないため（数の一致で系譜を引かない規律と同じ考え方）。
+
+■ ① 新規ノード（15列TSV）
+id	名前	分野	一言	発見年	年確度	出所W番号	wiki	name_en	desc_en	epoch	nobel	wiki_en	epoch_en	nobel_en
+EMANCIPATION_OF_DISSONANCE	不協和音の解放（技法）	理論	不協和音を「解決されるべき響き」から外し、それだけで立つ響きとして扱う考え方。語はシェーンベルクの1926年の論考が初出で、年は無調の始まり（1908）に置いた代理値。	1908	推定	W-478		Emancipation of the dissonance (technique)	The idea of treating dissonance not as a sound that must resolve but as one that can stand on its own. The phrase first appears in Schoenberg's 1926 essay; the year is a proxy set at the start of atonality (1908).			Emancipation of the dissonance		
+ATONALITY	無調（技法）	理論	中心となる調や主和音を置かず、半音階の12音を互いに独立に扱う書き方。シェーンベルクの弦楽四重奏曲第2番（作品10、1908年）の終楽章がその入り口とされる。	1908	推定	W-478		Atonality (technique)	Writing without a central key or tonic triad, treating the twelve chromatic notes as independent of one another. The finale of Schoenberg's String Quartet No. 2 (Op. 10, 1908) is taken as its threshold.			Atonality		
+EXPRESSIONISM_MUSIC	表現主義音楽（様式）	クラシック	伝統的な美しさを避け、不安や叫びのような強い感情をむき出しにする様式。呼び名は1918年頃からで、年は無調の始まりに置いた代理値。	1908	推定	W-478		Expressionist music (style)	A style that avoids conventional beauty to lay bare intense feelings such as fear and the scream. The label dates from about 1918; the year is a proxy set at the start of atonality.			Expressionist music		
+SECOND_VIENNESE_SCHOOL	第2ウィーン楽派（様式）	クラシック	シェーンベルクとその弟子ベルク、ウェーベルンを中心とするウィーンの作曲家たち。拡大された調性から無調、十二音技法へ進んだ。年は弟子たちの入門（1904）に置いた代理値。	1904	推定	W-478		Second Viennese School (style)	The Viennese circle of Schoenberg and his pupils Berg and Webern, who moved from expanded tonality to atonality and then to twelve-tone technique. The year is a proxy set at the pupils' entry (1904).			Second Viennese School		
+ANTON_WEBERN	アントン・ウェーベルン（人物）	クラシック	ウィーンの作曲家。シェーンベルクの弟子で、極端に短く切り詰めた形と厳格な音列の扱いで、戦後のセリー音楽の手本になった。	1883	確定	W-478		Anton Webern	Viennese composer and pupil of Schoenberg, whose extremely concise forms and rigorous handling of the row became a model for post-war serial music.			Anton Webern		
+ALBAN_BERG	アルバン・ベルク（人物）	クラシック	ウィーンの作曲家。1904〜11年にシェーンベルクに学び、ロマン派的な抒情と十二音技法を結びつけた。	1885	確定	W-478		Alban Berg	Viennese composer who studied with Schoenberg from 1904 to 1911 and joined Romantic lyricism to twelve-tone technique.			Alban Berg		
+PIERROT_LUNAIRE	月に憑かれたピエロ（作品）	クラシック	シェーンベルクの連作メロドラマ（作品21）。語りと歌の間の「シュプレヒシュティンメ」と小編成の器楽で書かれた無調の作品で、十二音技法はまだ使っていない。	1912	推定	W-478		Pierrot lunaire (work)	Schoenberg's melodrama cycle, Op. 21, for a reciter in Sprechstimme and a small ensemble. Atonal, but written before he used twelve-tone technique.			Pierrot lunaire		
+WOZZECK	ヴォツェック（作品）	クラシック	ベルクの最初のオペラ。1914〜22年作曲、1925年ベルリン国立歌劇場で初演。無調の大規模な劇が成り立つことを示した。	1925	確定	W-478		Wozzeck (work)	Berg's first opera, composed 1914-22 and premiered at the Berlin State Opera in 1925. It showed that large-scale atonal drama could work.			Wozzeck		
+SCHOENBERG_SUITE_OP25	ピアノ組曲 作品25（作品）	クラシック	シェーンベルクのピアノ曲（1921〜23年作曲）。すべての楽章を一つの12音の音列で書いた最初の作品。	1923	確定	W-478		Suite for Piano, Op. 25 (work)	Schoenberg's piano piece composed 1921-23, the first in which every movement is built on a single twelve-tone row.			Suite for Piano (Schoenberg)		
+WEBERN_SYMPHONY_OP21	交響曲 作品21（作品）	クラシック	ウェーベルンが1927〜28年に書いた2楽章の交響曲。彼の最初の十二音の管弦楽曲で、鏡のような対称の構成をとる。	1928	確定	W-478		Symphony, Op. 21 (work)	Webern's two-movement symphony of 1927-28, his first twelve-tone orchestral work, built on mirror-like symmetries.			Symphony (Webern)		
+TOTAL_SERIALISM	トータル・セリアリズム（技法）	理論	音の高さだけでなく、長さ・強さ・音域なども音列で決める作曲法。第2次大戦後のヨーロッパで、ブーレーズやシュトックハウゼンらが進めた。	1951	推定	W-478		Total serialism (technique)	Composition in which series govern not only pitch but also duration, dynamics and register, pursued in post-war Europe by Boulez, Stockhausen and others.			Serialism		
+OLIVIER_MESSIAEN	オリヴィエ・メシアン（人物）	クラシック	フランスの作曲家・オルガン奏者・鳥類学者。パリ音楽院の教師として、ブーレーズやシュトックハウゼンらを育てた。	1908	確定	W-478		Olivier Messiaen	French composer, organist and ornithologist who, as a teacher at the Paris Conservatoire, trained Boulez, Stockhausen and many others.			Olivier Messiaen		
+PIERRE_BOULEZ	ピエール・ブーレーズ（人物）	クラシック	フランスの作曲家・指揮者。メシアンに学び、1950年代のトータル・セリアリズムの展開で中心的な役割を果たした。	1925	確定	W-478		Pierre Boulez	French composer and conductor who studied with Messiaen and played a central role in developing integral serialism in the 1950s.			Pierre Boulez		
+STRUCTURES_I	ストリュクチュール 第1巻（作品）	クラシック	ブーレーズの2台ピアノ曲（1952年）。高さ・長さ・強さ・アタックをすべて音列から導いた、トータル・セリアリズムの代表作。	1952	確定	W-478		Structures I (work)	Boulez's work for two pianos (1952), deriving pitch, duration, dynamics and attack from series; a landmark of total serialism.			Structures (Boulez)		
+KREUZSPIEL	クロイツシュピール（作品）	クラシック	シュトックハウゼンがオーボエ、バス・クラリネット、ピアノ、打楽器のために1951年に書いた作品。作品目録の番号は1/7。	1951	確定	W-478		Kreuzspiel (work)	Stockhausen's 1951 piece for oboe, bass clarinet, piano and percussion, numbered 1/7 in his catalogue.			Kreuzspiel		
+
+■ ② 新規エッジ（8列TSV）
+始点	終点	種別	根拠	出所W番号	関係発見年	年確度（エッジ）	basis_en
+CHROMATIC_HARMONY	EMANCIPATION_OF_DISSONANCE	可能にした	属和音系の不協和音が19世紀を通じて解決を先送りされ、やがて解決なしでも立つ響きになった（サムソンの説明）。	W-478	1908	推定	Dominant-type dissonances, ever more delayed in resolution through the 19th century, came to stand without resolution (Samson's account).
+EMANCIPATION_OF_DISSONANCE	ATONALITY	可能にした	不協和音を解決の義務から外す考え方が、調の中心を置かない書き方の前提になった（語は無調を正当化する後からの説明として1926年に出た）。	W-478	1908	推定	Freeing dissonance from the duty to resolve was the premise of writing without a tonal centre (the phrase came later, in 1926, as a justification of atonality).
+SCHOENBERG	ATONALITY	発明	弦楽四重奏曲第2番（作品10、1908年）の終楽章で調性の枠を離れた。	W-478	1908	推定	He left the frame of tonality in the finale of the String Quartet No. 2 (Op. 10, 1908).
+ATONALITY	EXPRESSIONISM_MUSIC	可能にした	調の約束から自由な響きが、伝統的な美を避けて強い感情を出す表現の素材になった。	W-478	1908	推定	Sounds free of tonal conventions became the material for an expression that avoided conventional beauty in favour of intense feeling.
+ATONALITY	TWELVE_TONE	可能にした	十二音技法は、無調で解き放たれた12音に新しい秩序を与える方法として考案された。	W-478	1923	推定	Twelve-tone technique was devised as a way to give new order to the twelve notes set free in atonality.
+SCHOENBERG	SECOND_VIENNESE_SCHOOL	確立	1904年にベルクとウェーベルンが入門し、師と弟子たちの集団として楽派ができた。	W-478	1904	推定	With Berg and Webern joining him in 1904, the school took shape as a teacher and his pupils.
+SCHOENBERG	ANTON_WEBERN	師弟	ウェーベルンは1904年からシェーンベルクに作曲を学んだ。	W-478	1904	推定	Webern studied composition with Schoenberg from 1904.
+SCHOENBERG	ALBAN_BERG	師弟	ベルクは1904〜11年にシェーンベルクに対位法・理論・和声を学んだ。	W-478	1904	確定	Berg studied counterpoint, theory and harmony with Schoenberg from 1904 to 1911.
+SCHOENBERG	PIERROT_LUNAIRE	制作	シェーンベルク作曲（作品21）。	W-478	1912	推定	Composed by Schoenberg (Op. 21).
+ATONALITY	PIERROT_LUNAIRE	実現	十二音技法以前の無調で書かれた代表作。	W-478	1912	推定	A key work written in pre-twelve-tone atonality.
+PIERROT_LUNAIRE	EXPRESSIONISM_MUSIC	帰属	表現主義音楽の代表作。	W-478	1912	推定	A representative work of musical Expressionism.
+ALBAN_BERG	WOZZECK	制作	ベルク作曲（1914〜22年）。	W-478	1925	確定	Composed by Berg (1914-22).
+ATONALITY	WOZZECK	実現	無調と示導動機で人物の心理を描いた大規模なオペラ。	W-478	1925	確定	A large-scale opera depicting its characters' psychology through atonality and leitmotifs.
+WOZZECK	EXPRESSIONISM_MUSIC	帰属	表現主義的な音楽語法で書かれたオペラ。	W-478	1925	確定	An opera written in an Expressionist musical language.
+SCHOENBERG	SCHOENBERG_SUITE_OP25	制作	シェーンベルク作曲（1921〜23年）。	W-478	1923	確定	Composed by Schoenberg (1921-23).
+TWELVE_TONE	SCHOENBERG_SUITE_OP25	実現	全楽章を一つの12音の音列で書いた最初の作品。	W-478	1923	確定	The first work with every movement built on one twelve-tone row.
+SCHOENBERG_SUITE_OP25	SECOND_VIENNESE_SCHOOL	帰属	師シェーンベルクの十二音期の出発点となる作品。	W-478	1923	確定	The starting point of the master's twelve-tone period.
+ANTON_WEBERN	WEBERN_SYMPHONY_OP21	制作	ウェーベルン作曲（1927〜28年）。	W-478	1928	確定	Composed by Webern (1927-28).
+TWELVE_TONE	WEBERN_SYMPHONY_OP21	実現	ウェーベルン最初の十二音の管弦楽曲。	W-478	1928	確定	Webern's first twelve-tone orchestral work.
+WEBERN_SYMPHONY_OP21	SECOND_VIENNESE_SCHOOL	帰属	弟子ウェーベルンの十二音期の代表作。	W-478	1928	確定	A representative work of Webern's twelve-tone period.
+TWELVE_TONE	TOTAL_SERIALISM	可能にした	高さの音列の考え方を、長さ・強さ・音域などの他の要素へ広げた。	W-478	1951	推定	The idea of the pitch row was extended to other elements such as duration, dynamics and register.
+OLIVIER_MESSIAEN	PIERRE_BOULEZ	師弟	ブーレーズはパリ音楽院でメシアンに学んだ初期の弟子。	W-478	1944	推定	Boulez was one of Messiaen's early pupils at the Paris Conservatoire.
+OLIVIER_MESSIAEN	KARLHEINZ_STOCKHAUSEN	師弟	シュトックハウゼンは1952年にメシアンに学んだ。	W-478	1952	確定	Stockhausen studied with Messiaen in 1952.
+PIERRE_BOULEZ	STRUCTURES_I	制作	ブーレーズ作曲（1952年）。	W-478	1952	確定	Composed by Boulez (1952).
+TOTAL_SERIALISM	STRUCTURES_I	実現	高さ・長さ・強さ・アタックを音列から導いた。	W-478	1952	推定	Pitch, duration, dynamics and attack are all derived from series.
+KARLHEINZ_STOCKHAUSEN	KREUZSPIEL	制作	シュトックハウゼン作曲（1951年）。	W-478	1951	確定	Composed by Stockhausen (1951).
+TOTAL_SERIALISM	KREUZSPIEL	実現	高さと長さなど複数の要素を音列で組んだ初期の作品。	W-478	1951	推定	An early work organising several parameters, such as pitch and duration, by series.
+
+■ ③ エポック候補（任意）
+* 1908 無調 — 弦楽四重奏曲第2番の終楽章で、ソプラノが「別の惑星の空気を感じる」と歌い、調の重力が消えた。（歌詞の引用は照合していないため、採用時は「調の重力が消えた年」までに留めるのが安全）
+* 1952 『ストリュクチュール 第1巻』— 音の高さだけでなく、長さも強さもすべてを音列が決めた。作曲家の手から「選ぶ」ことが一度消えた年。
+
+■ ④ 保留・見送り（理由つき）
+* 保留: ツェムリンスキー→シェーンベルク［師弟］。記録はあるが新規人物ノードが要り、今回の枝に寄与が小さい。
+* 保留: ルネ・レイボヴィッツ→ブーレーズ［師弟］。ブーレーズの私的な師事は記事で確認できたが、新規人物ノードが孤立気味になるため見送り。十二音技法の戦後フランスへの伝播を描く回の候補。
+* 保留: メシアン『音価と強度のモード』（1949）。「トータル・セリアリズム最初の作品」と言われるが、記事によればメシアン本人はその位置づけに不満を示し、記事も「誤解を招く」と書いている。作品→技法の種別もないため、ノードにせずメシアンの師弟線で代える。
+* 保留: トータル・セリアリズム→ケルン電子音楽［可能にした］。既存のケルン電子音楽の一言が「厳密な音列構成」と書くので線は自然だが、根拠にするシュトックハウゼンの『習作』の年を照合できていない。
+* 見送り: ウェーベルン→ブーレーズ／シュトックハウゼン（影響線）。戦後セリー音楽の手本だったことは通説だが師弟ではないため、規律どおり線にしない（ウェーベルンの交響曲の一言に「手本になった」と書くに留めた）。
+* 見送り: ロマン派音楽→第2ウィーン楽派［系譜］、ワーグナー→シェーンベルク（人物間）。継承とも反動とも読め、W-406 のワーグナー→ドビュッシーと同じ理由で引かない。
+* 見送り: 印象主義音楽→無調。並行した別の調性離れで、系譜の記録ではない。
+* 次ラウンド候補: ベルク『抒情組曲』『ヴァイオリン協奏曲』、シュプレヒシュティンメ（技法）、マーラー（ウェーベルン交響曲への影響は記事に記載あり、ただし影響線は規律外）。
+
+■ 規律上の確認
+* 人物↔人物の線は師弟3本（シェーンベルク→ウェーベルン、シェーンベルク→ベルク、メシアン→ブーレーズ）＋既存人物へのメシアン→シュトックハウゼン［師弟］のみ。
+* 技法→技法は［可能にした］の4本（半音階和声→不協和音の解放、不協和音の解放→無調、無調→十二音技法、十二音技法→トータル・セリアリズム）。既存の EQUAL_TEMPERAMENT→TWELVE_TONE と同じ使い方だが、「技法→技法の発展」の種別が未決なことは DESIGN.md のとおりで、統合側で系譜的な使い方と判断されれば見送ってよい。
+* 確かな生年が置けない人物はいない（新規人物4名とも生年は確定）。
+* 出典マーカー［1］等は本文に付けていない。
+

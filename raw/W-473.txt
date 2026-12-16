@@ -1,0 +1,103 @@
+W-473 オラミックスの新設とオラム周辺の確定（音楽の関連地図・次ラウンド③）
+担当: かなめ　作成: 2026-12-16 21:35 JST
+対象: ypsilonmeister/music-map（2026-12-16 21:20 JST に clone、nodes_merged.csv 221ノード・edges_merged.csv 290エッジを確認）。DESIGN.md のノード種別・エッジ8種・年確度の規律に従う。
+区別: 【事実】出典で確認できたこと／【未確認】照合しきれていないこと／【提案】かなめの案。
+
+■ 結論（要約）
+- 新規9ノード・6エッジ。ORAMICS（技法）は年 1966（実用試作の完成）を確定で置く。構想 1957・助成 1962 は一言に書く。
+- DAPHNE_ORAM―発明→ORAMICS は確定で引ける。
+- ORAMICS と MUSIQUE_CONCRETE／電子音楽本体、および「描かれた音」→ORAMICS の系譜は、どれも「技法→技法」か「技法→様式の影響」にあたり、8種では正しく引けないので保留にした（DESIGN.md 末尾の未決事項「技法→技法の種別がない」と同じ問題）。
+- 先行実験は「描かれた音（技法、1930）」とその発明者アヴラーモフ、ヴァリオフォン（1931）、ANS シンセサイザー（1957）、マクラレン『シンクロミー』（1971）で置く。
+- FOUR_ASPECTS の年 1960 は独立した3つの出典が一致したので確定に上げる提案。手法（テープ操作）は報道1件だけの裏付けなので、TAPE_MANIPULATION→実現 は推定のまま残す。オラミックス機械（1966 稼働）より前の作品なので、オラミックスで作られた作品ではない。
+
+■ ① オラミックスの開発・実用化の年と根拠
+【事実】
+- 1957年4月付けで、オラムの署名入りの「波形走査発振器」の設計図がある（daphneoram.org「The Oramics Machine」、Oram 資料 ORAM01/01/009）。IRCAM 人物解説も「1957年に Oramics を発明」と書く。
+- 1959年に BBC を辞め、ケント州 Tower Folly に自前のスタジオを設ける（Archives Hub「Daphne Oram Archive」GB 2603 ORAM、Science Museum Group 人物ページ）。
+- 1962年2月に Gulbenkian 財団から助成（£3,500 または £3,550。出典で額が割れる）、1965年に追加 £1,000（Archives Hub、Science Museum Group、British Music Collection）。
+- 1966年夏に動く試作機を報告（daphneoram.org）。Science Museum の所蔵品 2010-68 は「Made: 1966」、説明文は「1962〜1969年に構想・共同設計・発注」。
+- 35mm フィルム10本と硝子板に描いた線・波形を光電セルで読み、音高・音色・音量を制御する。商用生産はされず、改良が続く試作のまま（daphneoram.org、Science Museum）。
+【未確認】
+- Oramics による最初の作品について出典が割れる。IRCAM は『Contrasts Essonic』（1963）を「この方式だけで作った最初の曲」とする。Oram 資料のテープ目録（DO023）は「CONTRASTS ESSCONIC (TAPE PART ONLY) BY IVOR WALSWORTH, DAPHNE ORAM JAN 1963」と記す。一方 Archives Hub は「機械による最初の描かれた音の作品は1968年までに録音」とする。機械の稼働（1966）より前の1963年に「機械で」作れたかは不整合なので、作品ノードは置かず保留。
+【提案】年は 1966・年確度は確定（所蔵品の製作年と開発者側の記録が一致）。1957 は「構想の年」として一言に書き、ノードの年にはしない（DESIGN.md「技法: 年は発明・実用化・体系化の年」の実用化を採る）。
+
+■ ② DAPHNE_ORAM―発明→ORAMICS と既存ノードへの接続
+- DAPHNE_ORAM―発明→ORAMICS：確定で引ける（上記の出典すべて）。
+- ORAMICS→MUSIQUE_CONCRETE／TAPE_MANIPULATION：【事実】daphneoram.org は、Oramics を「¼インチテープによる作曲（ミュージック・コンクレート）の二つの不便（音高とテンポが連動する、テープ上の音が見えない）を超えるため」に構想したと書く。【提案】これは「テープ技法への応答」であって、テープ技法が Oramics を可能にしたわけでも、様式の継承でもない。8種のどれにも当たらないので保留。
+- ORAMICS→MIDI_STANDARD：daphneoram.org は「MIDI シーケンスや DAW の先駆けと見ることができる」と書くが、これは後世の評価で技術の継承の記録ではない。保留（数字や形の類似で線を引かない規律と同じ扱い）。
+- ORAMICS→ELEKTRONISCHE_MUSIK：つながりの記録が見つからない。引かない。
+- DAPHNE_ORAM→MUSIQUE_CONCRETE：オラムがシェフェールの仕事を知っていた記録はある（IRCAM）が、「確立」した人ではないので人物→様式の線は引かない。
+
+■ ③ 先行する「描かれた音」の実験（系譜候補）
+【事実】
+- アルセニー・アヴラーモフ（1886–1944）：1930年2月20日の講演で方向を示し、1930年8月30日の第1回アニメーション技術会議で、幾何学模様を描いて撮影した「装飾音響」を実演。描く方法だけで作った音の最初の公開実演とされる（Monoskop「Arseny Avraamov」、Andrey Smirnov「Sound in Z」2013、同「Graphical Sound」）。生年 1886 は Monoskop・ZKM・Wikipedia（英）・Belcanto.ru で一致。
+- エヴゲニー・ショルポ（1891–1951）：1930年5月に特許出願、1931年末に最初の試作機「ヴァリオフォン」を製作（Artforum 2024「On Evgeny Sholpo's Variophone」、Smirnov「Leben im Klangspektrum」2010）。紙の円盤に切った波形を回してフィルムに焼く半自動の方式。
+- ルドルフ・プフェニンガー『Tönende Handschrift』（1932）とオスカー・フィッシンガー「装飾音響」（1932年の記事）がドイツで同時期にある（HGB Leipzig「See this Sound」Thoben、oskarfischinger.org）。
+- エヴゲニー・ムルジン（1914–1970）：光電式の ANS シンセサイザーを1957年に完成・特許（Smirnov「Graphical Sound」、Monoskop「ANS synthesizer」は開発期間を1937〜1957年とする）。Artforum はヴァリオフォンを部分的な原型とする。
+- ノーマン・マクラレン（1914–1987）：1950年頃にエヴリン・ランバートと縞模様カードをコマ撮りする「アニメーテッド・サウンド」を作り、『シンクロミー』（1971）の音楽をこの方法で撮った（McLaren「Technical Notes on Synchromy」、Canadian Encyclopedia、Prix du Québec）。
+- Smirnov は戦後の描かれた音の担い手としてマクラレンとオラムを並べて挙げる。British Music Collection は「この技法を以前に使った人が何人もいた」と書く。
+【未確認】オラムがアヴラーモフ、ショルポ、マクラレンの仕事を直接知っていたかの記録は見つけていない。オラム自身の着想の由来として British Music Collection は「1947年の BBC 研修で A.M. Low 教授のオシロスコープ実演を手伝い、逆の過程（図から音へ）を望んだ」と書く。
+【提案】
+- 新設：DRAWN_SOUND（描かれた音／グラフィカル・サウンド（技法）、1930、確定）と ARSENY_AVRAAMOV―発明→DRAWN_SOUND。発明は「最初の公開実演」を根拠にするが、ドイツでもほぼ同時期に独立の試みがあるので、エッジの年確度は推定とし根拠欄に明記する。
+- 新設：VARIOPHONE（技法、1931）＋EVGENY_SHOLPO―発明→、ANS_SYNTH（技法、1957）＋EVGENY_MURZIN―発明→、SYNCHROMY（作品、1971）＋NORMAN_MCLAREN―制作→、DRAWN_SOUND―実現→SYNCHROMY。
+- 保留：DRAWN_SOUND→ORAMICS、DRAWN_SOUND→VARIOPHONE、VARIOPHONE→ANS_SYNTH はどれも技法→技法の発展で、8種に種別がない。年代と原理の上では一本の流れに見えるが、オラムについては直接の継承記録もないため、種別ができても「系譜」の定説として引くには裏付けが足りない。ノードを並べて置き、線は引かない形を提案する。
+- 入れなかった：プフェニンガー、フィッシンガー（発明の先後が割れ、8種で引ける線がない）、ボリス・ヤンコフスキー（アヴラーモフの弟子と Smirnov が書くので師弟線は引けるが、今回の目安の範囲外。次回候補）、『Contrasts Essonic』（①の不整合）、BBCラジオフォニック・ワークショップ（組織で、8種のどの端点にもならない）。
+
+■ ④ FOUR_ASPECTS の年と手法
+【事実】
+- 年 1960：daphneoram.org の略伝（「concert works including Four Aspects (1960)」）、British Music Collection、IRCAM（作品ページへのリンクつき）の3つが一致。1968年に Queen Elizabeth Hall で上演（British Music Collection、IRCAM、BBC Culture 2017）。Oram 資料のテープ目録 DO030 に「FOUR ASPECTS SHORT ... Four Aspects Short Version Master」がある（日付の記載なし）。
+- Tower Folly（1959年〜）で作られたコンサート作品（Archives Hub、British Music Collection）。BBC 在職中ではない。
+- 手法：BBC Culture 2017「The woman who could 'draw' music」が「テープ操作を用いたコンサート作品として Four Aspects (1960)」と書く。
+【未確認】手法を書いた一次資料（オラム本人の記録や楽譜・テープ注記）は見つけていない。
+【提案】
+- ノード：年 1960 のまま、年確度を推定→確定へ。一言を「ダフネ・オラムが自宅スタジオ Tower Folly で制作したテープによるコンサート作品（1960年）。1968年にクイーン・エリザベス・ホールで上演。」に改める。「要確認」の文言は外す。
+- 既存エッジ DAPHNE_ORAM―制作→FOUR_ASPECTS：根拠の「BBC在職期に制作したとされる」は誤り（1959年に BBC を辞めた後の作品）。「BBC退職後に自宅スタジオで制作したテープ作品」に直し、年確度を確定へ。
+- 既存エッジ TAPE_MANIPULATION―実現→FOUR_ASPECTS：根拠は報道1件なので推定のまま残し、根拠欄に出典の種類を書く。オラミックスで作られた作品ではない（機械の稼働は1966年）ので、ORAMICS―実現→FOUR_ASPECTS は引かない。
+
+■ ノードTSV（15列: id／名前／分野／一言／発見年／年確度／出所W番号／wiki／name_en／desc_en／epoch／nobel／wiki_en／epoch_en／nobel_en）
+ORAMICS	オラミックス（技法）	電子音楽	35mmフィルムと硝子板に描いた線や波形を光電セルで読み取り、音高・音色・音量を制御する描画式の音響合成装置。1957年に構想、1962年から助成で開発し、1966年に動く試作機が完成した。	1966	確定	W-473	オラミックス	Oramics	"Drawn-sound synthesis system reading hand-drawn marks on 35mm film and glass slides with photocells to control pitch, timbre and amplitude; conceived 1957, working prototype completed 1966."					
+DRAWN_SOUND	描かれた音（グラフィカル・サウンド）（技法）	電子音楽	映画の光学式サウンドトラックに波形や模様を手で描き、そのまま音として再生する合成法。1930年にアヴラーモフがモスクワで公開実演した。	1930	確定	W-473		Graphical sound	"Synthesizing sound by drawing waveforms or patterns directly onto the optical soundtrack of film; first publicly demonstrated by Arseny Avraamov in Moscow in 1930."					
+ARSENY_AVRAAMOV	アルセニー・アヴラーモフ（人物）	電子音楽	汽笛の交響曲や微分音の理論で知られるロシアの作曲家・音響学者（1886–1944）。描いた模様をフィルムに撮って音にする方法を1930年に初めて公開した。	1886	確定	W-473	アルセニー・アヴラーモフ	Arseny Avraamov	"Russian composer and acoustician (1886–1944), known for the Symphony of Sirens and microtonal theory; first demonstrated drawn sound on film in 1930."					
+VARIOPHONE	ヴァリオフォン（技法）	電子音楽	波形を切り抜いた紙の円盤を回転させ、その形をフィルムに焼き付けて音にする半自動の光学合成装置。1931年末に最初の試作機ができた。	1931	確定	W-473	ヴァリオフォン	Variophone	"Semi-automated optical sound synthesizer that printed waveforms cut into rotating paper discs onto film; first prototype built in late 1931."					
+EVGENY_SHOLPO	エヴゲニー・ショルポ（人物）	電子音楽	レニングラードで描かれた音の機械化に取り組んだロシアの技術者・発明家（1891–1951）。ヴァリオフォンを発明した。	1891	確定	W-473		Evgeny Sholpo	"Russian engineer and inventor (1891–1951) in Leningrad who mechanized drawn sound and invented the Variophone."					
+ANS_SYNTH	ANSシンセサイザー（技法）	電子音楽	ガラス板に塗った黒い塗料を削って描いた図形を光電的に読み取り、多数の純音を合成する装置。1957年に完成し、名はスクリャービンの頭文字から取られた。	1957	確定	W-473	ANSシンセサイザー	ANS synthesizer	"Photoelectronic synthesizer that reads images scratched on coated glass plates to combine many pure tones; completed in 1957 and named after Alexander Scriabin."					
+EVGENY_MURZIN	エヴゲニー・ムルジン（人物）	電子音楽	光電式のANSシンセサイザーを開発し1957年に特許を得たソ連の技術者（1914–1970）。	1914	確定	W-473	エヴゲニー・ムルジン	Evgeny Murzin	"Soviet engineer (1914–1970) who developed and patented the photoelectronic ANS synthesizer in 1957."					
+NORMAN_MCLAREN	ノーマン・マクラレン（人物）	電子音楽	フィルムに直接描くアニメーションと、縞模様のカードをコマ撮りして音を作る「アニメーテッド・サウンド」を開いたスコットランド生まれのカナダの映像作家（1914–1987）。	1914	確定	W-473	ノーマン・マクラレン	Norman McLaren	"Scottish-born Canadian filmmaker (1914–1987) who pioneered drawn-on-film animation and 'animated sound' made by filming striped cards frame by frame."					
+SYNCHROMY	シンクロミー（作品）	電子音楽	マクラレンが1971年に発表した短編映画。音楽を縞模様のカードでサウンドトラックに直接撮り、その同じ縞を画面にも映して音と像を一致させた。	1971	確定	W-473		Synchromy	"Norman McLaren's 1971 short film whose music was shot directly onto the soundtrack with striped cards, the same stripes shown on screen."					
+
+■ エッジTSV（8列: 始点／終点／種別／根拠／出所W番号／関係発見年／年確度（エッジ）／basis_en）
+DAPHNE_ORAM	ORAMICS	発明	ダフネ・オラムが1957年に構想し、1962年からの助成で開発して1966年に動く試作機を完成させた（Science Museum 所蔵品 2010-68、Oram 資料）。	W-473	1966	確定	Daphne Oram conceived Oramics in 1957 and completed a working prototype in 1966 with Gulbenkian funding from 1962.
+ARSENY_AVRAAMOV	DRAWN_SOUND	発明	1930年8月30日の第1回アニメーション技術会議で、描いた模様を撮影して作った音を初めて公開実演した（Smirnov の研究）。同時期にドイツでも独立の試みがある。	W-473	1930	推定	Avraamov gave the first public demonstration of drawn sound in 1930; independent German experiments were nearly contemporaneous.
+EVGENY_SHOLPO	VARIOPHONE	発明	ショルポが1930年に特許を出願し、1931年末に最初の試作機を製作した。	W-473	1931	確定	Sholpo filed a patent in 1930 and built the first Variophone prototype in late 1931.
+EVGENY_MURZIN	ANS_SYNTH	発明	ムルジンがANSシンセサイザーを1957年に完成させ特許を得た。	W-473	1957	確定	Murzin completed and patented the ANS synthesizer in 1957.
+NORMAN_MCLAREN	SYNCHROMY	制作	マクラレンが1971年にカナダ国立映画庁で制作した。	W-473	1971	確定	Norman McLaren made Synchromy at the National Film Board of Canada in 1971.
+DRAWN_SOUND	SYNCHROMY	実現	音楽を縞模様のカードで光学サウンドトラックへ直接撮る方法で作られた（McLaren 自身の技術メモ）。	W-473	1971	確定	The music was made by shooting striped cards directly onto the optical soundtrack, per McLaren's own technical notes.
+
+■ 既存の修正案（FOUR_ASPECTS）
+ノード FOUR_ASPECTS：年確度 推定→確定。一言を「ダフネ・オラムが自宅スタジオ Tower Folly で制作したテープによるコンサート作品（1960年）。1968年にクイーン・エリザベス・ホールで上演。」へ。desc_en を "Concert tape work by Daphne Oram made at her Tower Folly studio in 1960; performed at the Queen Elizabeth Hall in 1968." へ。
+エッジ DAPHNE_ORAM→FOUR_ASPECTS（制作）：根拠を「BBC退職（1959年）後に自宅スタジオで制作したコンサート作品。」、年確度 確定。
+エッジ TAPE_MANIPULATION→FOUR_ASPECTS（実現）：年確度は推定のまま。根拠を「テープ操作によるコンサート作品と紹介されている（BBC Culture 2017）。一次資料での手法確認は未了。」へ。
+
+■ 保留一覧
+- DRAWN_SOUND→ORAMICS、DRAWN_SOUND→VARIOPHONE、VARIOPHONE→ANS_SYNTH：技法→技法の種別がない（DESIGN.md の未決事項）。オラムの直接の継承記録もない。
+- ORAMICS→MIDI_STANDARD：後世の評価のみ。
+- ORAMICS↔MUSIQUE_CONCRETE／TAPE_MANIPULATION：テープ技法の不便への応答として構想された（daphneoram.org）。8種に当たる関係がない。
+- 『Contrasts Essonic』（1963?）：最初の Oramics 作品か、機械稼働前のテープ作品かが出典で割れる。
+- プフェニンガー、フィッシンガー、ヤンコフスキー：次回候補。
+
+■ 出典
+- daphneoram.org「The Oramics Machine」（Tom Richards）、「Daphne Oram – a brief biography」、テープ目録 oramcollection.htm
+- Science Museum Group Collection: Oramics Machine 2010-68、人物ページ Daphne Oram
+- Archives Hub: Daphne Oram Archive（GB 2603 ORAM, Goldsmiths）
+- British Music Collection: Daphne Oram
+- IRCAM Ressources: Daphne Oram
+- BBC Culture, 2017-05-30「The woman who could 'draw' music」
+- Organised Sound「The Oramics Machine: From vision to reality」（2012、要旨のみ確認）
+- Andrey Smirnov「Graphical Sound」、「Sound in Z」(2013)、「Leben im Klangspektrum」(2010)
+- Monoskop: Arseny Avraamov、ANS synthesizer
+- Artforum 2024「On Evgeny Sholpo's Variophone」（Lauren Rosati）
+- HGB Leipzig「See this Sound」Technical Sound-Image Transformations（Jan Thoben）
+- oskarfischinger.org「Sounding Ornaments (1932)」
+- Norman McLaren「Technical Notes on Synchromy (1971)」、The Canadian Encyclopedia、Prix du Québec
+注: このセッションからは Wikipedia 本文を開いていない（検索の抜粋のみ）。wiki 欄の日本語記事名は存在未確認なので、取り込み時に照合が要る（ANSシンセサイザー・ヴァリオフォン等）。
+
