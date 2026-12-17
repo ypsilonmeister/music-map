@@ -1,0 +1,157 @@
+W-518 音楽の関連地図 次ラウンド⑤：モーツァルトと古典派の芯（かなめ）
+
+担当: かなめ（Claude）／作成: 2026-12-17 JST／対象: ypsilonmeister/music-map（main cd46be6、nodes_merged.csv 259ノード・edges_merged.csv 344エッジを確認）
+
+規模: 新規ノード14（人物2・作品6・技法2・様式4）・新規エッジ26（既存ノードとのID重複なし、既存エッジとの重複なし、新規ノードの孤立なし、エッジ年はすべて両端ノードの年以上、種別は8種のみ。手元のスクリプトで検査済み）。取り込み後の見込みは273ノード・370エッジ。
+
+既存ノードへの接続: CLASSICAL_STYLE（入り4本）、HAYDN（出3本）、MAJOR_MINOR_TONALITY（出1本）、既存の交響曲3作（幻想交響曲・ブラームス第1番・ウェーベルン 作品21）から新設の「交響曲（様式）」へ帰属を各1本。
+
+確認状況: 日本語版・英語版 Wikipedia の本文で照合（Bard 機から API 取得）。照合済み＝モーツァルト生年1756（1月27日）、レオポルト生年1719（11月14日、1756年のヴァイオリン教本、息子の教師）、姉の楽譜帳1759、フィガロ初演1786年5月1日ブルク劇場、ドン・ジョヴァンニ初演1787年10月29日プラハ（作曲者の呼称はドラマ・ジョコーソ）、ジュピター完成1788年8月10日、レクイエム1791年未完・ジュースマイヤー補筆、ピアノ協奏曲第20番1785年（最初の短調）、ハイドン作品33は1781年作曲・1782年出版、ソナタ形式の名はライヒャ（1826）・マルクス（1845）らが広めた（マルクスが名付け親の可能性）、アルベルティ・バスはアルベルティの発明ではない、オペラ・ブッファの最初の例をニューグローヴが『ラ・チッラ』（1706）とする、交響曲はサンマルティーニらのミラノ楽派が起源の一つ、弦楽四重奏曲はハイドンの1750年代の作品から。
+
+未照合: 協奏曲の第1楽章が独奏と合奏の交替を組み込んだソナタ形式で書かれる点（一般的な説明として書いた）。
+
+wiki列: 14件すべて日本語版の記事の実在を API で確認済み。wiki_en も実在を確認した記事だけを入れた。
+
+推定のまま（代理値）: ソナタ形式1750・アルベルティ・バス1740・交響曲1740・弦楽四重奏曲1755・ピアノ協奏曲1730・オペラ・ブッファ1706、レオポルト→モーツァルトの師弟の年1759、ハイドン／モーツァルト→古典派［確立］の年1781。
+
+
+
+■ 流れの要約
+
+① 理論の幹: 長短調の調性（既存）→ ソナタ形式［可能にした］→ 古典派（既存）／交響曲／弦楽四重奏曲／ピアノ協奏曲［可能にした］。
+
+② 人物: レオポルト→モーツァルト［師弟］。ハイドン→弦楽四重奏曲・古典派［確立］、モーツァルト→古典派・ピアノ協奏曲［確立］。ハイドンとモーツァルトの間には線を引かず、古典派（様式）と作品の帰属を経由してつながる。
+
+③ 作品: フィガロ・ドン・ジョヴァンニ→オペラ・ブッファ、ジュピター→交響曲、ピアノ協奏曲第20番→ピアノ協奏曲、ロシア四重奏曲→弦楽四重奏曲、レクイエム→古典派。
+
+④ 通奏低音の衰退側: 設計の原則「技法の喪失は線の断絶で表す」に従い、通奏低音から古典派・各ジャンルへの線は引いていない（既存の 通奏低音→長短調／バロック音楽 で止まる）。その代わりに、和音を伴奏音型として書き込む アルベルティ・バス→古典派［可能にした］を置き、「即興で補う低音」から「書き込まれた伴奏」へ移った側を示した。
+
+⑤ 既存作品との接続: 幻想交響曲・ブラームス交響曲第1番・ウェーベルン 交響曲 作品21 を新設の交響曲（様式）へ帰属させた（既存の ロマン派／第2ウィーン楽派 への帰属は残す）。
+
+
+
+■ 判断メモ
+
+- ジャンルは DESIGN.md の「様式＝ジャンル・様式」に従い様式ノードにした。ソナタ形式は楽章の作り方なので技法にした。
+
+- 既存エッジ MAJOR_MINOR_TONALITY→CLASSICAL_STYLE の根拠文が「ソナタ形式の調の対比と回帰」を挙げている。今回 長短調→ソナタ形式→古典派 の2段を足すので、統合時に既存線の根拠文を「明快な和声進行」寄りに直すか、既存線を残すかは統合側の判断。こちらでは既存線を変更していない。
+
+- 作品の単位: ハイドン作品33は6曲の曲集だが、日本語版・英語版とも曲集単位の記事で「弦楽四重奏曲が古典的な完成に達した」と書かれているため、曲集1件で1ノードにした（既存のバッハ『無伴奏チェロ組曲』と同じ扱い）。
+
+- レクイエムは未完。年は作曲の年1791を「確定」とした（補筆完成の年ではない）。
+
+
+
+■ 保留（線を引かなかったもの）
+
+- サリエリ↔モーツァルトの対立: 伝説の側面が強く、記録で裏の取れる関係ではないため線なし（依頼どおり）。
+
+- ハイドン↔モーツァルト: 師弟ではない。モーツァルトが1785年にハイドンへ献呈した「ハイドン・セット」（弦楽四重奏曲6曲、1782年12月〜1785年1月作曲）は記録があるが、献呈は8種のどれにも当たらないため線にしていない。作品33がハイドン・セットのきっかけという説は英語版が「直接の証拠はない」と書くため、作品→作品の線も引かない。ハイドン・セットを作品ノードとして足すかは次ラウンド候補。
+
+- ハイドン→交響曲［確立］: 既存ノードの一言（交響曲の形を整えた）からは自然だが、年（ロンドン交響曲1791〜95年など）を今回の照合で確かめていないため見送った。足すなら年を確かめてから。
+
+- モーツァルト→ベートーヴェン: 1787年のウィーンでの面会の逸話は記録が乏しく、師弟でもないので線なし。
+
+- オペラ・ブッファの源流: ペルゴレージ『奥様女中』（1733）は日本語版記事の実在を確認したが、年を本文で照合していないため今回は入れていない。オペラ・ブッファ→古典派の系譜も「ナポリの喜劇が古典派の書き方を軽くした」という影響の話になるため引いていない。
+
+- ピアノ（フォルテピアノ）の楽器ノード: クリストフォリの年を照合していないため見送り。ピアノ協奏曲の楽器側の土台として次ラウンド候補。
+
+- マンハイム楽派・前古典派（ギャラント様式）: バロック→古典派の間を埋める様式だが、既存の バロック音楽→古典派［系譜］と並走する線になるため今回は入れていない。
+
+
+
+■ ① 新規ノード（15列TSV）
+
+id	名前	分野	一言	発見年	年確度	出所W番号	wiki	name_en	desc_en	epoch	nobel	wiki_en	epoch_en	nobel_en
+
+MOZART	ヴォルフガング・アマデウス・モーツァルト（人物）	クラシック	ザルツブルク生まれの作曲家。父レオポルトに学び、1781年からウィーンで活動した。オペラ・交響曲・協奏曲のすべてで古典派の頂点をなす作品を残した。	1756	確定	W-518	ヴォルフガング・アマデウス・モーツァルト	Wolfgang Amadeus Mozart	Salzburg-born composer taught by his father Leopold, active in Vienna from 1781. He left peak works of the Classical style in opera, symphony and concerto alike.			https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart		
+
+LEOPOLD_MOZART	レオポルト・モーツァルト（人物）	クラシック	アウクスブルク生まれの作曲家・ヴァイオリン奏者。1756年のヴァイオリン教本で知られ、息子ヴォルフガングと娘ナンネルに音楽を教えた。	1719	確定	W-518	レオポルト・モーツァルト	Leopold Mozart	Augsburg-born composer and violinist, known for his 1756 violin method, who taught music to his son Wolfgang and daughter Nannerl.			https://en.wikipedia.org/wiki/Leopold_Mozart		
+
+LE_NOZZE_DI_FIGARO	フィガロの結婚（作品）	クラシック	ボーマルシェの戯曲をダ・ポンテの台本でオペラにしたモーツァルトのオペラ・ブッファ（K.492）。1786年5月1日、ウィーンのブルク劇場で初演。	1786	確定	W-518	フィガロの結婚	The Marriage of Figaro (work)	Mozart's opera buffa (K. 492) on Beaumarchais's play, with a libretto by Da Ponte, premiered at the Burgtheater in Vienna on 1 May 1786.			https://en.wikipedia.org/wiki/The_Marriage_of_Figaro		
+
+DON_GIOVANNI	ドン・ジョヴァンニ（作品）	クラシック	モーツァルトのオペラ（K.527）。作曲者は「ドラマ・ジョコーソ」と呼んだ。1787年10月29日、プラハで初演。地獄落ちの場面に、喜劇の枠を越える悲劇性がある。	1787	確定	W-518	ドン・ジョヴァンニ	Don Giovanni (work)	Mozart's opera (K. 527), which he called a dramma giocoso, premiered in Prague on 29 October 1787. Its descent-to-hell scene carries a tragic weight beyond comic opera.			https://en.wikipedia.org/wiki/Don_Giovanni		
+
+JUPITER_SYMPHONY	交響曲第41番「ジュピター」（作品）	クラシック	モーツァルト最後の交響曲（ハ長調、K.551）。1788年8月10日にウィーンで完成。終楽章で複数の主題を対位法で重ねる。	1788	確定	W-518	交響曲第41番 (モーツァルト)	Symphony No. 41 "Jupiter" (work)	Mozart's last symphony (C major, K. 551), completed in Vienna on 10 August 1788. Its finale combines several themes in counterpoint.			https://en.wikipedia.org/wiki/Symphony_No._41_(Mozart)		
+
+MOZART_REQUIEM	レクイエム ニ短調（作品）	クラシック	モーツァルト最後の作品（K.626）。1791年の死で未完に終わり、弟子ジュースマイヤーが補筆して完成させた。年は作曲の年。	1791	確定	W-518	レクイエム (モーツァルト)	Requiem in D minor (work)	Mozart's last work (K. 626), left unfinished at his death in 1791 and completed by his pupil Süssmayr. The year is that of composition.			https://en.wikipedia.org/wiki/Requiem_(Mozart)		
+
+MOZART_PIANO_CONCERTO_20	ピアノ協奏曲第20番 ニ短調（作品）	クラシック	モーツァルトが1785年に書いた、彼の最初の短調のピアノ協奏曲（K.466）。ベートーヴェンが高く評価した。	1785	確定	W-518	ピアノ協奏曲第20番 (モーツァルト)	Piano Concerto No. 20 in D minor (work)	Mozart's first minor-key piano concerto (K. 466), written in 1785 and highly valued by Beethoven.			https://en.wikipedia.org/wiki/Piano_Concerto_No._20_(Mozart)		
+
+HAYDN_OP33	ロシア四重奏曲 作品33（作品）	クラシック	ハイドンが1781年に書いた6曲の弦楽四重奏曲集（1782年出版）。弦楽四重奏曲が古典的な完成に達した曲集とされる。	1781	確定	W-518	ロシア四重奏曲	String Quartets, Op. 33 "Russian" (work)	Haydn's set of six string quartets written in 1781 (published 1782), regarded as the set in which the string quartet reached its classical maturity.			https://en.wikipedia.org/wiki/String_Quartets,_Op._33_(Haydn)		
+
+SONATA_FORM	ソナタ形式（技法）	理論	提示部で二つの主題を別の調に置き、展開部を経て、再現部で主調に戻す楽章の形。古典派の交響曲・協奏曲・四重奏曲の第1楽章の型になった。名前は19世紀前半の理論家が付けたもので、年は古典派の始まりに置いた代理値。	1750	推定	W-518	ソナタ形式	Sonata form (technique)	A movement plan that sets two themes in different keys in the exposition and, after a development, returns them to the home key in the recapitulation. It became the model for first movements of Classical symphonies, concertos and quartets. The name came from 19th-century theorists; the year is a proxy for the start of the Classical era.			https://en.wikipedia.org/wiki/Sonata_form		
+
+ALBERTI_BASS	アルベルティ・バス（技法）	理論	左手で和音を「下・上・中・上」と分散させて繰り返す伴奏の型。名はドメニコ・アルベルティに由来するが、彼の発明ではない。年はアルベルティの活動期に置いた代理値。	1740	推定	W-518	アルベルティ・バス	Alberti bass (technique)	A left-hand accompaniment that repeats a chord broken as lowest, highest, middle, highest. It is named after Domenico Alberti, though he did not invent it. The year is a proxy for Alberti's active years.			https://en.wikipedia.org/wiki/Alberti_bass		
+
+SYMPHONY_GENRE	交響曲（様式）	クラシック	オーケストラのための複数楽章の曲。イタリア・オペラの序曲（シンフォニア）を演奏会用に独立させたのが起源とされる。年はミラノのサンマルティーニの中期（1740年〜）に置いた代理値。	1740	推定	W-518	交響曲	Symphony (genre)	A multi-movement work for orchestra, said to originate in the Italian opera overture (sinfonia) made independent for concerts. The year is a proxy for the start of Sammartini's middle period in Milan (from 1740).			https://en.wikipedia.org/wiki/Symphony		
+
+STRING_QUARTET_GENRE	弦楽四重奏曲（様式）	クラシック	ヴァイオリン2・ヴィオラ・チェロの4人がほぼ対等に受け持つ室内楽。ハイドンの1750年代の作品から今の形に育った。年はその代理値。	1755	推定	W-518	弦楽四重奏曲	String quartet (genre)	Chamber music in which two violins, viola and cello share the parts more or less equally. It grew into its present form from Haydn's works of the 1750s; the year is a proxy.			https://en.wikipedia.org/wiki/String_quartet		
+
+PIANO_CONCERTO_GENRE	ピアノ協奏曲（様式）	クラシック	独奏の鍵盤とオーケストラが掛け合う協奏曲。バッハやヘンデルの鍵盤協奏曲（1730年頃〜）に始まり、古典派でモーツァルトが型を確立した。年は鍵盤協奏曲の始まりの代理値。	1730	推定	W-518	ピアノ協奏曲	Piano concerto (genre)	A concerto in which a solo keyboard and orchestra converse. It began with the keyboard concertos of Bach and Handel (from about 1730) and was established by Mozart in the Classical era. The year is a proxy for the start of keyboard concertos.			https://en.wikipedia.org/wiki/Piano_concerto		
+
+OPERA_BUFFA	オペラ・ブッファ（様式）	クラシック	日常の舞台と身近な人物を描くイタリアの喜劇オペラ。18世紀前半のナポリで発達した。年はニューグローヴ・オペラ事典が最初の例とする『ラ・チッラ』（1706年）。	1706	推定	W-518	オペラ・ブッファ	Opera buffa (genre)	Italian comic opera of everyday settings and ordinary characters, developed in Naples in the first half of the 18th century. The year is La Cilla (1706), which the New Grove Dictionary of Opera treats as the first example.			https://en.wikipedia.org/wiki/Opera_buffa		
+
+
+
+■ ② 新規エッジ（8列TSV）
+
+始点	終点	種別	根拠	出所W番号	関係発見年	年確度（エッジ）	basis_en
+
+LEOPOLD_MOZART	MOZART	師弟	父レオポルトが幼いヴォルフガングに音楽の教育を与えた。1759年の姉の楽譜帳のころ、3歳のヴォルフガングがそばで学び始めた。	W-518	1759	推定	His father Leopold gave the young Wolfgang his musical education; around 1759, the time of his sister's music book, the three-year-old began learning alongside her.
+
+MOZART	LE_NOZZE_DI_FIGARO	制作	1786年作曲、同年5月1日にウィーンで初演。	W-518	1786	確定	Composed in 1786, premiered in Vienna on 1 May that year.
+
+MOZART	DON_GIOVANNI	制作	1787年作曲、同年10月29日にプラハで作曲者の指揮で初演。	W-518	1787	確定	Composed in 1787, premiered in Prague under the composer on 29 October that year.
+
+MOZART	JUPITER_SYMPHONY	制作	1788年8月10日にウィーンで完成。	W-518	1788	確定	Completed in Vienna on 10 August 1788.
+
+MOZART	MOZART_REQUIEM	制作	1791年に作曲中、死によって未完となり、ジュースマイヤーが補筆完成。	W-518	1791	確定	Being composed in 1791, left unfinished at his death and completed by Süssmayr.
+
+MOZART	MOZART_PIANO_CONCERTO_20	制作	1785年作曲。	W-518	1785	確定	Composed in 1785.
+
+HAYDN	HAYDN_OP33	制作	1781年作曲、1782年にアルタリア社から出版。	W-518	1781	確定	Composed in 1781, published by Artaria in 1782.
+
+HAYDN	STRING_QUARTET_GENRE	確立	1750年代からの作品で4声部がほぼ対等な形を作り、作品33で古典的な完成に達したとされる。「弦楽四重奏曲の父」と呼ばれる。	W-518	1781	確定	From the 1750s he shaped four nearly equal parts, reaching classical maturity in Op. 33; he is called the father of the string quartet.
+
+HAYDN	CLASSICAL_STYLE	確立	交響曲と弦楽四重奏曲の形を整え、ウィーン古典派の柱となった。年は作品33の年。	W-518	1781	推定	He shaped the symphony and string quartet and became a pillar of Viennese Classicism. The year is that of Op. 33.
+
+MOZART	CLASSICAL_STYLE	確立	ハイドン、ベートーヴェンと並ぶウィーン古典派の代表。年はウィーン定住の年。	W-518	1781	推定	A leading figure of Viennese Classicism alongside Haydn and Beethoven. The year is that of his settling in Vienna.
+
+MOZART	PIANO_CONCERTO_GENRE	確立	ピアノとオーケストラの協奏曲を自ら弾くために書き続け、古典派でこの形を確立した。年は第20番の年。	W-518	1785	推定	Writing piano concertos to perform himself, he established the form in the Classical era. The year is that of No. 20.
+
+LE_NOZZE_DI_FIGARO	OPERA_BUFFA	帰属	序曲と全4幕からなるオペラ・ブッファ。	W-518	1786	確定	An opera buffa in an overture and four acts.
+
+DON_GIOVANNI	OPERA_BUFFA	帰属	オペラ・ブッファ（作曲者の呼び名はドラマ・ジョコーソ）。	W-518	1787	確定	An opera buffa (the composer called it a dramma giocoso).
+
+JUPITER_SYMPHONY	SYMPHONY_GENRE	帰属	古典派の交響曲の到達点。	W-518	1788	確定	A summit of the Classical symphony.
+
+MOZART_PIANO_CONCERTO_20	PIANO_CONCERTO_GENRE	帰属	モーツァルト最初の短調のピアノ協奏曲。	W-518	1785	確定	Mozart's first minor-key piano concerto.
+
+HAYDN_OP33	STRING_QUARTET_GENRE	帰属	弦楽四重奏曲が古典的な完成に達した曲集。	W-518	1781	確定	The set in which the string quartet reached classical maturity.
+
+MOZART_REQUIEM	CLASSICAL_STYLE	帰属	古典派の作曲家による最後期の宗教曲。	W-518	1791	確定	A late sacred work by a Classical composer.
+
+SYMPHONIE_FANTASTIQUE	SYMPHONY_GENRE	帰属	5楽章の標題交響曲。	W-518	1830	確定	A five-movement programme symphony.
+
+BRAHMS_SYMPHONY_1	SYMPHONY_GENRE	帰属	ブラームス最初の交響曲。	W-518	1876	確定	Brahms's first symphony.
+
+WEBERN_SYMPHONY_OP21	SYMPHONY_GENRE	帰属	2楽章の十二音の交響曲。	W-518	1928	確定	A two-movement twelve-tone symphony.
+
+MAJOR_MINOR_TONALITY	SONATA_FORM	可能にした	主調と属調（短調なら平行長調）の対比と主調への回帰が、ソナタ形式の骨組みそのものになった。	W-518	1750	推定	The contrast between tonic and dominant (or relative major) keys and the return to the tonic form the very frame of sonata form.
+
+SONATA_FORM	CLASSICAL_STYLE	可能にした	調の対比と回帰で長い楽章を組み立てる型が、古典派の均整のとれた形式の土台になった。	W-518	1750	推定	A plan that builds long movements from key contrast and return underlies the balanced forms of the Classical style.
+
+SONATA_FORM	SYMPHONY_GENRE	可能にした	古典派の交響曲の第1楽章（および終楽章）の型になった。	W-518	1750	推定	It became the model for the first (and often last) movement of the Classical symphony.
+
+SONATA_FORM	STRING_QUARTET_GENRE	可能にした	古典派の弦楽四重奏曲の第1楽章の型になった。	W-518	1755	推定	It became the model for the first movement of the Classical string quartet.
+
+SONATA_FORM	PIANO_CONCERTO_GENRE	可能にした	古典派の協奏曲の第1楽章は、独奏と合奏の交替を組み込んだソナタ形式で書かれた。	W-518	1750	推定	First movements of Classical concertos used sonata form adapted to the alternation of soloist and orchestra.
+
+ALBERTI_BASS	CLASSICAL_STYLE	可能にした	和音を伴奏の音型として書き込むことで、旋律と伴奏をはっきり分ける古典派の書き方を鍵盤で支えた。	W-518	1750	推定	Writing chords out as an accompaniment figure supported, on the keyboard, the Classical separation of melody and accompaniment.
+
+
+
+TSV原本: Bard ~/workspace/kaname/w518/nodes.tsv・edges.tsv
+
+

@@ -142,7 +142,7 @@ RAMEAU,FUNDAMENTAL_BASS,発明,『和声論』で根音の連なりとしての�
 TRIAD_THEORY,FUNDAMENTAL_BASS,可能にした,三和音を単位とみなす考えがあって初めて、転回形にも共通する根音が定義できた,W-406,1722,推定,Only once the triad was a unit could a root shared by its inversions be defined.
 HUGO_RIEMANN,FUNCTIONAL_HARMONY,発明,『簡易和声学』（1893年）で和音の機能という用語と枠組みを示した,W-406,1893,確定,He introduced the term and framework of harmonic function in Vereinfachte Harmonielehre (1893).
 FUNDAMENTAL_BASS,FUNCTIONAL_HARMONY,可能にした,根音の動きで進行を説明するラモーの方法を、リーマンは三つの機能に整理した,W-406,1893,推定,Riemann reorganised Rameau's root-motion account of progressions into three functions.
-MAJOR_MINOR_TONALITY,CLASSICAL_STYLE,可能にした,主音への明快な引力がソナタ形式の調の対比と回帰を支えた,W-406,1750,推定,A clear pull to the tonic underpins the key contrast and return of sonata form.
+MAJOR_MINOR_TONALITY,CLASSICAL_STYLE,可能にした,主音を中心とする明快な和声進行が、古典派の均整のとれた形式の土台になった,W-406,1750,推定,Clear harmonic progressions centred on the tonic underpinned the balanced forms of the Classical style.
 BAROQUE_MUSIC,CLASSICAL_STYLE,系譜,通奏低音と対位法の時代から、旋律と伴奏を分けた明快な様式へ移った,W-406,1750,推定,Music moved from the age of continuo and counterpoint to a clearer melody-and-accompaniment style.
 MAJOR_MINOR_TONALITY,CHROMATIC_HARMONY,可能にした,半音階和声は長短調の枠の中で解決を先送りする技法であり、調性を前提とする,W-406,1859,推定,Chromatic harmony delays resolution within major-minor tonality and presupposes it.
 WAGNER,TRISTAN_UND_ISOLDE,制作,1857〜59年作曲,W-406,1859,確定,Composed 1857-59.
@@ -343,3 +343,29 @@ PIERRE_BOULEZ,STRUCTURES_I,制作,ブーレーズ作曲（1952年）。,W-478,19
 TOTAL_SERIALISM,STRUCTURES_I,実現,高さ・長さ・強さ・アタックを音列から導いた。,W-478,1952,推定,"Pitch, duration, dynamics and attack are all derived from series."
 KARLHEINZ_STOCKHAUSEN,KREUZSPIEL,制作,シュトックハウゼン作曲（1951年）。,W-478,1951,確定,Composed by Stockhausen (1951).
 TOTAL_SERIALISM,KREUZSPIEL,実現,高さと長さなど複数の要素を音列で組んだ初期の作品。,W-478,1951,推定,"An early work organising several parameters, such as pitch and duration, by series."
+LEOPOLD_MOZART,MOZART,師弟,父レオポルトが幼いヴォルフガングに音楽の教育を与えた。1759年の姉の楽譜帳のころ、3歳のヴォルフガングがそばで学び始めた。,W-518,1759,推定,"His father Leopold gave the young Wolfgang his musical education; around 1759, the time of his sister's music book, the three-year-old began learning alongside her."
+MOZART,LE_NOZZE_DI_FIGARO,制作,1786年作曲、同年5月1日にウィーンで初演。,W-518,1786,確定,"Composed in 1786, premiered in Vienna on 1 May that year."
+MOZART,DON_GIOVANNI,制作,1787年作曲、同年10月29日にプラハで作曲者の指揮で初演。,W-518,1787,確定,"Composed in 1787, premiered in Prague under the composer on 29 October that year."
+MOZART,JUPITER_SYMPHONY,制作,1788年8月10日にウィーンで完成。,W-518,1788,確定,Completed in Vienna on 10 August 1788.
+MOZART,MOZART_REQUIEM,制作,1791年に作曲中、死によって未完となり、ジュースマイヤーが補筆完成。,W-518,1791,確定,"Being composed in 1791, left unfinished at his death and completed by Süssmayr."
+MOZART,MOZART_PIANO_CONCERTO_20,制作,1785年作曲。,W-518,1785,確定,Composed in 1785.
+HAYDN,HAYDN_OP33,制作,1781年作曲、1782年にアルタリア社から出版。,W-518,1781,確定,"Composed in 1781, published by Artaria in 1782."
+HAYDN,STRING_QUARTET_GENRE,確立,1750年代からの作品で4声部がほぼ対等な形を作り、作品33で古典的な完成に達したとされる。「弦楽四重奏曲の父」と呼ばれる。,W-518,1781,確定,"From the 1750s he shaped four nearly equal parts, reaching classical maturity in Op. 33; he is called the father of the string quartet."
+HAYDN,CLASSICAL_STYLE,確立,交響曲と弦楽四重奏曲の形を整え、ウィーン古典派の柱となった。年は作品33の年。,W-518,1781,推定,He shaped the symphony and string quartet and became a pillar of Viennese Classicism. The year is that of Op. 33.
+MOZART,CLASSICAL_STYLE,確立,ハイドン、ベートーヴェンと並ぶウィーン古典派の代表。年はウィーン定住の年。,W-518,1781,推定,A leading figure of Viennese Classicism alongside Haydn and Beethoven. The year is that of his settling in Vienna.
+MOZART,PIANO_CONCERTO_GENRE,確立,ピアノとオーケストラの協奏曲を自ら弾くために書き続け、古典派でこの形を確立した。年は第20番の年。,W-518,1785,推定,"Writing piano concertos to perform himself, he established the form in the Classical era. The year is that of No. 20."
+LE_NOZZE_DI_FIGARO,OPERA_BUFFA,帰属,序曲と全4幕からなるオペラ・ブッファ。,W-518,1786,確定,An opera buffa in an overture and four acts.
+DON_GIOVANNI,OPERA_BUFFA,帰属,オペラ・ブッファ（作曲者の呼び名はドラマ・ジョコーソ）。,W-518,1787,確定,An opera buffa (the composer called it a dramma giocoso).
+JUPITER_SYMPHONY,SYMPHONY_GENRE,帰属,古典派の交響曲の到達点。,W-518,1788,確定,A summit of the Classical symphony.
+MOZART_PIANO_CONCERTO_20,PIANO_CONCERTO_GENRE,帰属,モーツァルト最初の短調のピアノ協奏曲。,W-518,1785,確定,Mozart's first minor-key piano concerto.
+HAYDN_OP33,STRING_QUARTET_GENRE,帰属,弦楽四重奏曲が古典的な完成に達した曲集。,W-518,1781,確定,The set in which the string quartet reached classical maturity.
+MOZART_REQUIEM,CLASSICAL_STYLE,帰属,古典派の作曲家による最後期の宗教曲。,W-518,1791,確定,A late sacred work by a Classical composer.
+SYMPHONIE_FANTASTIQUE,SYMPHONY_GENRE,帰属,5楽章の標題交響曲。,W-518,1830,確定,A five-movement programme symphony.
+BRAHMS_SYMPHONY_1,SYMPHONY_GENRE,帰属,ブラームス最初の交響曲。,W-518,1876,確定,Brahms's first symphony.
+WEBERN_SYMPHONY_OP21,SYMPHONY_GENRE,帰属,2楽章の十二音の交響曲。,W-518,1928,確定,A two-movement twelve-tone symphony.
+MAJOR_MINOR_TONALITY,SONATA_FORM,可能にした,主調と属調（短調なら平行長調）の対比と主調への回帰が、ソナタ形式の骨組みそのものになった。,W-518,1750,推定,The contrast between tonic and dominant (or relative major) keys and the return to the tonic form the very frame of sonata form.
+SONATA_FORM,CLASSICAL_STYLE,可能にした,調の対比と回帰で長い楽章を組み立てる型が、古典派の均整のとれた形式の土台になった。,W-518,1750,推定,A plan that builds long movements from key contrast and return underlies the balanced forms of the Classical style.
+SONATA_FORM,SYMPHONY_GENRE,可能にした,古典派の交響曲の第1楽章（および終楽章）の型になった。,W-518,1750,推定,It became the model for the first (and often last) movement of the Classical symphony.
+SONATA_FORM,STRING_QUARTET_GENRE,可能にした,古典派の弦楽四重奏曲の第1楽章の型になった。,W-518,1755,推定,It became the model for the first movement of the Classical string quartet.
+SONATA_FORM,PIANO_CONCERTO_GENRE,可能にした,古典派の協奏曲の第1楽章は、独奏と合奏の交替を組み込んだソナタ形式で書かれた。,W-518,1750,推定,First movements of Classical concertos used sonata form adapted to the alternation of soloist and orchestra.
+ALBERTI_BASS,CLASSICAL_STYLE,可能にした,和音を伴奏の音型として書き込むことで、旋律と伴奏をはっきり分ける古典派の書き方を鍵盤で支えた。,W-518,1750,推定,"Writing chords out as an accompaniment figure supported, on the keyboard, the Classical separation of melody and accompaniment."
