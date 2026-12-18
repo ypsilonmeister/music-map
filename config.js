@@ -24,6 +24,7 @@ export const EDGE_STYLES = {
 };
 
 export const BACKGROUND_TEXTURE = { src: 'bg_texture.png', opacity: 0.15, tile: 256 };
+export const UI_CSS = 'ui.css';
 
 export const STORAGE_KEY = 'music-map:lang';
 

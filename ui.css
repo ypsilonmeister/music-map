@@ -1,0 +1,30 @@
+/* 音楽マップの UI 上書き（テーマ「ステージの灯り」）。
+   エンジンの style.css の後へ読み込まれる。基調はスポットライトの琥珀と
+   ステージジェルの珊瑚色。変数の意味はエンジン側のまま変えない。 */
+:root {
+  --bg: #0a0705;
+  --bg-rgb: 10, 7, 5;
+  --accent: #ffb340;
+  --accent-rgb: 255, 179, 64;
+  --accent-2: #ff6b4a;
+  --accent-2-rgb: 255, 107, 74;
+  --line-rgb: 196, 164, 120;
+  --line-2-rgb: 214, 182, 138;
+  --surface-rgb: 38, 30, 22;
+  --panel-rgb: 30, 23, 18;
+  --surface-deep-rgb: 22, 17, 14;
+  --sheet-rgb: 24, 18, 15;
+  --field-rgb: 15, 11, 9;
+  --intro-rgb: 19, 14, 11;
+  --tag-rgb: 16, 12, 10;
+  --title-a: #ffd98a;
+  --title-b: #ff9e57;
+  --shade-rgb: 6, 4, 2;
+  --on-accent: #201003;
+}
+
+/* 凡例チップも灯りの色に寄せる */
+.legend .chip { background: rgba(255, 190, 110, .07); }
+
+/* 再生ボタンはスポットライトの芯のように少し強く光らせる */
+#playBtn { box-shadow: 0 4px 18px rgba(var(--accent-rgb), .5), 0 0 26px rgba(var(--accent-2-rgb), .22); }
