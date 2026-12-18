@@ -23,7 +23,7 @@ export const EDGE_STYLES = {
   '可能にした': { color: 0x7dd87d, opacity: 0.7,  dash: [4, 2], guideWidth: 3, guideDash: [4, 2], lineStyle: 'dashed' },
 };
 
-export const BACKGROUND_TEXTURE = { src: 'bg_texture.png', opacity: 0.05, tile: 256 };
+export const BACKGROUND_TEXTURE = { src: 'bg_texture.png', opacity: 0.06, tile: 256 };
 
 export const STORAGE_KEY = 'music-map:lang';
 
