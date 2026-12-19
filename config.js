@@ -33,7 +33,7 @@ export const EN_GUIDE_CHARS_PER_SEC = 16;
 export const STRINGS = {
   ja: {
     docTitle: '音楽の関連地図',
-    metaDescription: '人物は師弟で、作品と技法は様式を経由してつながる。ピラミッドから現代まで、絵画・建築・土木の4500年をたどる3D関連地図。',
+    metaDescription: '音楽はリズム・メロディ・ハーモニーの3要素から始まった。人物は師弟で、作品と技法は様式を経由してつながる3D関連地図。',
     siteTitle: '音楽の関連地図',
     guideBtn: 'ガイド',
     aboutBtnLabel: 'この地図について',
@@ -88,7 +88,7 @@ export const STRINGS = {
     wikiNotFound: 'Wikipediaでは見つかりませんでした',
     wikiError: 'Wikipediaの要約を取得できませんでした',
     wikiSearchLink: (name) => `Wikipediaで『${name}』を検索`,
-    aboutBody1: '絵画・建築・土木の人物・作品・技法・様式をノードに、関係をエッジに結んだ 3D 関連地図です。人物と人物は記録のある師弟だけを直接つなぎ、それ以外は様式を経由します。',
+    aboutBody1: '音楽の人物・作品・技法・様式をノードに、関係をエッジに結んだ 3D 関連地図です。土台にはリズム・メロディ・ハーモニーの3要素を置きます。人物と人物は記録のある師弟だけを直接つなぎ、それ以外は様式を経由します。',
     aboutBody2Html: 'エッジは関係の種別ごとに描き分けています：<strong>師弟</strong>（黄・太線）／<strong>制作</strong>（白）／<strong>発明</strong>（青緑）／<strong>確立</strong>（桃）／<strong>帰属</strong>（紫・破線）／<strong>系譜</strong>（青）／<strong>実現</strong>（橙）／<strong>可能にした</strong>（緑・破線）。',
     aboutNote1: 'エッジは関係の年に到達し、かつ両端のノードが出現した後に表示されます。人物は生年、作品は完成年、技法は発明・実用化の年、様式は始まりの年で現れます。「推定」の年は文献照合前の候補です。',
     aboutNote2: '操作: 球をクリックすると詳細が出ます。ドラッグで回転、ホイールで拡大縮小、球をドラッグして離すとバネで戻ります。',
@@ -96,7 +96,7 @@ export const STRINGS = {
   },
   en: {
     docTitle: 'Map of Music',
-    metaDescription: 'People connect through mentorship; works and techniques connect through styles. A 3D map of 4,500 years of painting, architecture, and civil engineering.',
+    metaDescription: 'Music began with rhythm, melody, and harmony. People connect through mentorship; works and techniques connect through styles in this 3D map.',
     siteTitle: 'Map of Music',
     guideBtn: 'Guide',
     aboutBtnLabel: 'About this map',
@@ -151,7 +151,7 @@ export const STRINGS = {
     wikiNotFound: 'No Wikipedia article found',
     wikiError: 'Could not load Wikipedia summary',
     wikiSearchLink: (name) => `Search Wikipedia for "${name}"`,
-    aboutBody1: 'A 3D map of people, works, techniques, and styles across painting, architecture, and civil engineering. People connect directly only through documented mentorship; everything else connects through styles.',
+    aboutBody1: 'A 3D map of people, works, techniques, and styles in music, built on the three elements of rhythm, melody, and harmony. People connect directly only through documented mentorship; everything else connects through styles.',
     aboutBody2Html: 'Edges are styled by relation type: <strong>Mentorship</strong> (yellow, thick) / <strong>Created</strong> (white) / <strong>Invented</strong> (teal) / <strong>Established</strong> (pink) / <strong>Belongs to</strong> (purple, dashed) / <strong>Lineage</strong> (blue) / <strong>Realized in</strong> (orange) / <strong>Enabled</strong> (green, dashed).',
     aboutNote1: 'An edge appears once its year is reached and both endpoint nodes have appeared. People appear by birth year, works by completion, techniques by invention or adoption, and styles by their beginning. Years marked "Estimated" are preliminary.',
     aboutNote2: 'Controls: Click a sphere for details. Drag to rotate, scroll to zoom, and drag-and-release a sphere to see it spring back.',
