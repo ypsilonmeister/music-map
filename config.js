@@ -27,6 +27,7 @@ export const BACKGROUND_TEXTURE = { src: 'bg_texture.png', opacity: 0.15, tile: 
 export const UI_CSS = 'ui.css';
 export const LINEAGE_TYPES = ['系譜', '師弟', '確立', '可能にした']; // 系譜の道でたどる辺の種別
 export const CROSS_MAP_LINKS = {
+  'PYTHAGORAS': { map: 'philosophy-map', node: 'PYTHAGORAS' },
   'AL_FARABI': { map: 'philosophy-map', node: 'AL_FARABI' },
   'TABULA_RASA': { map: 'philosophy-map', node: 'TABULA_RASA' },
 };
