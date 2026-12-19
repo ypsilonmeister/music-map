@@ -1,0 +1,169 @@
+W-589 音楽マップ次ラウンド⑦-1 戦後クラシック（かなめ）
+
+作成: 2026-12-19 JST ／ 依頼者: つむぎ ／ 担当: かなめ
+
+
+
+■ 概要
+
+新規17ノード・25エッジ（分野はすべて「クラシック」）。既存IDは公開 data.json（363ノード・506エッジ、本日取得）で照合し、新規IDの衝突なし。新規ノードはすべて既存の SCHOENBERG・GREGORIAN_CHANT・SHAKUHACHI_EDO のいずれかへ連結しています。
+
+- ケージ群: SCHOENBERG→JOHN_CAGE（師弟、1935〜37）を背骨に、プリペアド・ピアノ／チャンス・オペレーション／不確定性と作品3件
+
+- フェルドマン群: 図形楽譜→不確定性、ニューヨーク楽派（様式）
+
+- ペルト群: GREGORIAN_CHANT→ティンティナブリ（可能にした）、作品2件
+
+- 武満群: SHAKUHACHI_EDO→『ノヴェンバー・ステップス』（実現）
+
+依頼の接続先候補（TOTAL_SERIALISM・シュトックハウゼン・ブーレーズ・メシアン）へは、設計ルール内で記録を明記できる線が見つからず、すべて保留にしました（下記）。
+
+
+
+■ 確認できた事実（主な出典）
+
+- ケージは1935年3月〜1937年1月にシェーンベルクに学んだ（Contemporary Music Review 2014「John Cage Studies with Arnold Schoenberg」）。IRCAM は1934〜35年と記載しており、開始年に1年の揺れあり。
+
+- 『4分33秒』1952年8月29日初演、初版3楽章の長さは偶然で決定（John Cage Trust 作品目録、MoMA）。
+
+- 『易の音楽』1951年、易経による手続き（IRCAM）。
+
+- フェルドマン『プロジェクション』1〜5（1950/51）は音高を奏者に委ねた最初期の図形楽譜（TENOR 2024 論文）。
+
+- ペルトは1968〜76年にグレゴリオ聖歌・ノートルダム楽派・ルネサンス多声音楽を学び、1976年に『アリーナのために』でティンティナブリを示した（Arvo Pärt Centre、Grove）。
+
+
+
+■ 未検証・推定にした点
+
+- INDETERMINACY の年1958は代理値（ダルムシュタット講演）。CAGE→INDETERMINACY を「発明」としたが、図形楽譜側（フェルドマン）の先行もあるため年確度は推定。
+
+- MORTON_FELDMAN→GRAPHIC_NOTATION「発明」: 図形楽譜は同時期にブラウンらも用いており、単独の発明者とは言い切れない。弱いと判断する場合は「確立」への変更か保留が妥当。
+
+- NEW_YORK_SCHOOL_MUSIC の wiki_en は美術側の「New York School (art)」しか見当たらず仮置き。ja wiki は空欄。
+
+- 『プロジェクション1』『易の音楽』の ja wiki は記事が確認できず空欄。
+
+- 武満徹『ノヴェンバー・ステップス』の初演日（1967年11月9日）は一般的記載に依拠、原資料未照合。
+
+
+
+■ 保留（線を引かなかったもの）
+
+1. ケージ↔ブーレーズ: 1949〜54年の往復書簡は記録が明確だが人物同士・師弟ではないため直接線不可。間に「管理された偶然性（アレアトリー）」技法ノードを立てれば BOULEZ→ALEATORIC と INDETERMINACY との関係を描けるが、影響関係に論争があるため今回は見送り。
+
+2. ケージ↔シュトックハウゼン（『クラヴィーアシュトゥック XI』1956 の可変形式）: ケージの影響か独自発展かで説が割れる。
+
+3. ケージのダルムシュタット講演（1958）: 出来事であり8種のエッジ型に収まらない。INDETERMINACY の年の代理値としてのみ使用。
+
+4. TOTAL_SERIALISM との接続: 『易の音楽』はチャート表を使うが音列技法ではなく、根拠ある線なし。
+
+5. フェルドマンとケージの出会い（1950年、ミトロプーロス指揮ウェーベルン『交響曲 作品21』演奏会の帰り）: 逸話として有名だが、WEBERN_SYMPHONY_OP21 から引ける型がない。
+
+6. 武満徹↔メシアン／ドビュッシー: 武満は強い影響を公言しているが師弟ではない。師の清瀬保二は地図に不在。
+
+7. 武満徹↔ミュージック・コンクレート（実験工房、『ウォーター・ミュージック』1960）: 作品ノードを足せば MUSIQUE_CONCRETE への帰属線が引けるが、目安数を超えるため次回候補。
+
+8. ペルト↔ミニマル音楽（ホーリー・ミニマリズム）: 後付けの評論用語で本人は否定的。様式ノードとしての採否はつむぎ判断。
+
+9. ペルトと十二音技法（『ネクロローグ』1960、エストニア初の十二音作品）: 作品ノードを追加すれば TWELVE_TONE→実現 が引ける。次回候補。
+
+10. フェルドマンの師（リーガー、ヴォルペ）: 地図に不在。
+
+
+
+■ ノードTSV（15列）
+
+id	名前	分野	一言	発見年	年確度	出所W番号	wiki	name_en	desc_en	epoch	nobel	wiki_en	epoch_en	nobel_en
+
+JOHN_CAGE	ジョン・ケージ（人物）	クラシック	アメリカの作曲家。偶然性と沈黙を作曲の素材にした。1935〜37年にシェーンベルクに学んだ。	1912	確定	W-589	ジョン・ケージ	John Cage (person)	American composer who made chance and silence into compositional material; studied with Schoenberg 1935–37.			John Cage		
+
+PREPARED_PIANO	プリペアド・ピアノ（技法）	クラシック	弦の間にボルトやゴムなどを挟み、ピアノを打楽器的な音色に変える技法。年は『バッカナール』（1940）。	1940	確定	W-589	プリペアド・ピアノ	Prepared piano (technique)	Placing bolts, rubber and other objects between the strings to turn the piano into a percussive instrument; year from Bacchanale (1940).			Prepared piano		
+
+SONATAS_AND_INTERLUDES	ソナタとインターリュード（作品）	クラシック	プリペアド・ピアノのための20曲からなる曲集（1946〜48年）。	1948	確定	W-589	ソナタとインターリュード	Sonatas and Interludes (work)	A cycle of twenty pieces for prepared piano (1946–48).			Sonatas and Interludes		
+
+CHANCE_OPERATIONS	チャンス・オペレーション（技法）	クラシック	易経の占いの手続きなどで音の高さ・長さ・強さを決め、作曲者の好みを外す作曲法。年は『易の音楽』。	1951	確定	W-589	偶然性の音楽	Chance operations (technique)	A method of composition that decides pitch, duration and dynamics by procedures such as I Ching divination, removing the composer's taste; year from Music of Changes.			Aleatoric music		
+
+MUSIC_OF_CHANGES	易の音楽（作品）	クラシック	デイヴィッド・テューダーのために書かれたピアノ曲。全体を易経による偶然の手続きで決めた最初の大作。	1951	確定	W-589		Music of Changes (work)	Piano piece written for David Tudor; the first large work whose details were all fixed by I Ching chance procedures.			Music of Changes		
+
+FOUR_33	4分33秒（作品）	クラシック	奏者が意図して音を出さない3楽章の作品。初演1952年、各楽章の長さは偶然の手続きで決めた。	1952	確定	W-589	4分33秒	4′33″ (work)	A three-movement piece in which the performer makes no intentional sound; premiered 1952, with movement lengths fixed by chance.			4′33″		
+
+INDETERMINACY	不確定性（技法）	クラシック	演奏のたびに結果が変わるよう、要素の一部を演奏者や状況に委ねる作曲法。年はケージのダルムシュタット講演（1958）を代理値に置いた。	1958	推定	W-589	偶然性の音楽	Indeterminacy (technique)	A way of composing that leaves some elements to performers or circumstances so the result differs at each performance; year is a proxy set at Cage's Darmstadt lectures (1958).			Indeterminacy (music)		
+
+MORTON_FELDMAN	モートン・フェルドマン（人物）	クラシック	アメリカの作曲家。図形楽譜による初期の作品と、後年の極端に静かで長い作品で知られる。	1926	確定	W-589	モートン・フェルドマン	Morton Feldman (person)	American composer known for early graphic scores and later extremely quiet, very long works.			Morton Feldman		
+
+GRAPHIC_NOTATION	図形楽譜（技法）	クラシック	五線譜の代わりに図形で音域・時間・長さだけを示し、具体的な音高を奏者に委ねる記譜。年はフェルドマン『プロジェクション』を代理値に置いた。	1950	推定	W-589	図形楽譜	Graphic notation (technique)	Notation that uses graphic signs to show only register, timing and duration, leaving exact pitches to players; year is a proxy set at Feldman's Projections.			Graphic notation (music)		
+
+PROJECTION_1	プロジェクション1（作品）	クラシック	独奏チェロのための作品。升目に音域と時間だけを示し、音高を奏者に委ねた図形楽譜の最初期の例。	1950	確定	W-589		Projection 1 (work)	Work for solo cello; one of the earliest graphic scores, showing only register and timing on a grid and leaving pitch to the player.					
+
+NEW_YORK_SCHOOL_MUSIC	ニューヨーク楽派（様式）	クラシック	1950年ごろのニューヨークでケージ、フェルドマン、ブラウン、ウォルフらが形づくった実験音楽の集まり。年は代理値。	1950	推定	W-589		New York School (style)	Experimental music circle formed around 1950 in New York by Cage, Feldman, Brown and Wolff; year is a proxy.			New York School (art)		
+
+ARVO_PART	アルヴォ・ペルト（人物）	クラシック	エストニアの作曲家。1968〜76年の沈黙期に古楽を学び、ティンティナブリの様式を生んだ。	1935	確定	W-589	アルヴォ・ペルト	Arvo Pärt (person)	Estonian composer who studied early music during his 1968–76 silence and created the tintinnabuli style.			Arvo Pärt		
+
+TINTINNABULI	ティンティナブリ（技法）	クラシック	順次進行の旋律声部と、主和音の音だけを鳴らす声部を組にする書法。名はラテン語の「小さな鐘」。	1976	確定	W-589	ティンティナブリ	Tintinnabuli (technique)	A texture pairing a stepwise melodic voice with a voice that sounds only the notes of the tonic triad; the name is Latin for 'little bells'.			Tintinnabuli		
+
+FUR_ALINA	アリーナのために（作品）	クラシック	ティンティナブリの書法が初めてはっきり現れたピアノ小品。	1976	確定	W-589	アリーナのために	Für Alina (work)	Short piano piece in which the tintinnabuli technique first appears clearly.			Für Alina		
+
+TABULA_RASA	タブラ・ラサ（作品）	クラシック	2つのヴァイオリン、プリペアド・ピアノと弦楽合奏のための2楽章の作品。	1977	確定	W-589	タブラ・ラサ (ペルト)	Tabula Rasa (work)	Two-movement work for two violins, prepared piano and string orchestra.			Tabula Rasa (Pärt)		
+
+TORU_TAKEMITSU	武満徹（人物）	クラシック	日本の作曲家。邦楽器と西洋の管弦楽を組み合わせた作品や映画音楽で知られる。	1930	確定	W-589	武満徹	Toru Takemitsu (person)	Japanese composer known for works combining Japanese instruments with Western orchestra, and for film scores.			Toru Takemitsu		
+
+NOVEMBER_STEPS	ノヴェンバー・ステップス（作品）	クラシック	琵琶と尺八を独奏楽器とする管弦楽曲。1967年ニューヨーク・フィル創立125周年の委嘱で初演。	1967	確定	W-589	ノヴェンバー・ステップス	November Steps (work)	Orchestral work with biwa and shakuhachi as soloists; commissioned for the New York Philharmonic's 125th anniversary and premiered in 1967.			November Steps		
+
+
+
+■ エッジTSV（8列）
+
+始点	終点	種別	根拠	出所W番号	関係発見年	年確度	basis_en
+
+SCHOENBERG	JOHN_CAGE	師弟	ケージは1935年3月から1937年1月までシェーンベルクの対位法・分析の授業で学んだ。	W-589	1935	確定	Cage studied counterpoint and analysis with Schoenberg from March 1935 to January 1937.
+
+JOHN_CAGE	PREPARED_PIANO	発明	1940年の舞踊曲『バッカナール』でピアノの弦に物を挟む方法を考案した。	W-589	1940	確定	Cage devised the method of inserting objects between piano strings for the dance piece Bacchanale (1940).
+
+JOHN_CAGE	SONATAS_AND_INTERLUDES	制作	ケージ作曲（1946〜48年）。	W-589	1948	確定	Composed by Cage (1946–48).
+
+PREPARED_PIANO	SONATAS_AND_INTERLUDES	実現	全20曲をプリペアド・ピアノのために書いた。	W-589	1948	確定	All twenty pieces are written for prepared piano.
+
+JOHN_CAGE	CHANCE_OPERATIONS	発明	1951年、易経の占いの手続きで音の要素を決める作曲法を始めた。	W-589	1951	確定	In 1951 Cage began composing by fixing sound parameters through I Ching procedures.
+
+JOHN_CAGE	MUSIC_OF_CHANGES	制作	ケージ作曲（1951年）、テューダーのために書いた。	W-589	1951	確定	Composed by Cage (1951) for David Tudor.
+
+CHANCE_OPERATIONS	MUSIC_OF_CHANGES	実現	音の時間配置と曲の長さを易経による手続きで決めた。	W-589	1951	確定	Timing and overall length were fixed by I Ching procedures.
+
+JOHN_CAGE	FOUR_33	制作	ケージ作曲、1952年8月29日ウッドストックでテューダーが初演。	W-589	1952	確定	Composed by Cage; premiered by David Tudor in Woodstock on 29 August 1952.
+
+CHANCE_OPERATIONS	FOUR_33	実現	初版の3楽章の長さ（33秒・2分40秒・1分20秒）は偶然の手続きで決めた。	W-589	1952	確定	The lengths of the three movements in the first version (33″, 2′40″, 1′20″) were fixed by chance.
+
+JOHN_CAGE	INDETERMINACY	発明	1950年代後半に、演奏のたびに結果が変わる作曲を進め、1958年のダルムシュタット講演で不確定性として論じた。	W-589	1958	推定	In the late 1950s Cage developed works whose result changes with each performance and discussed them as indeterminacy in his 1958 Darmstadt lectures.
+
+GRAPHIC_NOTATION	INDETERMINACY	可能にした	音高を奏者に委ねる図形楽譜が、演奏ごとに結果の変わる作曲の道を開いた。	W-589	1958	推定	Graphic scores that leave pitch to the player opened the way to works whose result changes at each performance.
+
+MORTON_FELDMAN	GRAPHIC_NOTATION	発明	1950〜51年の『プロジェクション』1〜5で、升目に音域と時間だけを示す記譜を用いた。図形楽譜の最初期の例。	W-589	1950	推定	In Projections 1–5 (1950–51) Feldman used a grid showing only register and timing, among the earliest graphic scores.
+
+MORTON_FELDMAN	PROJECTION_1	制作	フェルドマン作曲（1950年）。	W-589	1950	確定	Composed by Feldman (1950).
+
+GRAPHIC_NOTATION	PROJECTION_1	実現	音域・時間・長さだけを示し、音高の選択を奏者に委ねた。	W-589	1950	確定	Specifies only register, timing and duration, leaving pitch choice to the player.
+
+JOHN_CAGE	NEW_YORK_SCHOOL_MUSIC	確立	1950年ごろからフェルドマン、ブラウン、ウォルフ、テューダーとともに実験音楽の集まりを形づくった。	W-589	1950	推定	From around 1950 Cage formed an experimental music circle with Feldman, Brown, Wolff and Tudor.
+
+MORTON_FELDMAN	NEW_YORK_SCHOOL_MUSIC	確立	ケージと並ぶニューヨーク楽派の中心人物として、図形楽譜の作品でその方向を示した。	W-589	1950	推定	Alongside Cage, a central figure of the New York School whose graphic scores set its direction.
+
+MUSIC_OF_CHANGES	NEW_YORK_SCHOOL_MUSIC	帰属	ニューヨーク楽派の偶然性の作曲を代表する作品。	W-589	1951	推定	A representative work of the New York School's chance composition.
+
+ARVO_PART	TINTINNABULI	発明	1976年、沈黙期を経て自ら「ティンティナブリ」と名づけた書法を生んだ。	W-589	1976	確定	In 1976, after his period of silence, Pärt created the technique he named tintinnabuli.
+
+ARVO_PART	FUR_ALINA	制作	ペルト作曲（1976年）。	W-589	1976	確定	Composed by Pärt (1976).
+
+TINTINNABULI	FUR_ALINA	実現	右手が旋律声部、左手が主和音の声部というティンティナブリの基本形を示した最初の作品。	W-589	1976	確定	The first work to set out the basic tintinnabuli form: right hand as melodic voice, left hand as triad voice.
+
+ARVO_PART	TABULA_RASA	制作	ペルト作曲（1977年）。	W-589	1977	確定	Composed by Pärt (1977).
+
+TINTINNABULI	TABULA_RASA	実現	ティンティナブリの書法による1977年の代表作のひとつ。	W-589	1977	確定	One of the principal tintinnabuli works of 1977.
+
+GREGORIAN_CHANT	TINTINNABULI	可能にした	ペルトは1968〜76年の沈黙期にグレゴリオ聖歌とノートルダム楽派・ルネサンス多声音楽を集中的に学び、その経験から新しい書法を生んだ。	W-589	1976	推定	During his 1968–76 silence Pärt studied Gregorian chant, the Notre Dame school and Renaissance polyphony intensively, and the new technique grew from this study.
+
+TORU_TAKEMITSU	NOVEMBER_STEPS	制作	武満徹作曲、1967年11月ニューヨーク・フィルが初演。	W-589	1967	確定	Composed by Takemitsu; premiered by the New York Philharmonic in November 1967.
+
+SHAKUHACHI_EDO	NOVEMBER_STEPS	実現	尺八を琵琶とともに独奏楽器として西洋の管弦楽と組み合わせた。	W-589	1967	確定	Sets the shakuhachi, with the biwa, as a solo instrument against a Western orchestra.
+
+

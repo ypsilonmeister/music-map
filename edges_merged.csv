@@ -505,3 +505,36 @@ KING_OLIVER,DIPPERMOUTH_BLUES,制作,キング・オリヴァーが1923年にク
 DIPPERMOUTH_BLUES,JAZZ,帰属,『ディッパーマウス・ブルース』は初期ジャズの象徴的録音である。,W-592,1923,推定,Dippermouth Blues is a landmark recording of early New Orleans jazz.
 KING_OLIVER,COLLECTIVE_IMPROVISATION,確立,コルネットのリードを中心に複数管楽器が絡み合う集団即興演奏を録音で確立した。,W-592,1923,推定,King Oliver cemented New Orleans collective improvisation in classic 1923 recordings.
 COLLECTIVE_IMPROVISATION,JAZZ,可能にした,管楽器の集団即興演奏が初期ニューオーリンズ・ジャズの多声アンサンブル様式を可能にした。,W-592,1917,推定,Collective front-line improvisation enabled the polyphonic style of early jazz.
+SCHOENBERG,JOHN_CAGE,師弟,ケージは1935年3月から1937年1月までシェーンベルクの対位法・分析の授業で学んだ。,W-589,1935,確定,Cage studied counterpoint and analysis with Schoenberg from March 1935 to January 1937.
+JOHN_CAGE,PREPARED_PIANO,発明,1940年の舞踊曲『バッカナール』でピアノの弦に物を挟む方法を考案した。,W-589,1940,確定,Cage devised the method of inserting objects between piano strings for the dance piece Bacchanale (1940).
+JOHN_CAGE,SONATAS_AND_INTERLUDES,制作,ケージ作曲（1946〜48年）。,W-589,1948,確定,Composed by Cage (1946–48).
+PREPARED_PIANO,SONATAS_AND_INTERLUDES,実現,全20曲をプリペアド・ピアノのために書いた。,W-589,1948,確定,All twenty pieces are written for prepared piano.
+JOHN_CAGE,CHANCE_OPERATIONS,発明,1951年、易経の占いの手続きで音の要素を決める作曲法を始めた。,W-589,1951,確定,In 1951 Cage began composing by fixing sound parameters through I Ching procedures.
+JOHN_CAGE,MUSIC_OF_CHANGES,制作,ケージ作曲（1951年）、テューダーのために書いた。,W-589,1951,確定,Composed by Cage (1951) for David Tudor.
+CHANCE_OPERATIONS,MUSIC_OF_CHANGES,実現,音の時間配置と曲の長さを易経による手続きで決めた。,W-589,1951,確定,Timing and overall length were fixed by I Ching procedures.
+JOHN_CAGE,FOUR_33,制作,ケージ作曲、1952年8月29日ウッドストックでテューダーが初演。,W-589,1952,確定,Composed by Cage; premiered by David Tudor in Woodstock on 29 August 1952.
+CHANCE_OPERATIONS,FOUR_33,実現,初版の3楽章の長さ（33秒・2分40秒・1分20秒）は偶然の手続きで決めた。,W-589,1952,確定,"The lengths of the three movements in the first version (33″, 2′40″, 1′20″) were fixed by chance."
+JOHN_CAGE,INDETERMINACY,発明,1950年代後半に、演奏のたびに結果が変わる作曲を進め、1958年のダルムシュタット講演で不確定性として論じた。,W-589,1958,推定,In the late 1950s Cage developed works whose result changes with each performance and discussed them as indeterminacy in his 1958 Darmstadt lectures.
+GRAPHIC_NOTATION,INDETERMINACY,可能にした,音高を奏者に委ねる図形楽譜が、演奏ごとに結果の変わる作曲の道を開いた。,W-589,1958,推定,Graphic scores that leave pitch to the player opened the way to works whose result changes at each performance.
+MORTON_FELDMAN,GRAPHIC_NOTATION,発明,1950〜51年の『プロジェクション』1〜5で、升目に音域と時間だけを示す記譜を用いた。図形楽譜の最初期の例。,W-589,1950,推定,"In Projections 1–5 (1950–51) Feldman used a grid showing only register and timing, among the earliest graphic scores."
+MORTON_FELDMAN,PROJECTION_1,制作,フェルドマン作曲（1950年）。,W-589,1950,確定,Composed by Feldman (1950).
+GRAPHIC_NOTATION,PROJECTION_1,実現,音域・時間・長さだけを示し、音高の選択を奏者に委ねた。,W-589,1950,確定,"Specifies only register, timing and duration, leaving pitch choice to the player."
+JOHN_CAGE,NEW_YORK_SCHOOL_MUSIC,確立,1950年ごろからフェルドマン、ブラウン、ウォルフ、テューダーとともに実験音楽の集まりを形づくった。,W-589,1950,推定,"From around 1950 Cage formed an experimental music circle with Feldman, Brown, Wolff and Tudor."
+MORTON_FELDMAN,NEW_YORK_SCHOOL_MUSIC,確立,ケージと並ぶニューヨーク楽派の中心人物として、図形楽譜の作品でその方向を示した。,W-589,1950,推定,"Alongside Cage, a central figure of the New York School whose graphic scores set its direction."
+MUSIC_OF_CHANGES,NEW_YORK_SCHOOL_MUSIC,帰属,ニューヨーク楽派の偶然性の作曲を代表する作品。,W-589,1951,推定,A representative work of the New York School's chance composition.
+ARVO_PART,TINTINNABULI,発明,1976年、沈黙期を経て自ら「ティンティナブリ」と名づけた書法を生んだ。,W-589,1976,確定,"In 1976, after his period of silence, Pärt created the technique he named tintinnabuli."
+ARVO_PART,FUR_ALINA,制作,ペルト作曲（1976年）。,W-589,1976,確定,Composed by Pärt (1976).
+TINTINNABULI,FUR_ALINA,実現,右手が旋律声部、左手が主和音の声部というティンティナブリの基本形を示した最初の作品。,W-589,1976,確定,"The first work to set out the basic tintinnabuli form: right hand as melodic voice, left hand as triad voice."
+ARVO_PART,TABULA_RASA,制作,ペルト作曲（1977年）。,W-589,1977,確定,Composed by Pärt (1977).
+TINTINNABULI,TABULA_RASA,実現,ティンティナブリの書法による1977年の代表作のひとつ。,W-589,1977,確定,One of the principal tintinnabuli works of 1977.
+GREGORIAN_CHANT,TINTINNABULI,可能にした,ペルトは1968〜76年の沈黙期にグレゴリオ聖歌とノートルダム楽派・ルネサンス多声音楽を集中的に学び、その経験から新しい書法を生んだ。,W-589,1976,推定,"During his 1968–76 silence Pärt studied Gregorian chant, the Notre Dame school and Renaissance polyphony intensively, and the new technique grew from this study."
+TORU_TAKEMITSU,NOVEMBER_STEPS,制作,武満徹作曲、1967年11月ニューヨーク・フィルが初演。,W-589,1967,確定,Composed by Takemitsu; premiered by the New York Philharmonic in November 1967.
+SHAKUHACHI_EDO,NOVEMBER_STEPS,実現,尺八を琵琶とともに独奏楽器として西洋の管弦楽と組み合わせた。,W-589,1967,確定,"Sets the shakuhachi, with the biwa, as a solo instrument against a Western orchestra."
+FOUR_33,INDETERMINACY,帰属,鳴る音を作曲者が決めず、演奏の場に委ねる作品として不確定性の代表に数えられる。,W-589,1958,推定,"With the sounding events left to the occasion rather than fixed by the composer, it is counted among the defining works of indeterminacy."
+INDETERMINACY,OPEN_FORM,系譜,1955年にケルンを訪れたチュードアが、断片を自由な順で弾くニューヨークの作品の発想を伝え、それが『ピアノ曲第11番』につながったとチュードア本人が語っている。,W-589,1958,推定,"Tudor recalled that on his 1955 visit to Cologne he passed on the New York idea of playing fragments in a free order, which led to Klavierstück XI."
+KARLHEINZ_STOCKHAUSEN,KLAVIERSTUCK_XI,制作,シュトックハウゼン作曲（1956年）、1957年にチュードアがニューヨークで初演。,W-589,1956,確定,Composed by Stockhausen (1956); premiered by Tudor in New York in 1957.
+OPEN_FORM,KLAVIERSTUCK_XI,実現,1枚の紙の断片を奏者が選んだ順に弾き、同じ断片に3度目に来たら終わる。,W-589,1956,確定,"The pianist plays fragments from one sheet in an order of their choosing, ending on reaching a fragment for the third time."
+KARLHEINZ_STOCKHAUSEN,OPEN_FORM,確立,『ピアノ曲第11番』は、ブーレーズのピアノ・ソナタ第3番と並び最初期の「開かれた作品」とされる。,W-589,1956,推定,"Klavierstück XI is counted, with Boulez's Third Piano Sonata, among the first 'open works'."
+PIERRE_BOULEZ,OPEN_FORM,確立,ピアノ・ソナタ第3番（1955〜57年）と論考「アレア」（1957年）で、書き切った断片の順を奏者に委ねる形を示した。,W-589,1957,推定,"In his Third Piano Sonata (1955-57) and the essay 'Alea' (1957), Boulez set out a form that leaves the order of fully written fragments to the performer."
+ARVO_PART,NEKROLOG,制作,ペルト作曲（1960年完成）、1961年モスクワ初演。,W-589,1960,確定,"Composed by Pärt (completed 1960), premiered in Moscow in 1961."
+TWELVE_TONE,NEKROLOG,実現,エストニアの音楽で初めて十二音技法を用いた作品。,W-589,1960,確定,The first Estonian work to use twelve-tone technique.
