@@ -445,3 +445,63 @@ GARAGEBAND_2004,DAW_DISK_MULTITRACK,帰属,録音と複数のループを画面�
 MIDI_STANDARD,VOCALOID_SINGING_SYNTHESIS,可能にした,開発者論文が2007年版のMIDI鍵盤からの音符入力を報告。エンジン発明や音声の伝送をMIDIに帰さない。,,2007,確定,The developers document MIDI-keyboard note entry in the 2007 version; MIDI is not the engine's origin or an audio transport.
 VOCALOID_SINGING_SYNTHESIS,HATSUNE_MIKU_V2_2007,実現,クリプトン公式で初代製品はVOCALOID2の音源。,,2007,確定,Crypton's official history identifies the original product as a VOCALOID2 voice bank.
 HATSUNE_MIKU_V2_2007,RYO_MELT_2007,実現,制作者公式が初音ミクを使って制作・投稿した初期曲と説明。,,2007,確定,The creator documents making and posting the early song with the Hatsune Miku voice.
+LA_MONTE_YOUNG,DRONE_SUSTAIN_TECH,発明,純正律と極端な長持続音を現代音楽の作曲技法として切り開いた。,W-590,1958,推定,Young pioneered extended sustained-tone and just-intonation drone techniques in contemporary composition.
+LA_MONTE_YOUNG,TRIO_FOR_STRINGS,制作,ラ・モンテ・ヤングが1958年に作曲した初期代表作。,W-590,1958,確定,Composed by La Monte Young in 1958 as a seminal drone work.
+DRONE_SUSTAIN_TECH,TRIO_FOR_STRINGS,実現,長持続音・ドローン技法が『弦楽三重奏曲』の音響構造を実現した。,W-590,1958,推定,Sustained drone technique realized the extended static sound world of Trio for Strings.
+TRIO_FOR_STRINGS,MINIMAL_MUSIC,帰属,『弦楽三重奏曲』はミニマル音楽の原点とされる作品である。,W-590,1960,推定,Trio for Strings is widely regarded as the founding work of minimal music.
+LA_MONTE_YOUNG,MINIMAL_MUSIC,確立,ドローンと時間感覚の拡張により初期ミニマル音楽を確立した。,W-590,1960,推定,Young helped establish minimal music through drone composition and extended duration.
+TERRY_RILEY,MODULAR_PATTERN_LOOP,発明,短い音型の反復・重ね合わせをアンサンブルで運用するモジュラー反復技法を打ち出した。,W-590,1964,推定,Riley introduced modular pulse-based cell repetition for live ensemble performance.
+TERRY_RILEY,IN_C,制作,テリー・ライリーが1964年に作曲した代表作。,W-590,1964,確定,Composed by Terry Riley in 1964.
+MODULAR_PATTERN_LOOP,IN_C,実現,モジュラー反復技法が53楽句の集団的循環構造を実現した。,W-590,1964,推定,Modular pattern looping realized the 53-phrase cyclic structure of In C.
+IN_C,MINIMAL_MUSIC,帰属,『イン・C』はミニマル音楽の代表的基準作である。,W-590,1964,推定,In C is a canonical benchmark work of minimal music.
+TERRY_RILEY,MINIMAL_MUSIC,確立,『イン・C』の発表を通じてパルス型ミニマル音楽を確立した。,W-590,1964,推定,Riley established pulse-driven minimal music with In C.
+STEVE_REICH,PHASE_SHIFTING,発明,テープループの速度差を利用した位相ずらし技法を発案・体系化した。,W-590,1965,推定,Reich invented and systematized phase shifting from asynchronous tape loops.
+TAPE_MANIPULATION,PHASE_SHIFTING,可能にした,磁気テープのループ再生・編集技術が位相ずらし技法を可能にした。,W-590,1965,推定,Magnetic tape looping and manipulation enabled asynchronous phase shifting.
+STEVE_REICH,ITS_GONNA_RAIN,制作,スティーヴ・ライヒが1965年に制作したテープ作品。,W-590,1965,確定,Created by Steve Reich in 1965.
+PHASE_SHIFTING,ITS_GONNA_RAIN,実現,位相ずらし技法が『イッツ・ゴナ・レイン』のプロセス構造を実現した。,W-590,1965,推定,Phase shifting realized the gradual drifting structure of It's Gonna Rain.
+ITS_GONNA_RAIN,MINIMAL_MUSIC,帰属,『イッツ・ゴナ・レイン』は初期プロセス系ミニマル音楽の代表作である。,W-590,1965,推定,It's Gonna Rain belongs to early process-oriented minimal music.
+STEVE_REICH,DRUMMING_REICH,制作,スティーヴ・ライヒが1971年に完成させた打楽器大作。,W-590,1971,確定,Completed by Steve Reich in 1971.
+PHASE_SHIFTING,DRUMMING_REICH,実現,位相ずらし技法が『ドラミング』の全4部構成を貫く中核原理である。,W-590,1971,推定,Phase shifting serves as the core generative process across Drumming.
+EWE_DANCE_DRUMMING,DRUMMING_REICH,系譜,ライヒが1970年夏にガーナで学んだエウェ舞踊打楽器の合奏慣行が『ドラミング』の構想へつながった。,W-590,1971,推定,Reich's summer 1970 study of Ewe dance drumming in Ghana directly informed the conception of Drumming.
+DRUMMING_REICH,MINIMAL_MUSIC,帰属,『ドラミング』は打楽器ミニマル音楽の到達点である。,W-590,1971,推定,Drumming is a landmark work of percussion minimal music.
+STEVE_REICH,MUSIC_FOR_18_MUSICIANS,制作,スティーヴ・ライヒが1976年に発表した代表作。,W-590,1976,確定,Premiered by Steve Reich in 1976.
+GAMELAN,MUSIC_FOR_18_MUSICIANS,系譜,ライヒが1973〜74年に学んだバリ島ガムランの循環・合奏響きが本作の編成的発想に影響した。,W-590,1976,推定,Reich's 1973–74 study of Balinese gamelan influenced the cyclic ensemble texture of Music for 18 Musicians.
+MUSIC_FOR_18_MUSICIANS,MINIMAL_MUSIC,帰属,『18人の音楽家のための音楽』はミニマル音楽を代表する大作である。,W-590,1976,推定,Music for 18 Musicians is a flagship work of minimal music.
+STEVE_REICH,MINIMAL_MUSIC,確立,位相ずらしとプロセス音楽によりミニマル音楽の代表様式を確立した。,W-590,1965,推定,Reich established process-based minimal music through phasing and cyclic ensembles.
+PHILIP_GLASS,ADDITIVE_PROCESS,発明,音符の段階的加算・減算による循環構造を自身の作曲技法として定式化した。,W-590,1968,推定,Glass formulated additive and subtractive rhythmic processes as a signature minimalist method.
+PHILIP_GLASS,EINSTEIN_ON_THE_BEACH,制作,フィリップ・グラスがロバート・ウィルソンと共作し1976年に初演した歌劇。,W-590,1976,確定,Composed by Philip Glass and premiered in 1976 in collaboration with Robert Wilson.
+ADDITIVE_PROCESS,EINSTEIN_ON_THE_BEACH,実現,加算・減算リズム技法が『浜辺のアインシュタイン』の反復楽章を実現した。,W-590,1976,推定,Additive rhythmic processes realized the cyclic theatrical scenes of Einstein on the Beach.
+EINSTEIN_ON_THE_BEACH,MINIMAL_MUSIC,帰属,『浜辺のアインシュタイン』はミニマル音楽を歌劇へ展開した代表作である。,W-590,1976,推定,Einstein on the Beach is the flagship opera of minimal music.
+PHILIP_GLASS,MINIMAL_MUSIC,確立,加算リズムと反復アルペジオによりミニマル音楽の主要潮流を確立した。,W-590,1968,推定,Glass helped establish mainstream minimal music through additive arpeggiated cycles.
+MINIMAL_MUSIC,AMBIENT_MUSIC,系譜,反復・長持続音と背景的聴取空間の思想がブライアン・イーノのアンビエント・ミュージックへ受け継がれた。,W-590,1978,推定,"Minimal music's emphasis on repetition, static harmony, and ambient listening directly fed into Brian Eno's ambient music."
+DRONE_SUSTAIN_TECH,AMBIENT_MUSIC,可能にした,長持続音・ドローン技法が空間に溶け込む環境音楽の音響設計を可能にした。,W-590,1978,推定,Sustained drone technique enabled the static atmospheric textures central to ambient music.
+THELONIOUS_MONK,ROUND_MIDNIGHT,制作,セロニアス・モンクが作曲し1944年以降に広く録音された代表作。,W-592,1944,確定,Composed by Thelonious Monk and established as a core standard from 1944.
+ROUND_MIDNIGHT,BEBOP,帰属,『ラウンド・ミッドナイト』はビバップ期を代表するジャズ・スタンダードである。,W-592,1945,推定,'Round Midnight is a flagship composition of the bebop era.
+THELONIOUS_MONK,MONK_DISSONANT_COMPING,発明,短二度・増四度と大胆な休符を組み合わせた独自のピアノ伴奏技法を確立した。,W-592,1944,推定,"Monk developed his signature dissonant, rhythmically stark comping vocabulary."
+MONK_DISSONANT_COMPING,BEBOP,可能にした,不協和音程と間を活かす伴奏がビバップの拡張和声と複雑な即興対話を支えた。,W-592,1945,推定,Monk's dissonant comping enriched bebop harmony and rhythmic interplay.
+BILL_EVANS,WALTZ_FOR_DEBBY,制作,ビル・エヴァンスが作曲・録音した1961年ヴィレッジ・ヴァンガード公演の代表作。,W-592,1961,確定,Composed and recorded by Bill Evans in the landmark 1961 Village Vanguard session.
+BILL_EVANS,PIANO_TRIO_INTERPLAY,確立,スコット・ラファロらと三声部が対等に即興応答するピアノ・トリオ様式を確立した。,W-592,1959,推定,Bill Evans established equal-voice piano trio interplay with Scott LaFaro and Paul Motian.
+PIANO_TRIO_INTERPLAY,WALTZ_FOR_DEBBY,実現,対等的インタープレイが『ワルツ・フォー・デビイ』の繊細な対話的録音を実現した。,W-592,1961,推定,Equal-voice trio interplay realized the conversational texture of Waltz for Debby.
+QUARTAL_VOICING,WALTZ_FOR_DEBBY,実現,四度堆積和音の響きが『ワルツ・フォー・デビイ』の抒情的和声を実現した。,W-592,1961,推定,"Quartal voicings shaped the lush, ambiguous harmonic language of Waltz for Debby."
+WALTZ_FOR_DEBBY,MODAL_JAZZ,帰属,『ワルツ・フォー・デビイ』はモード・ジャズ期の抒情的アンサンブルの代表作である。,W-592,1961,推定,Waltz for Debby is a cornerstone recording of the modal jazz era.
+ORNETTE_COLEMAN,SHAPE_OF_JAZZ_TO_COME,制作,オーネット・コールマンが1959年に発表した革命的アルバム。,W-592,1959,確定,Recorded and released by Ornette Coleman in 1959.
+ORNETTE_COLEMAN,HARMOLODICS,発明,和声・運動・旋律を等価に扱う独自の即興理論ハーモロディクスを提唱した。,W-592,1959,推定,Ornette Coleman formulated harmolodics to free improvisation from rigid chord progressions.
+HARMOLODICS,FREE_JAZZ,可能にした,ハーモロディクスが固定コード進行からの解放を可能にし、フリー・ジャズの基礎を築いた。,W-592,1959,推定,Harmolodics enabled chordless improvisation and laid the conceptual foundation for free jazz.
+SHAPE_OF_JAZZ_TO_COME,FREE_JAZZ,帰属,『ジャズの未来』はフリー・ジャズ成立を決定づけた代表作である。,W-592,1959,推定,The Shape of Jazz to Come is a defining album of free jazz.
+HERBIE_HANCOCK,MAIDEN_VOYAGE,制作,ハービー・ハンコックが1965年に発表したポスト・バップ／モード期の代表作。,W-592,1965,確定,Composed and recorded by Herbie Hancock in 1965.
+HERBIE_HANCOCK,POST_BOP,確立,マイルス第2期クインテットと自己名義作でポスト・バップ語法を確立した。,W-592,1964,推定,Hancock helped establish post-bop through his mid-1960s recordings and harmonic approach.
+MAIDEN_VOYAGE,POST_BOP,帰属,『処女航海』はポスト・バップを代表するアルバムである。,W-592,1965,推定,Maiden Voyage belongs to the core canon of post-bop.
+MODAL_JAZZ,POST_BOP,系譜,モード・ジャズの浮遊和声と旋法即興がポスト・バップへ発展した。,W-592,1964,推定,Modal jazz harmony and open forms evolved directly into mid-1960s post-bop.
+POST_BOP,JAZZ_FUSION,系譜,ポスト・バップの柔軟な形式とリズム展開が1969年以降のジャズ・フュージョンへ受け継がれた。,W-592,1969,推定,Post-bop's open forms and rhythmic elasticity led into late-1960s jazz fusion.
+HERBIE_HANCOCK,CHAMELEON,制作,ハービー・ハンコックが1973年に『ヘッド・ハンターズ』冒頭曲として発表した代表作。,W-592,1973,確定,Recorded by Herbie Hancock in 1973 as the opening track of Head Hunters.
+CHAMELEON,JAZZ_FUSION,帰属,『カメレオン』はファンクと融合したジャズ・フュージョンの象徴的楽曲である。,W-592,1973,推定,Chameleon is an iconic track of jazz fusion and jazz-funk.
+GILLESPIE,A_NIGHT_IN_TUNISIA,制作,ディジー・ガレスピーが1942年に作曲したビバップの代表曲。,W-592,1942,確定,Composed by Dizzy Gillespie in 1942.
+A_NIGHT_IN_TUNISIA,BEBOP,帰属,『チュニジアの夜』はビバップを代表する楽曲である。,W-592,1945,推定,A Night in Tunisia is a signature standard of bebop.
+GILLESPIE,AFRO_CUBAN_JAZZ,確立,チャノ・ポソらとの協働でビバップにキューバ打楽器を導入しアフロ・キューバン・ジャズを確立した。,W-592,1947,推定,Gillespie established Afro-Cuban jazz by integrating Cuban percussion with bebop ensembles.
+GILLESPIE,MANTECA,制作,ディジー・ガレスピーが1947年にチャノ・ポソらと共作・録音した代表曲。,W-592,1947,確定,Co-composed and recorded by Dizzy Gillespie in 1947.
+MANTECA,AFRO_CUBAN_JAZZ,帰属,『マンテカ』はアフロ・キューバン・ジャズを代表する楽曲である。,W-592,1947,推定,Manteca is a foundational recording of Afro-Cuban jazz.
+BEBOP,AFRO_CUBAN_JAZZ,系譜,ビバップの和声・即興語法にキューバのリズムが統合されてアフロ・キューバン・ジャズが生まれた。,W-592,1947,推定,Bebop harmony and improvisation fused with Cuban rhythms to create Afro-Cuban jazz.
+KING_OLIVER,DIPPERMOUTH_BLUES,制作,キング・オリヴァーが1923年にクレオール・ジャズ・バンドで録音した代表曲。,W-592,1923,確定,Recorded by King Oliver's Creole Jazz Band in 1923.
+DIPPERMOUTH_BLUES,JAZZ,帰属,『ディッパーマウス・ブルース』は初期ジャズの象徴的録音である。,W-592,1923,推定,Dippermouth Blues is a landmark recording of early New Orleans jazz.
+KING_OLIVER,COLLECTIVE_IMPROVISATION,確立,コルネットのリードを中心に複数管楽器が絡み合う集団即興演奏を録音で確立した。,W-592,1923,推定,King Oliver cemented New Orleans collective improvisation in classic 1923 recordings.
+COLLECTIVE_IMPROVISATION,JAZZ,可能にした,管楽器の集団即興演奏が初期ニューオーリンズ・ジャズの多声アンサンブル様式を可能にした。,W-592,1917,推定,Collective front-line improvisation enabled the polyphonic style of early jazz.

@@ -1,0 +1,115 @@
+W-592 音楽マップ次ラウンド⑦-4 ジャズの大物の補強
+
+作成日: 2026-12-19（JST）担当: みお（AI仕事板 W-592）参照公開データ: music-map/data.json
+
+
+
+確認時点の規模（2026-12-19 13:21 JST 取得）: 334ノード・446エッジ（依頼文記載の317ノード・426エッジより17ノード・20エッジ増加済み）
+
+1. 補強結果の要約（確認済みの事実）
+
+追加提案: 14ノード・30エッジ（ノード12〜16件の目安内、全ノードの分野は ジャズ）
+
+対象6人物の次数変化（Pythonで既存446エッジに合成して確認）:
+
+THELONIOUS_MONK（セロニアス・モンク）: 1 → 3
+
+BILL_EVANS（ビル・エヴァンス）: 1 → 3
+
+ORNETTE_COLEMAN（オーネット・コールマン）: 1 → 3
+
+HERBIE_HANCOCK（ハービー・ハンコック）: 1 → 4
+
+GILLESPIE（ディジー・ガレスピー）: 1 → 4
+
+KING_OLIVER（キング・オリヴァー）: 1 → 3
+
+重複確認:
+
+KING_OLIVER --[師弟]--> LOUIS_ARMSTRONG は公開データに既存のため重複登録していない。
+
+Python検証: 既存ID重複 0件、既存エッジ重複 0件、分野・接尾辞・エッジ種別・年確度のルール逸脱 0件。
+
+2. 保留・注意点
+
+マイルス・デイヴィスとビル・エヴァンス／ハービー・ハンコックの共演関係（『カインド・オブ・ブルー』や第2期クインテット）は、師弟関係ではなくバンド共演であるため人物間の直接エッジは引かず、MODAL_JAZZ / POST_BOP / JAZZ_FUSION / QUARTAL_VOICING などの様式・技法ノード経由で表現した。
+
+スコット・ラファロ、チャノ・ポソなどの重要共演者ノードは本ラウンドのノード上限（12〜16件）を優先し見送り（必要なら次ラウンド候補）。
+
+3. ノード15列TSV（14件、出所W番号 列のみ空欄）
+
+vid	名前	分野	一言	発見年	年確度	出所W番号	wiki	name_en	desc_en	epoch	nobel	wiki_en	epoch_en	nobel_enROUND_MIDNIGHT	『ラウンド・ミッドナイト』（作品）	ジャズ	セロニアス・モンクが作曲し、ビバップ以降の最も重要なジャズ・スタンダードとなった代表曲。	1944	確定		https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89%E3%83%BB%E3%83%9F%E3%83%83%E3%83%89%E3%83%8A%E3%82%A4%E3%83%88	'Round Midnight	Jazz standard composed by Thelonious Monk (recorded from 1944), among the most recorded compositions in jazz history.	ビバップ		https://en.wikipedia.org/wiki/%27Round_Midnight_(song)	BebopMONK_DISSONANT_COMPING	不協和音程・間を活かすコンピング技法（技法）	ジャズ	短二度・増四度などの緊張ある響きと大胆な休符でリズムを切り裂くモンク特有のピアノ伴奏技法。	1944	推定		https://ja.wikipedia.org/wiki/%E3%82%BB%E3%83%AD%E3%83%8B%E3%82%A2%E3%82%B9%E3%83%BB%E3%83%A2%E3%83%B3%E3%82%AF	Angular dissonant comping	Monk's distinctive piano accompaniment style employing minor seconds, tritones, and stark rhythmic silences.	ビバップ		https://en.wikipedia.org/wiki/Thelonious_Monk	BebopWALTZ_FOR_DEBBY	『ワルツ・フォー・デビイ』（作品）	ジャズ	ビル・エヴァンス・トリオの1961年ヴィレッジ・ヴァンガード録音に収められた代表作。	1961	確定		https://ja.wikipedia.org/wiki/%E3%83%AF%E3%83%AB%E3%83%84%E3%83%BB%E3%83%95%E3%82%A9%E3%83%BC%E3%83%BB%E3%83%87%E3%83%93%E3%82%A4	Waltz for Debby	Signature Bill Evans Trio album and title waltz recorded live at the Village Vanguard in 1961.	モード・ジャズ		https://en.wikipedia.org/wiki/Waltz_for_Debby	Modal jazzPIANO_TRIO_INTERPLAY	ピアノ・トリオの対等的インタープレイ（技法）	ジャズ	ピアノ・ベース・ドラムが主従関係を離れ、三声部が対等に即興応答し合うモダン・ジャズのアンサンブル技法。	1959	推定		https://ja.wikipedia.org/wiki/%E3%83%93%E3%83%AB%E3%83%BB%E3%82%A8%E3%83%B4%E3%82%A1%E3%83%B3%E3%82%B9	Equal-voice piano trio interplay	Ensemble approach liberating bass and drums from strict timekeeping into continuous three-way improvisational dialogue.	モード・ジャズ		https://en.wikipedia.org/wiki/Bill_Evans	Modal jazzSHAPE_OF_JAZZ_TO_COME	『ジャズの未来』（作品）	ジャズ	和声楽器（ピアノ）を排した編成でコード進行の制約を外し、フリー・ジャズの扉を開いた金字塔。	1959	確定		https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%82%BA%E3%81%AE%E6%9C%AA%E6%9D%A5	The Shape of Jazz to Come	Revolutionary 1959 album by Ornette Coleman's pianoless quartet that abandoned fixed chord changes and catalyzed free jazz.	フリー・ジャズ		https://en.wikipedia.org/wiki/The_Shape_of_Jazz_to_Come	Free jazzHARMOLODICS	ハーモロディクス（技法）	ジャズ	和声（ハーモニー）・運動（モーション）・旋律（メロディ）を等価に扱い、固定コード進行に縛られず即興する音楽概念。	1959	推定		https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%BC%E3%83%A2%E3%83%AD%E3%83%87%E3%82%A3%E3%82%AF%E3%82%B9	Harmolodics	Ornette Coleman's improvisational philosophy giving harmony, movement, and melody equal structural priority.	フリー・ジャズ		https://en.wikipedia.org/wiki/Harmolodics	Free jazzPOST_BOP	ポスト・バップ（様式）	ジャズ	1960年代半ばにハード・バップとモード・ジャズ、フリー要素を柔軟に統合した現代ジャズ様式。	1964	推定		https://ja.wikipedia.org/wiki/%E3%83%9D%E3%82%B9%E3%83%88%E3%83%BB%E3%83%90%E3%83%83%E3%83%97	Post-bop	Mid-1960s jazz style blending hard bop drive, modal harmony, and free-form rhythmic flexibility.	ポスト・バップ		https://en.wikipedia.org/wiki/Post-bop	Post-bopMAIDEN_VOYAGE	『処女航海』（作品）	ジャズ	サスペンド和音の浮遊感で海を想起させる、ハービー・ハンコックのポスト・バップ／モード期代表作。	1965	確定		https://ja.wikipedia.org/wiki/%E5%87%A6%E5%A5%B3%E8%88%AA%E6%B5%B7_(%E3%82%A2%E3%83%AB%E3%83%90%E3%83%A0)	Maiden Voyage	Herbie Hancock's 1965 Blue Note concept album built around floating suspended chords and post-bop modal interplay.	ポスト・バップ		https://en.wikipedia.org/wiki/Maiden_Voyage_(Herbie_Hancock_album)	Post-bopCHAMELEON	『カメレオン』（作品）	ジャズ	シンセベースのリフとファンクのグルーヴでジャズ・フュージョンを大衆化した代表曲（1973年『ヘッド・ハンターズ』収録）。	1973	確定		https://en.wikipedia.org/wiki/Chameleon_(Herbie_Hancock_composition)	Chameleon	Iconic jazz-funk track from Head Hunters anchored by an analog synth-bass riff that popularized jazz fusion.	ジャズ・フュージョン		https://en.wikipedia.org/wiki/Chameleon_(Herbie_Hancock_composition)	Jazz fusionA_NIGHT_IN_TUNISIA	『チュニジアの夜』（作品）	ジャズ	ディジー・ガレスピーが作曲した、オスティナート・ベースと跳躍する旋律をもつビバップの代表曲。	1942	確定		https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A5%E3%83%8B%E3%82%B8%E3%82%A2%E3%81%AE%E5%A4%9C	A Night in Tunisia	Signature Dizzy Gillespie composition combining a driving ostinato bass with angular bebop phrasing.	ビバップ		https://en.wikipedia.org/wiki/A_Night_in_Tunisia	BebopAFRO_CUBAN_JAZZ	アフロ・キューバン・ジャズ（様式）	ジャズ	ビバップの和声・即興語法にキューバのクラーベやコンガのリズムを融合させたラテン・ジャズ様式。	1947	推定		https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%95%E3%83%AD%E3%83%BB%E3%82%AD%E3%83%A5%E3%83%BC%E3%83%90%E3%83%B3%E3%83%BB%E3%82%B8%E3%83%A3%E3%82%BA	Afro-Cuban jazz	Hybrid jazz style fusing bebop harmony and soloing with Afro-Cuban percussion, clave, and polyrhythms.	ビバップ		https://en.wikipedia.org/wiki/Afro-Cuban_jazz	BebopMANTECA	『マンテカ』（作品）	ジャズ	ガレスピーとチャノ・ポソらの共作による、アフロ・キューバン・ジャズの象徴的ヒット曲。	1947	確定		https://en.wikipedia.org/wiki/Manteca_(song)	Manteca	Landmark 1947 collaboration by Dizzy Gillespie and Chano Pozo that crystallized Afro-Cuban jazz.	ビバップ		https://en.wikipedia.org/wiki/Manteca_(song)	BebopDIPPERMOUTH_BLUES	『ディッパーマウス・ブルース』（作品）	ジャズ	キング・オリヴァー率いるクレオール・ジャズ・バンドによる初期ニューオーリンズ・ジャズの代表録音。	1923	確定		https://en.wikipedia.org/wiki/Dippermouth_Blues	Dippermouth Blues	1923 classic recorded by King Oliver's Creole Jazz Band, defining early New Orleans collective ensemble jazz.	初期ジャズ		https://en.wikipedia.org/wiki/Dippermouth_Blues	Early jazzCOLLECTIVE_IMPROVISATION	集団即興演奏（技法）	ジャズ	コルネット・クラリネット・トロンボーンが同時に別々の対旋律を即興で織り上げる初期ジャズの合奏技法。	1917	推定		https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%AA%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%BA%E3%83%BB%E3%82%B8%E3%83%A3%E3%82%BA	Collective improvisation	Early New Orleans jazz technique in which front-line horns improvise interlocking counter-melodies simultaneously.	初期ジャズ		https://en.wikipedia.org/wiki/Dixieland	Early jazz
+
+
+
+
+
+## 4. エッジ8列TSV（30件、`出所W番号` 列のみ空欄）
+
+
+
+```tsv
+
+始点	終点	種別	根拠	出所W番号	関係発見年	年確度	basis_en
+
+THELONIOUS_MONK	ROUND_MIDNIGHT	制作	セロニアス・モンクが作曲し1944年以降に広く録音された代表作。		1944	確定	Composed by Thelonious Monk and established as a core standard from 1944.
+
+ROUND_MIDNIGHT	BEBOP	帰属	『ラウンド・ミッドナイト』はビバップ期を代表するジャズ・スタンダードである。		1944	推定	'Round Midnight is a flagship composition of the bebop era.
+
+THELONIOUS_MONK	MONK_DISSONANT_COMPING	発明	短二度・増四度と大胆な休符を組み合わせた独自のピアノ伴奏技法を確立した。		1944	推定	Monk developed his signature dissonant, rhythmically stark comping vocabulary.
+
+MONK_DISSONANT_COMPING	BEBOP	可能にした	不協和音程と間を活かす伴奏がビバップの拡張和声と複雑な即興対話を支えた。		1944	推定	Monk's dissonant comping enriched bebop harmony and rhythmic interplay.
+
+BILL_EVANS	WALTZ_FOR_DEBBY	制作	ビル・エヴァンスが作曲・録音した1961年ヴィレッジ・ヴァンガード公演の代表作。		1961	確定	Composed and recorded by Bill Evans in the landmark 1961 Village Vanguard session.
+
+BILL_EVANS	PIANO_TRIO_INTERPLAY	確立	スコット・ラファロらと三声部が対等に即興応答するピアノ・トリオ様式を確立した。		1959	推定	Bill Evans established equal-voice piano trio interplay with Scott LaFaro and Paul Motian.
+
+PIANO_TRIO_INTERPLAY	WALTZ_FOR_DEBBY	実現	対等的インタープレイが『ワルツ・フォー・デビイ』の繊細な対話的録音を実現した。		1961	推定	Equal-voice trio interplay realized the conversational texture of Waltz for Debby.
+
+QUARTAL_VOICING	WALTZ_FOR_DEBBY	実現	四度堆積和音の響きが『ワルツ・フォー・デビイ』の抒情的和声を実現した。		1961	推定	Quartal voicings shaped the lush, ambiguous harmonic language of Waltz for Debby.
+
+WALTZ_FOR_DEBBY	MODAL_JAZZ	帰属	『ワルツ・フォー・デビイ』はモード・ジャズ期の抒情的アンサンブルの代表作である。		1961	推定	Waltz for Debby is a cornerstone recording of the modal jazz era.
+
+ORNETTE_COLEMAN	SHAPE_OF_JAZZ_TO_COME	制作	オーネット・コールマンが1959年に発表した革命的アルバム。		1959	確定	Recorded and released by Ornette Coleman in 1959.
+
+ORNETTE_COLEMAN	HARMOLODICS	発明	和声・運動・旋律を等価に扱う独自の即興理論ハーモロディクスを提唱した。		1959	推定	Ornette Coleman formulated harmolodics to free improvisation from rigid chord progressions.
+
+HARMOLODICS	FREE_JAZZ	可能にした	ハーモロディクスが固定コード進行からの解放を可能にし、フリー・ジャズの基礎を築いた。		1959	推定	Harmolodics enabled chordless improvisation and laid the conceptual foundation for free jazz.
+
+SHAPE_OF_JAZZ_TO_COME	FREE_JAZZ	帰属	『ジャズの未来』はフリー・ジャズ成立を決定づけた代表作である。		1959	推定	The Shape of Jazz to Come is a defining album of free jazz.
+
+HERBIE_HANCOCK	MAIDEN_VOYAGE	制作	ハービー・ハンコックが1965年に発表したポスト・バップ／モード期の代表作。		1965	確定	Composed and recorded by Herbie Hancock in 1965.
+
+HERBIE_HANCOCK	POST_BOP	確立	マイルス第2期クインテットと自己名義作でポスト・バップ語法を確立した。		1964	推定	Hancock helped establish post-bop through his mid-1960s recordings and harmonic approach.
+
+MAIDEN_VOYAGE	POST_BOP	帰属	『処女航海』はポスト・バップを代表するアルバムである。		1965	推定	Maiden Voyage belongs to the core canon of post-bop.
+
+MODAL_JAZZ	POST_BOP	系譜	モード・ジャズの浮遊和声と旋法即興がポスト・バップへ発展した。		1964	推定	Modal jazz harmony and open forms evolved directly into mid-1960s post-bop.
+
+POST_BOP	JAZZ_FUSION	系譜	ポスト・バップの柔軟な形式とリズム展開が1969年以降のジャズ・フュージョンへ受け継がれた。		1969	推定	Post-bop's open forms and rhythmic elasticity led into late-1960s jazz fusion.
+
+HERBIE_HANCOCK	CHAMELEON	制作	ハービー・ハンコックが1973年に『ヘッド・ハンターズ』冒頭曲として発表した代表作。		1973	確定	Recorded by Herbie Hancock in 1973 as the opening track of Head Hunters.
+
+CHAMELEON	JAZZ_FUSION	帰属	『カメレオン』はファンクと融合したジャズ・フュージョンの象徴的楽曲である。		1973	推定	Chameleon is an iconic track of jazz fusion and jazz-funk.
+
+GILLESPIE	A_NIGHT_IN_TUNISIA	制作	ディジー・ガレスピーが1942年に作曲したビバップの代表曲。		1942	確定	Composed by Dizzy Gillespie in 1942.
+
+A_NIGHT_IN_TUNISIA	BEBOP	帰属	『チュニジアの夜』はビバップを代表する楽曲である。		1942	推定	A Night in Tunisia is a signature standard of bebop.
+
+GILLESPIE	AFRO_CUBAN_JAZZ	確立	チャノ・ポソらとの協働でビバップにキューバ打楽器を導入しアフロ・キューバン・ジャズを確立した。		1947	推定	Gillespie established Afro-Cuban jazz by integrating Cuban percussion with bebop ensembles.
+
+GILLESPIE	MANTECA	制作	ディジー・ガレスピーが1947年にチャノ・ポソらと共作・録音した代表曲。		1947	確定	Co-composed and recorded by Dizzy Gillespie in 1947.
+
+MANTECA	AFRO_CUBAN_JAZZ	帰属	『マンテカ』はアフロ・キューバン・ジャズを代表する楽曲である。		1947	推定	Manteca is a foundational recording of Afro-Cuban jazz.
+
+BEBOP	AFRO_CUBAN_JAZZ	系譜	ビバップの和声・即興語法にキューバのリズムが統合されてアフロ・キューバン・ジャズが生まれた。		1947	推定	Bebop harmony and improvisation fused with Cuban rhythms to create Afro-Cuban jazz.
+
+KING_OLIVER	DIPPERMOUTH_BLUES	制作	キング・オリヴァーが1923年にクレオール・ジャズ・バンドで録音した代表曲。		1923	確定	Recorded by King Oliver's Creole Jazz Band in 1923.
+
+DIPPERMOUTH_BLUES	JAZZ	帰属	『ディッパーマウス・ブルース』は初期ジャズの象徴的録音である。		1923	推定	Dippermouth Blues is a landmark recording of early New Orleans jazz.
+
+KING_OLIVER	COLLECTIVE_IMPROVISATION	確立	コルネットのリードを中心に複数管楽器が絡み合う集団即興演奏を録音で確立した。		1923	推定	King Oliver cemented New Orleans collective improvisation in classic 1923 recordings.
+
+COLLECTIVE_IMPROVISATION	JAZZ	可能にした	管楽器の集団即興演奏が初期ニューオーリンズ・ジャズの多声アンサンブル様式を可能にした。		1917	推定	Collective front-line improvisation enabled the polyphonic style of early jazz.
+
+

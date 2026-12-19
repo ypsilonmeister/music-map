@@ -1,0 +1,147 @@
+W-590 音楽マップ次ラウンド⑦-2 ミニマル音楽
+
+作成日: 2026-12-19（JST）担当: みお（AI仕事板 W-590）参照公開データ: music-map/data.json
+
+
+
+確認時点の規模（2026-12-19 13:21 JST 取得）: 334ノード・446エッジ（依頼文記載の317ノード・426エッジより17ノード・20エッジ増加済み）
+
+1. 追加結果の要約（確認済みの事実）
+
+追加提案: 15ノード・31エッジ（ノード14〜18件の目安内、全ノードの分野は クラシック）
+
+既存ノード接続先（5件）:
+
+AMBIENT_MUSIC（次数 3 → 5）
+
+TAPE_MANIPULATION（次数 7 → 8）
+
+EWE_DANCE_DRUMMING（次数 4 → 5）
+
+EWE_CROSS_RHYTHM（次数 3 → 4）
+
+GAMELAN（次数 5 → 6）
+
+人物同士の直接線（根拠のない師弟線）: 0件（すべて様式・技法・作品経由）
+
+Python検証: 既存ID重複 0件、分野・接尾辞・エッジ種別・年確度のルール逸脱 0件。
+
+2. 根拠のある線と保留・不採用にした線
+
+採用（特に確認した接続）
+
+EWE_DANCE_DRUMMING → DRUMMING_REICH（系譜）および EWE_CROSS_RHYTHM → DRUMMING_REICH（可能にした）: スティーヴ・ライヒが1970年夏にガーナへ渡航してエウェ打楽器合奏を学んだ記録があり、翌1971年の『ドラミング』の構想・ポリリズム構造に直結しているため採用した。
+
+GAMELAN → MUSIC_FOR_18_MUSICIANS（系譜）: ライヒの1973〜74年のバリ島ガムラン研究が『18人の音楽家のための音楽』（1976年）の循環・合奏響きに反映されているため採用した。
+
+MINIMAL_MUSIC → AMBIENT_MUSIC（系譜）および DRONE_SUSTAIN_TECH → AMBIENT_MUSIC（可能にした）: 戦後クラシック（ミニマル）から電子音楽（アンビエント）への橋として接続した。
+
+保留・不採用
+
+BRIAN_ENO 個人とミニマル作曲家個人（ライヒ・グラス・ライリー等）との直接エッジ: 師弟関係ではないため個人間直接線は引かず、MINIMAL_MUSIC → AMBIENT_MUSIC および DRONE_SUSTAIN_TECH → AMBIENT_MUSIC 経由とした。
+
+STUDIES_AFRICAN_MUSIC（A. M. ジョーンズ『アフリカ音楽研究』1959）→ DRUMMING_REICH: ライヒがガーナ渡航前に同書を参照した経緯はあるが、本マップ上の主軸である EWE_DANCE_DRUMMING / EWE_CROSS_RHYTHM と重複する補助線のため、今回は保留とした。
+
+ジョン・ケージ（1912）からの影響線: 公開 data.json にジョン・ケージのノードが未確認のため本ラウンドでは保留（かなめ担当の戦後クラシック W-589 取り込み後に接続検討を提案）。
+
+3. ノード15列TSV（15件、出所W番号 列のみ空欄）
+
+id	名前	分野	一言	発見年	年確度	出所W番号	wiki	name_en	desc_en	epoch	nobel	wiki_en	epoch_en	nobel_en
+
+MINIMAL_MUSIC	ミニマル音楽（様式）	クラシック	少数の音型・和声・持続音の反復と漸進的変化を軸とする1960年代以降のアメリカ発の現代音楽様式。	1960	推定		https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%8B%E3%83%9E%E3%83%AB%E3%83%BB%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%83%E3%82%AF	Minimal music	Experimental art music style emerging in the 1960s centered on repetition, limited musical materials, drones, and gradual structural processes.	現代音楽（戦後）		https://en.wikipedia.org/wiki/Minimal_music	Postwar contemporary	
+
+LA_MONTE_YOUNG	ラ・モンテ・ヤング（人物）	クラシック	極端な長持続音（ドローン）と純正律を用いてミニマル音楽の先駆けとなったアメリカの作曲家。	1935	確定		https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%BB%E3%83%A2%E3%83%B3%E3%83%86%E3%83%BB%E3%83%A4%E3%83%B3%E3%82%B0	La Monte Young	American avant-garde composer who pioneered drone-based minimalism and sustained just-intonation harmony.	現代音楽（戦後）		https://en.wikipedia.org/wiki/La_Monte_Young	Postwar contemporary	
+
+DRONE_SUSTAIN_TECH	長持続音・ドローン技法（技法）	クラシック	単一の音や純正律の和音を極端に長く持続させ、倍音や聴覚空間の変化を前面化する作曲技法。	1958	推定		https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%AD%E3%83%BC%E3%83%B3_(%E9%9F%B3%E6%A5%BD)	Sustained drone technique	Compositional technique sustaining tones or just-intonation chords for extended spans to highlight overtones and psychoacoustic shifts.	現代音楽（戦後）		https://en.wikipedia.org/wiki/Drone_(music)	Postwar contemporary	
+
+TRIO_FOR_STRINGS	『弦楽三重奏曲』（ヤング）（作品）	クラシック	極端に引き伸ばされた長持続音のみで構成され、初期ミニマル音楽の出発点となった弦楽三重奏曲。	1958	確定		https://en.wikipedia.org/wiki/Trio_for_Strings	Trio for Strings	Landmark 1958 composition built almost entirely from long sustained tones and silences, widely cited as the genesis of minimal music.	現代音楽（戦後）		https://en.wikipedia.org/wiki/Trio_for_Strings	Postwar contemporary	
+
+TERRY_RILEY	テリー・ライリー（人物）	クラシック	テープループとモジュラー反復を取り入れ、『イン・C』でミニマル音楽を決定づけたアメリカの作曲家。	1935	確定		https://ja.wikipedia.org/wiki/%E3%83%86%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%A9%E3%82%A4%E3%83%AA%E3%83%BC	Terry Riley	American composer who introduced tape loops and modular pulse-based repetition, crystallizing minimalism with In C.	現代音楽（戦後）		https://en.wikipedia.org/wiki/Terry_Riley	Postwar contemporary	
+
+MODULAR_PATTERN_LOOP	モジュラー反復・ループ技法（技法）	クラシック	短い音型（モジュール）を奏者が任意回数繰り返しながらずらして重ねる反復構成技法。	1964	推定		https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%8B%E3%83%9E%E3%83%AB%E3%83%BB%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%83%E3%82%AF	Modular pattern looping	Technique combining short repeating melodic cells across ensemble players who advance independently over a steady pulse.	現代音楽（戦後）		https://en.wikipedia.org/wiki/Minimal_music	Postwar contemporary	
+
+IN_C	『イン・C』（作品）	クラシック	53個の短い楽句を各奏者がパルスに沿って任意回数反復する、ミニマル音楽の金字塔的作品。	1964	確定		https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%B3%E3%83%BBC	In C	Semi-aleatoric minimalist masterwork consisting of 53 short musical phrases repeated ad libitum over a steady C pulse.	現代音楽（戦後）		https://en.wikipedia.org/wiki/In_C	Postwar contemporary	
+
+STEVE_REICH	スティーヴ・ライヒ（人物）	クラシック	テープの位相ずらしから出発し、打楽器・アンサンブルの漸進的プロセス音楽を切り開いた作曲家。	1936	確定		https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%B4%E3%83%BB%E3%83%A9%E3%82%A4%E3%83%92	Steve Reich	American composer celebrated for tape-loop phase shifting and gradual rhythmic process music for percussion and ensembles.	現代音楽（戦後）		https://en.wikipedia.org/wiki/Steve_Reich	Postwar contemporary	
+
+PHASE_SHIFTING	反復と位相ずらし（フェージング）（技法）	クラシック	同一の音型をわずかに異なる速度で並行再生し、位相のずれから新しいリズムや響きを自然発生させる技法。	1965	推定		https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A7%E3%83%BC%E3%82%B8%E3%83%B3%E3%82%B0	Phase shifting	Process technique playing identical loops at slightly different tempos so they gradually drift out of and back into phase.	現代音楽（戦後）		https://en.wikipedia.org/wiki/Phase_music	Postwar contemporary	
+
+ITS_GONNA_RAIN	『イッツ・ゴナ・レイン』（作品）	クラシック	街頭説教の磁気テープ2本の再生速度のずれを利用して位相ずらし技法を確立したテープ音楽。	1965	確定		https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%83%E3%83%84%E3%83%BB%E3%82%B4%E3%83%8A%E3%83%BB%E3%83%AC%E3%82%A4%E3%83%B3	It's Gonna Rain	Early tape-loop work in which two identical speech recordings drift gradually out of phase, inaugurating Reich's phasing technique.	現代音楽（戦後）		https://en.wikipedia.org/wiki/It%27s_Gonna_Rain	Postwar contemporary	
+
+DRUMMING_REICH	『ドラミング』（作品）	クラシック	ライヒの1970年ガーナでの打楽器研究後に書かれた、位相ずらしと結果パターン抽出の集大成。	1971	確定		https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0_(%E3%83%A9%E3%82%A4%E3%83%92)	Drumming	90-minute percussion work applying phase shifting and rhythmic construction following Reich's 1970 drumming study in Ghana.	現代音楽（戦後）		https://en.wikipedia.org/wiki/Drumming_(Reich)	Postwar contemporary	
+
+MUSIC_FOR_18_MUSICIANS	『18人の音楽家のための音楽』（作品）	クラシック	11の和音サイクルを呼吸の長さで展開する、ミニマル音楽とアンビエント的質感の架け橋となった代表作。	1976	確定		https://ja.wikipedia.org/wiki/18%E4%BA%BA%E3%81%AE%E9%9F%B3%E6%A5%BD%E5%AE%B6%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E9%9F%B3%E6%A5%BD	Music for 18 Musicians	Landmark ensemble work built on a cycle of eleven chords, expanding minimalism into rich harmonic resonance and timbre.	現代音楽（戦後）		https://en.wikipedia.org/wiki/Music_for_18_Musicians	Postwar contemporary	
+
+PHILIP_GLASS	フィリップ・グラス（人物）	クラシック	加算・減算リズム構造と反復アルペジオを歌劇・映画音楽へ広げたアメリカの作曲家。	1937	確定		https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%AA%E3%83%83%E3%83%97%E3%83%BB%E3%82%B0%E3%83%A9%E3%82%B9	Philip Glass	American composer who brought additive rhythmic processes and repetitive arpeggiated harmony into opera and film scoring.	現代音楽（戦後）		https://en.wikipedia.org/wiki/Philip_Glass	Postwar contemporary	
+
+ADDITIVE_PROCESS	加算・減算リズム技法（技法）	クラシック	基本音型に拍や音符を少しずつ足したり引いたりして、循環構造を伸縮させる構成技法。	1968	推定		https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%AA%E3%83%83%E3%83%97%E3%83%BB%E3%82%B0%E3%83%A9%E3%82%B9	Additive rhythmic process	Technique expanding or contracting a repeating rhythmic-melodic cell by systematically adding or removing notes.	現代音楽（戦後）		https://en.wikipedia.org/wiki/Philip_Glass	Postwar contemporary	
+
+EINSTEIN_ON_THE_BEACH	『浜辺のアインシュタイン』（作品）	クラシック	ロバート・ウィルソンとの共作による4幕構成のミニマル歌劇。反復構造を大劇場へ浸透させた。	1976	確定		https://ja.wikipedia.org/wiki/%E6%B5%9C%E8%BE%BA%E3%81%AE%E3%82%A2%E3%82%A4%E3%83%B3%E3%82%B7%E3%83%A5%E3%82%BF%E3%82%A4%E3%83%B3	Einstein on the Beach	Four-act minimalist opera created with Robert Wilson that brought cyclic repetition and additive structures to large-scale theater.	現代音楽（戦後）		https://en.wikipedia.org/wiki/Einstein_on_the_Beach	Postwar contemporary	
+
+4. エッジ8列TSV（31件、出所W番号 列のみ空欄）
+
+始点	終点	種別	根拠	出所W番号	関係発見年	年確度	basis_en
+
+LA_MONTE_YOUNG	DRONE_SUSTAIN_TECH	発明	純正律と極端な長持続音を現代音楽の作曲技法として切り開いた。		1958	推定	Young pioneered extended sustained-tone and just-intonation drone techniques in contemporary composition.
+
+LA_MONTE_YOUNG	TRIO_FOR_STRINGS	制作	ラ・モンテ・ヤングが1958年に作曲した初期代表作。		1958	確定	Composed by La Monte Young in 1958 as a seminal drone work.
+
+DRONE_SUSTAIN_TECH	TRIO_FOR_STRINGS	実現	長持続音・ドローン技法が『弦楽三重奏曲』の音響構造を実現した。		1958	推定	Sustained drone technique realized the extended static sound world of Trio for Strings.
+
+TRIO_FOR_STRINGS	MINIMAL_MUSIC	帰属	『弦楽三重奏曲』はミニマル音楽の原点とされる作品である。		1958	推定	Trio for Strings is widely regarded as the founding work of minimal music.
+
+LA_MONTE_YOUNG	MINIMAL_MUSIC	確立	ドローンと時間感覚の拡張により初期ミニマル音楽を確立した。		1960	推定	Young helped establish minimal music through drone composition and extended duration.
+
+TERRY_RILEY	MODULAR_PATTERN_LOOP	発明	短い音型の反復・重ね合わせをアンサンブルで運用するモジュラー反復技法を打ち出した。		1964	推定	Riley introduced modular pulse-based cell repetition for live ensemble performance.
+
+TERRY_RILEY	IN_C	制作	テリー・ライリーが1964年に作曲した代表作。		1964	確定	Composed by Terry Riley in 1964.
+
+MODULAR_PATTERN_LOOP	IN_C	実現	モジュラー反復技法が53楽句の集団的循環構造を実現した。		1964	推定	Modular pattern looping realized the 53-phrase cyclic structure of In C.
+
+IN_C	MINIMAL_MUSIC	帰属	『イン・C』はミニマル音楽の代表的基準作である。		1964	推定	In C is a canonical benchmark work of minimal music.
+
+TERRY_RILEY	MINIMAL_MUSIC	確立	『イン・C』の発表を通じてパルス型ミニマル音楽を確立した。		1964	推定	Riley established pulse-driven minimal music with In C.
+
+STEVE_REICH	PHASE_SHIFTING	発明	テープループの速度差を利用した位相ずらし技法を発案・体系化した。		1965	推定	Reich invented and systematized phase shifting from asynchronous tape loops.
+
+TAPE_MANIPULATION	PHASE_SHIFTING	可能にした	磁気テープのループ再生・編集技術が位相ずらし技法を可能にした。		1965	推定	Magnetic tape looping and manipulation enabled asynchronous phase shifting.
+
+STEVE_REICH	ITS_GONNA_RAIN	制作	スティーヴ・ライヒが1965年に制作したテープ作品。		1965	確定	Created by Steve Reich in 1965.
+
+PHASE_SHIFTING	ITS_GONNA_RAIN	実現	位相ずらし技法が『イッツ・ゴナ・レイン』のプロセス構造を実現した。		1965	推定	Phase shifting realized the gradual drifting structure of It's Gonna Rain.
+
+ITS_GONNA_RAIN	MINIMAL_MUSIC	帰属	『イッツ・ゴナ・レイン』は初期プロセス系ミニマル音楽の代表作である。		1965	推定	It's Gonna Rain belongs to early process-oriented minimal music.
+
+STEVE_REICH	DRUMMING_REICH	制作	スティーヴ・ライヒが1971年に完成させた打楽器大作。		1971	確定	Completed by Steve Reich in 1971.
+
+PHASE_SHIFTING	DRUMMING_REICH	実現	位相ずらし技法が『ドラミング』の全4部構成を貫く中核原理である。		1971	推定	Phase shifting serves as the core generative process across Drumming.
+
+EWE_DANCE_DRUMMING	DRUMMING_REICH	系譜	ライヒが1970年夏にガーナで学んだエウェ舞踊打楽器の合奏慣行が『ドラミング』の構想へつながった。		1971	推定	Reich's summer 1970 study of Ewe dance drumming in Ghana directly informed the conception of Drumming.
+
+EWE_CROSS_RHYTHM	DRUMMING_REICH	可能にした	エウェの交差リズム構造がライヒのポリリズミックな反復・結果パターン抽出を触発し可能にした。		1971	推定	Ewe cross-rhythm principles informed Reich's interlocking rhythmic patterns and resultant melodies.
+
+DRUMMING_REICH	MINIMAL_MUSIC	帰属	『ドラミング』は打楽器ミニマル音楽の到達点である。		1971	推定	Drumming is a landmark work of percussion minimal music.
+
+STEVE_REICH	MUSIC_FOR_18_MUSICIANS	制作	スティーヴ・ライヒが1976年に発表した代表作。		1976	確定	Premiered by Steve Reich in 1976.
+
+GAMELAN	MUSIC_FOR_18_MUSICIANS	系譜	ライヒが1973〜74年に学んだバリ島ガムランの循環・合奏響きが本作の編成的発想に影響した。		1976	推定	Reich's 1973–74 study of Balinese gamelan influenced the cyclic ensemble texture of Music for 18 Musicians.
+
+MUSIC_FOR_18_MUSICIANS	MINIMAL_MUSIC	帰属	『18人の音楽家のための音楽』はミニマル音楽を代表する大作である。		1976	推定	Music for 18 Musicians is a flagship work of minimal music.
+
+STEVE_REICH	MINIMAL_MUSIC	確立	位相ずらしとプロセス音楽によりミニマル音楽の代表様式を確立した。		1965	推定	Reich established process-based minimal music through phasing and cyclic ensembles.
+
+PHILIP_GLASS	ADDITIVE_PROCESS	発明	音符の段階的加算・減算による循環構造を自身の作曲技法として定式化した。		1968	推定	Glass formulated additive and subtractive rhythmic processes as a signature minimalist method.
+
+PHILIP_GLASS	EINSTEIN_ON_THE_BEACH	制作	フィリップ・グラスがロバート・ウィルソンと共作し1976年に初演した歌劇。		1976	確定	Composed by Philip Glass and premiered in 1976 in collaboration with Robert Wilson.
+
+ADDITIVE_PROCESS	EINSTEIN_ON_THE_BEACH	実現	加算・減算リズム技法が『浜辺のアインシュタイン』の反復楽章を実現した。		1976	推定	Additive rhythmic processes realized the cyclic theatrical scenes of Einstein on the Beach.
+
+EINSTEIN_ON_THE_BEACH	MINIMAL_MUSIC	帰属	『浜辺のアインシュタイン』はミニマル音楽を歌劇へ展開した代表作である。		1976	推定	Einstein on the Beach is the flagship opera of minimal music.
+
+PHILIP_GLASS	MINIMAL_MUSIC	確立	加算リズムと反復アルペジオによりミニマル音楽の主要潮流を確立した。		1968	推定	Glass helped establish mainstream minimal music through additive arpeggiated cycles.
+
+MINIMAL_MUSIC	AMBIENT_MUSIC	系譜	反復・長持続音と背景的聴取空間の思想がブライアン・イーノのアンビエント・ミュージックへ受け継がれた。		1978	推定	Minimal music's emphasis on repetition, static harmony, and ambient listening directly fed into Brian Eno's ambient music.
+
+DRONE_SUSTAIN_TECH	AMBIENT_MUSIC	可能にした	長持続音・ドローン技法が空間に溶け込む環境音楽の音響設計を可能にした。		1978	推定	Sustained drone technique enabled the static atmospheric textures central to ambient music.
+
+
