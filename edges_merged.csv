@@ -369,3 +369,23 @@ SONATA_FORM,SYMPHONY_GENRE,可能にした,古典派の交響曲の第1楽章（
 SONATA_FORM,STRING_QUARTET_GENRE,可能にした,古典派の弦楽四重奏曲の第1楽章の型になった。,W-518,1755,推定,It became the model for the first movement of the Classical string quartet.
 SONATA_FORM,PIANO_CONCERTO_GENRE,可能にした,古典派の協奏曲の第1楽章は、独奏と合奏の交替を組み込んだソナタ形式で書かれた。,W-518,1750,推定,First movements of Classical concertos used sonata form adapted to the alternation of soloist and orchestra.
 ALBERTI_BASS,CLASSICAL_STYLE,可能にした,和音を伴奏の音型として書き込むことで、旋律と伴奏をはっきり分ける古典派の書き方を鍵盤で支えた。,W-518,1750,推定,"Writing chords out as an accompaniment figure supported, on the keyboard, the Classical separation of melody and accompaniment."
+RHYTHM,COLOTOMIC_PUNCTUATION,可能にした,拍の周期があるため、大小のゴングで節目を階層的に示せる。歴史的伝播を主張しない。資料A。,W-574,1817,推定,Recurring rhythmic cycles enable layered gong punctuation; this is not a transmission claim.
+COLOTOMIC_PUNCTUATION,GAMELAN,実現,技法が周期の階層を合奏の音として実現する。資料A・B。,W-574,1817,推定,Colotomic punctuation articulates nested cycles in gamelan.
+SLENDRO,GAMELAN,実現,スレンドロ調律の楽器組で曲を演奏する。すべての曲がこの調律ではない。資料A。,W-574,1817,推定,Slendro-tuned sets realize part of the gamelan repertoire.
+PELOG,GAMELAN,実現,ペロッグ調律の楽器組で別の旋法・曲目を演奏できる。資料A。,W-574,1817,推定,Pelog-tuned sets realize part of the gamelan repertoire.
+GONG_CHIME,GAMELAN,実現,調律した小ゴング群が合奏の旋律・装飾を担う。資料A・B。,W-574,1817,推定,Tuned gong-chime sets provide pitched parts in the ensemble.
+BONANG,GONG_CHIME,帰属,調律した小型の瘤付きゴングを枠上に並べるゴング・チャイムの一種。資料B。,W-574,1817,推定,Bonang is a rack-mounted tuned kettle-gong chime.
+GONG_AGENG,COLOTOMIC_PUNCTUATION,実現,大きな周期の終点を音で示す。資料B。,W-574,1817,推定,The gong ageng marks major cycle boundaries.
+KOTEKAN,GAMELAN,実現,バリの一部の合奏で、分担した打音が高速の複合音型になる。資料A・C。,W-574,1966,推定,Interlocking parts produce rapid composite figures in some Balinese gamelan traditions.
+KOTEKAN,KECAK,可能にした,掛け合いの仕組みを理解する上で、器楽と声に共通する分担の作り方。発祥の一本道は主張しない。資料C・D。（関係年は分担構造の文書化の代理）,W-574,1966,推定,Interlocking organization makes composite vocal rhythms possible; no origin claim is made. (year is a documentation proxy)
+SARASVATI_VEENA,CARNATIC_MUSIC,実現,旋律を奏でる南インドの独奏・合奏楽器。資料E。,W-574,1800,推定,The Sarasvati vina realizes melodic lines in Carnatic performance.
+MRIDANGAM,CARNATIC_MUSIC,実現,南インドの声楽・器楽の主要な打楽器伴奏。資料E。,W-574,1800,推定,The mridangam accompanies Carnatic vocal and instrumental music.
+MRIDANGAM,TALA,実現,反復する拍周期を多彩な打音で示す。楽器がターラを発明したとはしない。資料E。,W-574,1800,推定,Mridangam strokes articulate the tala cycle.
+TABLA,HINDUSTANI_MUSIC,実現,北インド声楽・器楽の拍節を担う。資料E。,W-574,1800,推定,Tabla provides rhythmic accompaniment in Hindustani music.
+TABLA,TALA,実現,テーカーなどの反復パターンで拍節を聞かせる。資料E・F。,W-574,1800,推定,Recurring theka patterns articulate tala in North Indian music.
+KHAYAL,HINDUSTANI_MUSIC,帰属,北インドの主要な声楽領域。資料F。,W-574,1750,推定,Khayal is a major Hindustani vocal genre.
+RAGA,KHAYAL,可能にした,旋律の型であるラーガが即興展開の語彙を与える。資料F。,W-574,1750,推定,Raga provides a melodic framework for khayal elaboration.
+DHRUPAD,HINDUSTANI_MUSIC,帰属,北インド古典声楽の形式。資料F。,W-574,1500,推定,Dhrupad is a Hindustani classical vocal genre.
+RAGA,DHRUPAD,可能にした,アーラープがラーガの旋律的性格を段階的に展開する。資料F。,W-574,1500,推定,The alap gradually unfolds the melodic character of a raga.
+TANPURA,RAGA,可能にした,持続する基準音がその演奏の音程関係を聞き取る手掛かりになる。歴史的起源の主張ではない。資料E。,W-574,1800,推定,The drone supports audible pitch relations in performed raga.
+TYAGARAJA,CARNATIC_MUSIC,帰属,クリティが主要レパートリーをなす。様式の単独創始者とはしない。資料G。,W-574,1800,推定,Tyagaraja's kritis became core Carnatic repertoire; no sole-founder claim.

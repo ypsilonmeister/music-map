@@ -1,0 +1,121 @@
+W-574｜音楽の関連地図：ガムランとインド
+
+16ノード／20エッジ。公開データ273ノード・370エッジのRHYTHM、RAGA、TALA、HINDUSTANI_MUSIC、CARNATIC_MUSICを使用。新規ノードは単独または同時採用の辺を経由して既存IDに到達。インドから西洋への新しい橋は作らない。楽器名は奏法・使用技術の「技法」として登録し、形の発明者を特定しない。年代は学説上の単一の始点でなく、下記の資料に基づく時期・刊行史の代理。wiki等の空欄は意図的。表の空欄もTSVの列として維持する。
+
+ノードTSV（15列）
+
+id	名前	分野	一言	発見年	年確度	出所W番号	wiki	name_en	desc_en	epoch	nobel	wiki_en	epoch_en	nobel_en
+
+GAMELAN	ガムラン（様式）	民族・伝統	インドネシアの打楽器主体の合奏。年代はジャワの刊行記録の代理で起源ではない。	1817	推定	W-574		Gamelan (style)	Indonesian ensemble tradition centered on percussion; date is an early published proxy.					
+
+COLOTOMIC_PUNCTUATION	コロトミー構造（技法）	民族・伝統	大・小のゴングが周期を分節する。年はジャワ合奏史の代理。	1817	推定	W-574		Colotomic punctuation (technique)	Gongs at different levels punctuate a recurring cycle.					
+
+GONG_CHIME	ゴング・チャイム（技法）	民族・伝統	異なる音高の小型ゴングを並べて旋律・装飾を奏する。ジャワの代理年。	1817	推定	W-574		Gong chime (technique)	Sets of tuned bossed gongs play pitched patterns.					
+
+SLENDRO	スレンドロ音階（技法）	民族・伝統	一般に五音。楽器組ごとに調律は異なる。年はジャワ合奏史の代理。	1817	推定	W-574		Slendro tuning (technique)	Typically five tones; exact tuning differs by ensemble.					
+
+PELOG	ペロッグ音階（技法）	民族・伝統	七つの音高から曲により部分集合を用いる。年はジャワ合奏史の代理。	1817	推定	W-574		Pelog tuning (technique)	Seven pitches, with subsets used in particular pieces.					
+
+GONG_AGENG	ゴン・アグン（技法）	民族・伝統	ジャワの大型吊りゴング。周期のまとまりを示す。年はジャワ合奏史の代理。	1817	推定	W-574		Gong ageng (technique)	A large hanging gong that marks structural cycle boundaries.					
+
+BONANG	ボナン（技法）	民族・伝統	小型の旋律ゴングを枠に並べ、基本旋律を装飾する。年はジャワ合奏史の代理。	1817	推定	W-574		Bonang (technique)	A rack of pitched kettle gongs sounding melodic and elaborating patterns.					
+
+KOTEKAN	コテカン（技法）	民族・伝統	二つのパートのかみ合わせで高速な一つの音型を作る。刊行記録の代理年で、誕生年ではない。	1966	推定	W-574		Kotekan (technique)	Balinese interlocking parts form a single rapid composite pattern.					
+
+KECAK	ケチャ（様式）	民族・伝統	バリの声による掛け合いと舞踊。現代の演出形式の成立期を指す。	1930	推定	W-574		Kecak (style)	Balinese vocal percussion and dance; date refers to the modern staged form.					
+
+SARASVATI_VEENA	サラスヴァティー・ヴィーナ（技法）	民族・伝統	南インドの撥弦楽器。型の確立年ではなく歴史的資料の時代目安。	1800	推定	W-574		Sarasvati vina (technique)	South Indian plucked lute used for melodic performance.					
+
+MRIDANGAM	ムリダンガム（技法）	民族・伝統	カルナータカ音楽でターラを担う両面太鼓。年代は資料の代理。	1800	推定	W-574		Mridangam (technique)	Double-headed drum articulating cycles in Carnatic music.					
+
+TABLA	タブラ（技法）	民族・伝統	大小二つの太鼓で音色と周期を組み立てる。起源・発明者は特定しない。	1800	推定	W-574		Tabla (technique)	A paired drum technique used for rhythmic cycles in Hindustani music.					
+
+KHAYAL	カヤール（様式）	民族・伝統	ラーガを歌で展開するヒンドゥスターニー音楽の主要声楽形式。宮廷での展開期の代理年。	1750	推定	W-574		Khayal (style)	A major Hindustani vocal form elaborating raga.					
+
+DHRUPAD	ドゥルパド（様式）	民族・伝統	アーラープと韻律を持つ北インドの声楽形式。宮廷資料の時代の目安。	1500	推定	W-574		Dhrupad (style)	A North Indian vocal form with alap and metered composition.					
+
+TANPURA	タンプーラ（技法）	民族・伝統	弦の持続的な反復でラーガ演奏の基準音を支える。歴史的資料の代理。	1800	推定	W-574		Tanpura drone (technique)	Repeated open strings provide a tonal reference in raga performance.					
+
+TYAGARAJA	ティヤーガラージャ（人物）	民族・伝統	クリティを作曲したカルナータカ音楽の代表的作曲家。	1767	確定	W-574		Tyagaraja (person)	A major composer of kritis in the Carnatic tradition.					
+
+エッジTSV（8列）
+
+始点	終点	種別	根拠	出所W番号	関係発見年	年確度	basis_en
+
+RHYTHM	COLOTOMIC_PUNCTUATION	可能にした	拍の周期があるため、大小のゴングで節目を階層的に示せる。歴史的伝播を主張しない。資料A。	W-574	1817	推定	Recurring rhythmic cycles enable layered gong punctuation; this is not a transmission claim.
+
+COLOTOMIC_PUNCTUATION	GAMELAN	実現	技法が周期の階層を合奏の音として実現する。資料A・B。	W-574	1817	推定	Colotomic punctuation articulates nested cycles in gamelan.
+
+SLENDRO	GAMELAN	実現	スレンドロ調律の楽器組で曲を演奏する。すべての曲がこの調律ではない。資料A。	W-574	1817	推定	Slendro-tuned sets realize part of the gamelan repertoire.
+
+PELOG	GAMELAN	実現	ペロッグ調律の楽器組で別の旋法・曲目を演奏できる。資料A。	W-574	1817	推定	Pelog-tuned sets realize part of the gamelan repertoire.
+
+GONG_CHIME	GAMELAN	実現	調律した小ゴング群が合奏の旋律・装飾を担う。資料A・B。	W-574	1817	推定	Tuned gong-chime sets provide pitched parts in the ensemble.
+
+BONANG	GONG_CHIME	帰属	調律した小型の瘤付きゴングを枠上に並べるゴング・チャイムの一種。資料B。	W-574	1817	推定	Bonang is a rack-mounted tuned kettle-gong chime.
+
+GONG_AGENG	COLOTOMIC_PUNCTUATION	実現	大きな周期の終点を音で示す。資料B。	W-574	1817	推定	The gong ageng marks major cycle boundaries.
+
+KOTEKAN	GAMELAN	実現	バリの一部の合奏で、分担した打音が高速の複合音型になる。資料A・C。	W-574	1966	推定	Interlocking parts produce rapid composite figures in some Balinese gamelan traditions.
+
+KOTEKAN	KECAK	可能にした	掛け合いの仕組みを理解する上で、器楽と声に共通する分担の作り方。発祥の一本道は主張しない。資料C・D。	W-574	1930	推定	Interlocking organization makes composite vocal rhythms possible; no origin claim is made.
+
+SARASVATI_VEENA	CARNATIC_MUSIC	実現	旋律を奏でる南インドの独奏・合奏楽器。資料E。	W-574	1800	推定	The Sarasvati vina realizes melodic lines in Carnatic performance.
+
+MRIDANGAM	CARNATIC_MUSIC	実現	南インドの声楽・器楽の主要な打楽器伴奏。資料E。	W-574	1800	推定	The mridangam accompanies Carnatic vocal and instrumental music.
+
+MRIDANGAM	TALA	実現	反復する拍周期を多彩な打音で示す。楽器がターラを発明したとはしない。資料E。	W-574	1800	推定	Mridangam strokes articulate the tala cycle.
+
+TABLA	HINDUSTANI_MUSIC	実現	北インド声楽・器楽の拍節を担う。資料E。	W-574	1800	推定	Tabla provides rhythmic accompaniment in Hindustani music.
+
+TABLA	TALA	実現	テーカーなどの反復パターンで拍節を聞かせる。資料E・F。	W-574	1800	推定	Recurring theka patterns articulate tala in North Indian music.
+
+KHAYAL	HINDUSTANI_MUSIC	帰属	北インドの主要な声楽領域。資料F。	W-574	1750	推定	Khayal is a major Hindustani vocal genre.
+
+RAGA	KHAYAL	可能にした	旋律の型であるラーガが即興展開の語彙を与える。資料F。	W-574	1750	推定	Raga provides a melodic framework for khayal elaboration.
+
+DHRUPAD	HINDUSTANI_MUSIC	帰属	北インド古典声楽の形式。資料F。	W-574	1500	推定	Dhrupad is a Hindustani classical vocal genre.
+
+RAGA	DHRUPAD	可能にした	アーラープがラーガの旋律的性格を段階的に展開する。資料F。	W-574	1500	推定	The alap gradually unfolds the melodic character of a raga.
+
+TANPURA	RAGA	可能にした	持続する基準音がその演奏の音程関係を聞き取る手掛かりになる。歴史的起源の主張ではない。資料E。	W-574	1800	推定	The drone supports audible pitch relations in performed raga.
+
+TYAGARAJA	CARNATIC_MUSIC	帰属	クリティが主要レパートリーをなす。様式の単独創始者とはしない。資料G。	W-574	1800	推定	Tyagaraja's kritis became core Carnatic repertoire; no sole-founder claim.
+
+年代・採否
+
+1817はRafflesの記録をジャワ諸候補共通の置きどころにした値で、各奏法がその年に始まった意味ではない。当時の記録が現代のすべての用語を含むわけでもない。1966はMcPheeの刊行の代理。1930は現代ケチャの上演形態の成立期。「声による分担」の線は演奏構造のみ。ガムラン全体からケチャが一方向に派生したという系譜は引かない。スレンドロを西洋の均等な五音音階と同一視しない。北と南の太鼓に一方向の発明・系譜は置かない。DHRUPAD→KHAYALの直系線、タブラの特定発明者、ケチャの単独創始者の辺は保留。
+
+出典
+
+資料A：UNESCOインドネシア登録資料（楽器・調律・かみ合わせとコロトミー） https://ich.unesco.org/doc/src/47516-EN.pdf
+
+ジャワの記述と年代の基準点： https://www.gutenberg.org/ebooks/49843
+
+資料B：Wesleyan所蔵ガムラン、ゴング、ボナン。 https://wesomeka.wesleyan.edu/vim2/collections/show/1
+
+https://wesomeka.wesleyan.edu/vim2/items/show/15
+
+https://wesomeka.wesleyan.edu/vim2/items/show/3
+
+資料C：McPheeのバリの合奏・1966年刊。 https://iucat.iu.edu/iuc/3833442
+
+資料D：ケチャの声の構造と現代上演史。 https://www.cambridge.org/core/books/abs/kecak-and-cultural-tourism-on-bali/kecak-the-music/EDEE184D225FBCCCEAA4FF44A724B858
+
+https://www.cambridge.org/core/books/abs/kecak-and-cultural-tourism-on-bali/first-kecak/9580DB9B800981DE8F6E4F4D7D82BFC4
+
+資料E：Metの楽器分類と実物。 https://www.metmuseum.org/essays/musical-instruments-of-the-indian-subcontinent
+
+https://www.metmuseum.org/art/collection/search/505701
+
+https://www.metmuseum.org/art/collection/search/503301
+
+https://www.metmuseum.org/art/collection/search/503031
+
+https://www.metmuseum.org/art/collection/search/505289
+
+資料F：IIT Gandhinagar編、声楽形式とリズム。 https://iks.iitgn.ac.in/wp-content/uploads/2016/04/Hindustani-Music-Lakshmi-Sreeram.pdf
+
+資料G：Music Academy Madrasの記念論集（生年・レパートリー）。 https://musicacademymadras.in/catalogue/files/journals/Vol.39_1968.pdf
+
+基準データ： https://ypsilonmeister.github.io/music-map/data.json
