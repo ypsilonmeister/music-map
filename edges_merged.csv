@@ -62,8 +62,8 @@ BACH_CELLO_SUITES,DANCE_SUITE,帰属,前奏曲と舞曲（アルマンド・ク�
 BACH_CELLO_SUITES,BAROQUE_MUSIC,帰属,バロック期の代表的な器楽作品。,W-404,1720,推定,A representative instrumental work of the Baroque.
 METRONOME,RHYTHM,可能にした,テンポを1分あたりの拍数で指定・共有できるようになった。,W-404,1815,確定,Tempo could be specified and shared as beats per minute.
 JAZZ,SWING_ERA,系譜,ジャズの大編成化としてスウィングが成立した。,W-404,1935,推定,Swing arose as jazz moved to the big band.
-SWING_ERA,BEBOP,系譜,スウィングの楽団出身の奏者たちが小編成のビバップを生んだ。,W-404,1942,推定,Players from swing bands created small-group bebop.
-GILLESPIE,BEBOP,確立,ビバップの創始者のひとりとされる。,W-404,1942,推定,Regarded as one of the founders of bebop.
+SWING_ERA,BEBOP,系譜,スウィングの楽団出身の奏者たちが小編成のビバップを生んだ。,W-404,1945,推定,Players from swing bands created small-group bebop.
+GILLESPIE,BEBOP,確立,ビバップの創始者のひとりとされる。,W-404,1945,推定,Regarded as one of the founders of bebop.
 RIMSKY_KORSAKOV,STRAVINSKY,師弟,ストラヴィンスキーは1902年頃からリムスキー＝コルサコフに個人的に師事した。,W-404,1902,推定,Stravinsky studied privately with Rimsky-Korsakov from about 1902.
 STRAVINSKY,RITE_OF_SPRING,制作,ストラヴィンスキー作曲。,W-404,1913,確定,Composed by Stravinsky.
 RHYTHM,RITE_OF_SPRING,実現,小節ごとに変わる拍子と不規則なアクセントで、リズムが作品の主役として実現した。,W-404,1913,確定,"With metre changing bar by bar and irregular accents, rhythm is realised as the protagonist of the work."
@@ -118,7 +118,7 @@ CHOPIN,CHOPIN_NOCTURNES_OP9,制作,1831〜32年作曲、1832年出版,W-413,1832
 CHOPIN_NOCTURNES_OP9,NOCTURNE,帰属,フィールドの形を受け継いだショパン最初のノクターン集,W-413,1832,確定,"Chopin's first nocturnes, in the form Field established."
 CHOPIN,CHOPIN_ETUDES_OP10,制作,1829〜32年頃作曲、1833年出版,W-413,1833,確定,"Written about 1829-32, published 1833."
 CHOPIN_ETUDES_OP10,ROMANTIC_MUSIC,帰属,ロマン派ピアノ音楽の代表作,W-413,1833,確定,A key work of Romantic piano music.
-NOCTURNE,ROMANTIC_MUSIC,帰属,ロマン派の性格的小品の代表,W-413,1812,推定,A typical Romantic character piece.
+NOCTURNE,ROMANTIC_MUSIC,帰属,ロマン派の性格的小品の代表,W-413,1820,推定,A typical Romantic character piece.
 BERLIOZ,SYMPHONIE_FANTASTIQUE,制作,1830年作曲・初演,W-413,1830,確定,Composed and premiered in 1830.
 SYMPHONIE_FANTASTIQUE,ROMANTIC_MUSIC,帰属,物語をもつロマン派の交響曲の代表作,W-413,1830,確定,A key Romantic programme symphony.
 LISZT,SYMPHONIC_POEM,確立,交響詩という名称と形式を作り、13曲を書いた,W-413,1854,確定,Created the name and form of the symphonic poem and wrote thirteen of them.
@@ -195,7 +195,7 @@ GREEK_MODES,CHURCH_MODES,系譜,教会旋法はドリア、フリギアなどの
 GREGORIAN_CHANT,CHURCH_MODES,確立,膨大なグレゴリオ聖歌のレパートリーが、8つの教会旋法への分類によって体系として確立した,,800,推定,The vast repertory of Gregorian chant was established as a system through classification into the eight church modes.
 GUIDO,SOLMIZATION,発明,グイードは『聖ヨハネ賛歌』の各行の頭の音節（ウト、レ、ミ…）を音階の読みに転用し、階名唱法を考案した,,1025,推定,"Guido devised solmization by turning the opening syllables of the hymn to St. John (ut, re, mi...) into a way of reading scales."
 CHURCH_MODES,MAJOR_MINOR_TONALITY,系譜,教会旋法のうちイオニア旋法とエオリア旋法が、近世に長調と短調として調性の中核になった,,1680,推定,"Of the church modes, the Ionian and Aeolian became the core of tonality as the major and minor keys in the early modern era."
-GREEK_MODES,MAQAM,系譜,古代ギリシャの音楽理論はアラビア語への翻訳を通じてアラブ世界に継承され、マカーム理論の土台になった,,900,推定,Ancient Greek music theory was transmitted to the Arab world through Arabic translations and became a foundation of maqam theory.
+GREEK_MODES,MAQAM,系譜,古代ギリシャの音楽理論はアラビア語への翻訳を通じてアラブ世界に継承され、マカーム理論の土台になった,,950,推定,Ancient Greek music theory was transmitted to the Arab world through Arabic translations and became a foundation of maqam theory.
 AL_FARABI,MAQAM,確立,アル・ファーラービーの『音楽大典』が音程と旋律型の理論を整え、マカームの理論化の礎となった,,950,推定,"Al-Farabi's Grand Book of Music ordered the theory of intervals and melodic types, laying the foundation for maqam theory."
 MELODY,PENTATONIC_SCALE,実現,5つの音の連なりは旋律の最も古い型のひとつで、中国では三分損益法によって整えられた,,-350,推定,"Sequences of five notes are among the oldest shapes of melody, ordered in China by the sanfen sunyi method."
 PENTATONIC_SCALE,BLUE_NOTE_SCALE,系譜,ブルースの旋律は五音音階を土台に、3度や7度を半音低く揺らすブルーノートを加えて生まれた,,1900,推定,Blues melody grew from the pentatonic scale by adding blue notes that bend the third and seventh degrees down a semitone.
@@ -241,14 +241,14 @@ NOTRE_DAME_SCHOOL,ARS_ANTIQUA,系譜,ノートルダム楽派の多声技法と�
 NOTRE_DAME_SCHOOL,MEDIEVAL_MOTET,系譜,ノートルダム楽派のクラウスラに歌詞を付す実践から、13世紀の中世モテトゥスが展開した。,W-423,1220,推定,The medieval motet grew directly out of text-added clausulae of the Notre-Dame school.
 MENSURAL_NOTATION,ARS_ANTIQUA,可能にした,音価を明示する定量記譜法の発展が、アルス・アンティクヮ後期の精密な多声モテトゥスを可能にした。,W-423,1280,推定,Mensural notation enabled the rhythmic precision of late Ars Antiqua motets.
 ARS_ANTIQUA,ARS_NOVA,系譜,アルス・アンティクヮの多声様式と定量記譜を基盤に、2拍子分割を認めた14世紀のアルス・ノーヴァが展開した。,W-423,1322,推定,Ars Nova built upon and expanded the polyphonic foundation of Ars Antiqua.
-ISORHYTHM,ARS_NOVA,可能にした,タレアとコロルを分離して構成するイソリズム技法が、アルス・ノーヴァの大規模モテトゥスを可能にした。,W-423,1320,推定,Isorhythm enabled the large-scale structural architecture of Ars Nova motets.
+ISORHYTHM,ARS_NOVA,可能にした,タレアとコロルを分離して構成するイソリズム技法が、アルス・ノーヴァの大規模モテトゥスを可能にした。,W-423,1322,推定,Isorhythm enabled the large-scale structural architecture of Ars Nova motets.
 GUILLAUME_DE_MACHAUT,ARS_NOVA,確立,ギヨーム・ド・マショーがミサ曲・モテトゥス・世俗曲を通じてフランス・アルス・ノーヴァ様式を確立した。,W-423,1365,推定,Guillaume de Machaut brought French Ars Nova polyphony to its artistic peak.
 GUILLAUME_DE_MACHAUT,MESSE_DE_NOSTRE_DAME,制作,ギヨーム・ド・マショーが1365年頃に『ノートルダム・ミサ曲』を作曲した。,W-423,1365,推定,Guillaume de Machaut composed the Messe de Nostre Dame around 1365.
 ISORHYTHM,MESSE_DE_NOSTRE_DAME,実現,イソリズムによる構造統制が4声通作『ノートルダム・ミサ曲』の統一的建築美を実現した。,W-423,1365,推定,Isorhythmic structuring realized the large-scale unity of the Messe de Nostre Dame.
 MESSE_DE_NOSTRE_DAME,ARS_NOVA,帰属,『ノートルダム・ミサ曲』はアルス・ノーヴァ期を代表する宗教多声音楽の最高傑作である。,W-423,1365,推定,Messe de Nostre Dame is the defining sacred masterpiece of the Ars Nova.
 ARS_NOVA,TRECENTO_MADRIGAL,系譜,フランス・アルス・ノーヴァの定量記譜と多声書法の刺激が、14世紀イタリアのトレチェント音楽へと波及した。,W-423,1340,推定,French Ars Nova notation and polyphony influenced and parallelled Italian Trecento music.
 FRANCESCO_LANDINI,TRECENTO_MADRIGAL,確立,フランチェスコ・ランディーニが多数のバッラータと終止形によりイタリア・トレチェント音楽を確立した。,W-423,1370,推定,Francesco Landini defined the golden age of Italian Trecento polyphony.
-FAUXBOURDON,COUNTERPOINT,可能にした,3度・6度の並行協和を重視するフォーブルドン技法が、15世紀の滑らかなルネサンス対位法の成立を可能にした。,W-423,1430,推定,Fauxbourdon's parallel thirds and sixths helped shape Renaissance contrapuntal harmony.
+FAUXBOURDON,COUNTERPOINT,可能にした,3度・6度の並行協和を重視するフォーブルドン技法が、15世紀の滑らかなルネサンス対位法の成立を可能にした。,W-423,1477,推定,Fauxbourdon's parallel thirds and sixths helped shape Renaissance contrapuntal harmony.
 GUILLAUME_DU_FAY,NUPER_ROSARUM_FLORES,制作,ギヨーム・デュファイが1436年にモテトゥス『薔薇の花々が』を作曲した。,W-423,1436,確定,Guillaume Du Fay composed the motet Nuper rosarum flores in 1436.
 ISORHYTHM,NUPER_ROSARUM_FLORES,実現,中世以来のイソリズムと比例構造が『薔薇の花々が』の建築的音響設計を実現した。,W-423,1436,確定,Isorhythmic proportional design realized the architectural structure of Nuper rosarum flores.
 NUPER_ROSARUM_FLORES,MEDIEVAL_MOTET,帰属,デュファイの『薔薇の花々が』（1436）はイソリズム・モテトゥスの伝統に属する記念碑的作品で、その比例的な構造設計で知られる。,,1436,確定,"Du Fay's Nuper rosarum flores (1436) is a monumental work in the isorhythmic motet tradition, famed for its proportional structural design."
@@ -288,14 +288,14 @@ DAPHNE_ORAM,FOUR_ASPECTS,制作,ダフネ・オラムがBBC退職（1959年）�
 TAPE_MANIPULATION,FOUR_ASPECTS,実現,テープ操作によるコンサート作品と紹介されている（BBC Culture 2017）。一次資料での手法確認は未了。,,1960,推定,"Introduced as a concert work using tape manipulation (BBC Culture, 2017); the technique has not been confirmed in primary sources."
 GUILLAUME_DU_FAY,FAUXBOURDON,発明,フォーブルドンを書かれた音楽に最初に用いたのはデュファイとされ、最初の明記例は『聖ヤコブのミサ』（1430年頃）。,,1430,推定,Du Fay is regarded as the first to use fauxbourdon in written music; the earliest notated example is his Missa Sancti Jacobi (c. 1430).
 MEDIEVAL_MOTET,ARS_NOVA,系譜,14世紀のイソリズム・モテトゥスはモテトゥスの発展形であり、アルス・ノーヴァを代表するジャンルとなった。,,1322,推定,The fourteenth-century isorhythmic motet was a development of the motet and became a defining genre of the Ars Nova.
-ARS_NOVA,COUNTERPOINT,可能にした,アルス・ノーヴァ期の定量記譜とイソリズムの精密化が、対位法の理論化の土台になった。,,1350,推定,The mensural notation and refined isorhythm of the Ars Nova period laid the groundwork for the theorization of counterpoint.
+ARS_NOVA,COUNTERPOINT,可能にした,アルス・ノーヴァ期の定量記譜とイソリズムの精密化が、対位法の理論化の土台になった。,,1477,推定,The mensural notation and refined isorhythm of the Ars Nova period laid the groundwork for the theorization of counterpoint.
 HARMONY,THIRD_SIXTH_CONSONANCE,可能にした,複数の声部を重ねる実践の蓄積から、3度・6度を協和音として重視する書法が体系化された。,W-471,1420,推定,Cumulative polyphonic practice enabled the systematic treatment of thirds and sixths as consonances.
 THIRD_SIXTH_CONSONANCE,CONTENANCE_ANGLOISE,可能にした,3度・6度の響きを重視する書法が、コンテナンス・アングロワーズ様式の音響的核となった。,W-471,1420,推定,Treating thirds and sixths as consonances enabled the distinctive sonority of the Contenance angloise.
 JOHN_DUNSTAPLE,CONTENANCE_ANGLOISE,確立,ジョン・ダンスタブルが15世紀前半にコンテナンス・アングロワーズ様式の中心としてこれを確立した。,W-471,1420,推定,John Dunstaple was the leading proponent who established the Contenance angloise style.
 JOHN_DUNSTAPLE,QUAM_PULCHRA_ES,制作,ジョン・ダンスタブルがモテトゥス『クァム・プルクラ・エス』を作曲した。,W-471,1425,推定,John Dunstaple composed the three-voice motet Quam pulchra es.
 THIRD_SIXTH_CONSONANCE,QUAM_PULCHRA_ES,実現,3度・6度の協和音書法が『クァム・プルクラ・エス』の豊かな和声的響きとして実現された。,W-471,1425,推定,Third-and-sixth consonance practice was realized in the full triadic sonorities of Quam pulchra es.
 QUAM_PULCHRA_ES,CONTENANCE_ANGLOISE,帰属,『クァム・プルクラ・エス』はコンテナンス・アングロワーズ様式を代表する作品である。,W-471,1425,推定,Quam pulchra es is a representative work of the Contenance angloise style.
-OLD_HALL_MANUSCRIPT,CONTENANCE_ANGLOISE,帰属,『オールド・ホール写本』は15世紀初頭イングランドの多声様式（コンテナンス・アングロワーズの源流）を伝える。,W-471,1415,推定,The Old Hall Manuscript preserves early 15th-century English polyphony feeding into the Contenance angloise.
+OLD_HALL_MANUSCRIPT,CONTENANCE_ANGLOISE,帰属,『オールド・ホール写本』は15世紀初頭イングランドの多声様式（コンテナンス・アングロワーズの源流）を伝える。,W-471,1420,推定,The Old Hall Manuscript preserves early 15th-century English polyphony feeding into the Contenance angloise.
 CONTENANCE_ANGLOISE,BURGUNDIAN_SCHOOL,系譜,英国のコンテナンス・アングロワーズが大陸のブルゴーニュ楽派に受け継がれた（マルタン・ル・フラン『淑女たちの擁護者』の証言）。,W-471,1425,推定,The English Contenance angloise was adopted by Continental composers of the Burgundian School.
 ARS_NOVA,BURGUNDIAN_SCHOOL,系譜,フランス・アルス・ノーヴァの定量記譜と多声書法を基盤としてブルゴーニュ楽派が展開した。,W-471,1420,推定,The Burgundian School developed out of the mensural notation and polyphony of the French Ars nova.
 GUILLAUME_DU_FAY,BURGUNDIAN_SCHOOL,確立,ギヨーム・デュファイがブルゴーニュ楽派の様式を確立した。,W-471,1425,推定,Guillaume Du Fay established the style of the Burgundian School.
