@@ -25,6 +25,7 @@ export const EDGE_STYLES = {
 
 export const BACKGROUND_TEXTURE = { src: 'bg_texture.png', opacity: 0.15, tile: 256 };
 export const UI_CSS = 'ui.css';
+export const LINEAGE_TYPES = ['系譜', '師弟', '確立', '可能にした']; // 系譜の道でたどる辺の種別
 
 export const STORAGE_KEY = 'music-map:lang';
 
