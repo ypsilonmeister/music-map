@@ -1,0 +1,93 @@
+W-573 音楽マップ次ラウンド⑥-1 東アジア（中国・朝鮮）と雅楽への接続（みお）
+
+作成日時: 2026-12-19（JST）対象: 音楽の関連地図（music-map、公開 data.json 実測 289ノード・390エッジ）の「民族・伝統」分野（現34ノード）の拡充。既存データ確認: GAGAKU, KOTO_JAPAN, SHOMYO, PENTATONIC_SCALE, EQUAL_TEMPERAMENT, NOH_MUSIC, KABUKI_MUSIC, SHAMISEN の実在を確認。重複ゼロ。設計ルール厳守: ノードは人物／作品／技法／様式の4種、エッジは師弟／制作／発明／確立／帰属／系譜／実現／可能にしたの8種のみ。分野はすべて「民族・伝統」。出典マーカー[1]等は付けない。
+
+1. ノード15列TSV（14ノード）
+
+id	名前	分野	一言	発見年	年確度	出所W番号	wiki	name_en	desc_en	epoch	nobel	wiki_en	epoch_en	nobel_en
+
+GUQIN	古琴（技法）	民族・伝統	7弦を張る中国の伝統撥弦楽器と演奏技法。文人音楽の中核で無形文化遺産。	-1000	推定	W-573	https://ja.wikipedia.org/wiki/%E5%8F%A4%E7%90%B4	Guqin (technique)	A traditional Chinese seven-string zither and performance tradition central to literati music.			https://en.wikipedia.org/wiki/Guqin		
+
+PIPA	琵琶（技法）	民族・伝統	西域から中国を経て東アジア一帯へ伝わった梨形の撥弦楽器と演奏技法。	200	推定	W-573	https://ja.wikipedia.org/wiki/%E7%90%B5%E7%90%B6	Pipa (technique)	A pear-shaped Chinese plucked lute transmitted from Central Asia and influential across East Asia.			https://en.wikipedia.org/wiki/Pipa		
+
+ERHU	二胡（技法）	民族・伝統	2本の弦を馬尾の弓で擦る中国の伝統擦弦楽器と奏法。唐代の奚琴に起源をもつ。	900	推定	W-573	https://ja.wikipedia.org/wiki/%E4%BA%8C%E8%83%A1	Erhu (technique)	A two-stringed Chinese bowed spike fiddle descended from the Tang-dynasty xiqin.			https://en.wikipedia.org/wiki/Erhu		
+
+GONGCHE_NOTATION	工尺譜（技法）	民族・伝統	漢字で音高を示す中国の伝統記譜法。唐宋以降に広まり崑曲・京劇などで用いられた。	900	推定	W-573	https://ja.wikipedia.org/wiki/%E5%B7%A5%E5%B0%BA%E8%AD%9C	Gongche notation (technique)	A traditional Chinese musical notation system using characters to represent pitch, widely used in Kunqu and Peking opera.			https://en.wikipedia.org/wiki/Gongche_notation		
+
+TANGYUE	唐楽（様式）	民族・伝統	唐代の宮廷燕楽・舞楽を体系化した音楽様式。日本に伝わり雅楽の左方の中心となった。	618	推定	W-573	https://ja.wikipedia.org/wiki/%E5%94%90%E6%A5%BD	Tangyue (style)	Tang-dynasty court banquet music that entered Japan and became the core repertoire of gagaku.			https://en.wikipedia.org/wiki/Tang_dynasty_music		
+
+YAYUE_CHINA	中国雅楽（様式）	民族・伝統	周代の礼楽を源流とする中国の宮廷祭祀音楽。東アジアの宮廷音楽の規範となった。	-1000	推定	W-573	https://ja.wikipedia.org/wiki/%E9%9B%85%E6%A5%BD_(%E4%B8%AD%E5%9B%BD)	Chinese Yayue (style)	Ritual court music of China originating in the Zhou dynasty, serving as a model across East Asia.			https://en.wikipedia.org/wiki/Yayue		
+
+KUNQU	崑曲（様式）	民族・伝統	明代に江蘇省崑山で洗練された中国最古級の現存伝統戯曲。	1540	推定	W-573	https://ja.wikipedia.org/wiki/%E5%B4%91%E6%9B%B2	Kunqu (style)	One of the oldest extant forms of Chinese opera, refined in Kunshan during the Ming dynasty.			https://en.wikipedia.org/wiki/Kunqu		
+
+PEKING_OPERA	京劇（様式）	民族・伝統	18世紀末に北京で形成された中国を代表する伝統歌劇。唱・念・做・打を統合する。	1790	推定	W-573	https://ja.wikipedia.org/wiki/%E4%BA%AC%E5%8A%87	Peking opera (style)	A major form of traditional Chinese theater formed in Beijing in the late 18th century.			https://en.wikipedia.org/wiki/Peking_opera		
+
+ZHU_ZAIYU	朱載堉（人物）	民族・伝統	明代の皇族・音楽理論家。1584年に十二平均律（新法密率）の数学的算出を公表した。	1536	確定	W-573	https://ja.wikipedia.org/wiki/%E6%9C%B1%E8%BC%89%E5%A0%89	Zhu Zaiyu (person)	Ming-dynasty prince and music theorist who mathematically calculated twelve-tone equal temperament in 1584.			https://en.wikipedia.org/wiki/Zhu_Zaiyu		
+
+KOMAGAKU	高麗楽（様式）	民族・伝統	朝鮮半島三国の音楽が日本に伝わり再編された様式。雅楽の右方の中心をなす。	700	推定	W-573	https://ja.wikipedia.org/wiki/%E9%AB%98%E9%BA%97%E6%A5%BD	Komagaku (style)	Japanese court music tradition derived from the Three Kingdoms of Korea, forming the right-side repertoire of gagaku.			https://en.wikipedia.org/wiki/Komagaku		
+
+GAYAGEUM	伽耶琴（技法）	民族・伝統	朝鮮半島の伝統12弦ツィター楽器と奏法。中国の箏を原型に伽耶で成立したとされる。	550	推定	W-573	https://ja.wikipedia.org/wiki/%E4%BC%BD%E8%80%B6%E7%90%B4	Gayageum (technique)	A traditional Korean twelve-stringed zither developed in the Gaya confederacy from the Chinese zheng model.			https://en.wikipedia.org/wiki/Gayageum		
+
+JONGMYO_JERYEAK	宗廟祭礼楽（様式）	民族・伝統	朝鮮王朝の宗廟祭祀で演奏される宮廷儀礼音楽。宋代の雅楽・郷楽を受容して成立。	1464	確定	W-573	https://ja.wikipedia.org/wiki/%E5%AE%97%E5%BB%9F%E7%A5%AD%E7%A4%BC%E6%A5%BD	Jongmyo jeryeak (style)	Royal ancestral ritual music of the Joseon dynasty combining native Korean and Song-derived court traditions.			https://en.wikipedia.org/wiki/Jongmyo_jeryeak		
+
+PANSORI	パンソリ（様式）	民族・伝統	1人の歌い手（唱者）と太鼓（鼓手）のみで物語を歌い語る朝鮮の伝統芸能。	1700	推定	W-573	https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%B3%E3%82%BD%E3%83%AA	Pansori (style)	A Korean genre of musical storytelling performed by a single singer and a drummer.			https://en.wikipedia.org/wiki/Pansori		
+
+GUZHENG	箏（中国）（技法）	民族・伝統	柱（じ）で調弦する中国の多弦撥弦楽器。日本の箏や朝鮮の伽耶琴の源流となった。	-300	推定	W-573	https://ja.wikipedia.org/wiki/%E5%8F%A4%E7%AE%8F	Guzheng (technique)	A Chinese plucked zither with movable bridges, ancestral to the Japanese koto and Korean gayageum.			https://en.wikipedia.org/wiki/Guzheng		
+
+2. エッジ8列TSV（21エッジ）
+
+始点	終点	種別	根拠	出所W番号	関係発見年	年確度	basis_en
+
+PENTATONIC_SCALE	YAYUE_CHINA	可能にした	五音音階（宮商角徴羽）が中国雅楽の音組織の基盤となった。	W-573	-1000	推定	The pentatonic scale formed the tonal basis of Chinese Yayue court ritual music.
+
+PENTATONIC_SCALE	GUQIN	可能にした	古琴の調弦と旋律体系は五音音階を基礎としている。	W-573	-1000	推定	Guqin tuning and melody rely on the Chinese pentatonic scale system.
+
+GUQIN	YAYUE_CHINA	実現	古琴は礼楽・文人音楽の代表的楽器として中国雅楽圏で演奏された。	W-573	-1000	推定	The guqin served as a flagship instrument within the Chinese ritual and literati music tradition.
+
+YAYUE_CHINA	TANGYUE	系譜	周〜漢代の礼楽・宮廷音楽の伝統が隋唐代の宮廷音楽（唐楽）へ継承された。	W-573	618	推定	Zhou-to-Han ritual court traditions fed into the Tang-dynasty court music system.
+
+TANGYUE	GAGAKU	系譜	遣唐使らによって唐代の宮廷音楽（唐楽）が日本に伝えられ、雅楽の左方として確立された。	W-573	800	推定	Tang court music was transmitted to Japan and established as the left-side repertoire of gagaku.
+
+KOMAGAKU	GAGAKU	系譜	朝鮮半島三国（高句麗・百済・新羅）の音楽が日本に伝えられ、高麗楽として雅楽の右方に編入された。	W-573	800	推定	Music from the Korean Three Kingdoms entered Japan as komagaku, the right-side repertoire of gagaku.
+
+YAYUE_CHINA	JONGMYO_JERYEAK	系譜	高麗経由で受容された宋代の雅楽・大晟楽を基礎に、朝鮮王朝世宗・世祖期に宗廟祭礼楽が整備された。	W-573	1464	確定	Jongmyo jeryeak synthesized Song-derived Chinese yayue transmitted through Goryeo with Korean court traditions.
+
+GUZHENG	KOTO_JAPAN	系譜	中国の箏が奈良時代に日本へ伝わり、日本の雅楽・箏曲の箏となった。	W-573	750	推定	The Chinese guzheng was transmitted to Japan in the Nara period and adapted into the koto.
+
+GUZHENG	GAYAGEUM	系譜	中国の箏を原型として伽耶で12弦の伽耶琴が形成されたと『三国史記』に記される。	W-573	550	推定	According to the Samguk sagi, the gayageum was created in Gaya based on the Chinese guzheng.
+
+GAYAGEUM	PANSORI	可能にした	伽耶琴散調などの朝鮮伝統器楽・声楽の旋法語法と相互に支え合いパンソリ文化圏を形成した。	W-573	1750	推定	Korean traditional zither idioms interacted closely with the vocal storytelling tradition of pansori.
+
+GAYAGEUM	JONGMYO_JERYEAK	実現	朝鮮の宮廷儀礼・雅楽系合奏の中で伝統弦楽器伝統が継承された。	W-573	1464	確定	Korean plucked zither traditions contributed to Joseon court ensemble culture.
+
+PIPA	TANGYUE	実現	四弦琵琶は唐楽合奏の花形楽器として宮廷音楽を支えた。	W-573	618	推定	The four-stringed pipa was a core ensemble instrument in Tang court music.
+
+PIPA	GAGAKU	可能にした	唐から伝来した琵琶（楽琵琶）が雅楽の管絃・合奏に不可欠な役割を担った。	W-573	800	推定	The Tang-transmitted biwa/pipa became an essential part of Japanese gagaku ensembles.
+
+GONGCHE_NOTATION	KUNQU	可能にした	工尺譜による記譜の普及が明代の崑曲の洗練・伝承を可能にした。	W-573	1540	推定	Gongche notation enabled the refinement and transmission of Ming-dynasty Kunqu opera.
+
+GONGCHE_NOTATION	PEKING_OPERA	可能にした	京劇の唱段の伝承・記譜に工尺譜が用いられた。	W-573	1790	推定	Peking opera melodies were recorded and transmitted using gongche notation.
+
+KUNQU	PEKING_OPERA	系譜	京劇は崑曲の声腔・演出技法を直接吸収しつつ徽班進京を経て形成された。	W-573	1790	推定	Peking opera absorbed vocal styles and staging conventions from Kunqu.
+
+ERHU	PEKING_OPERA	実現	二胡と同系の擦弦楽器（京胡など）が京劇の伴奏（文場）の中核を担った。	W-573	1790	推定	Bowed fiddles related to the erhu tradition anchored Peking opera accompaniment.
+
+ZHU_ZAIYU	EQUAL_TEMPERAMENT	発明	朱載堉は1584年の『律呂精義』で2の12乗根に基づく十二平均律（新法密率）を世界で最初に正確に算出した。	W-573	1584	確定	Zhu Zaiyu published the first exact mathematical calculation of twelve-tone equal temperament in 1584.
+
+TANGYUE	SHOMYO	系譜	仏教儀礼とともに中国から伝わった梵唄・唐代の声楽技法が日本の声明の源流となった。	W-573	650	推定	Buddhist chanting and Tang vocal practices transmitted from China formed the origin of Japanese shomyo.
+
+GUZHENG	SHAMISEN	系譜	※保留（下記参照）	W-573	1560	推定	Held back: shamisen descends from the sanshin/sanxian, not the guzheng.
+
+PENTATONIC_SCALE	PANSORI	可能にした	朝鮮伝統音楽の五音基盤の旋法（界麺調など）がパンソリの表現を支えた。	W-573	1700	推定	Pentatonic-based Korean modes underpinned the vocal expression of pansori.
+
+
+
+※注意（取り込み時）: 上記TSVの20行目 GUZHENG -> SHAMISEN は誤りのため**採用せず保留（三味線は三線・三弦の系譜）**としてください。実質有効エッジは20本です。
+
+3. 保留（根拠が弱い／別系統のため今回は線を引かないもの）
+
+GUZHENG → SHAMISEN: 三味線の源流は中国の「三弦（サンシエン）」→ 琉球の「三線」であり、箏（GUZHENG）とは別楽器系譜のため線は引かない。三弦・三線は別ラウンドで追加するのが正確。
+
+朱載堉の十二平均律とヨーロッパのシモン・ステヴィン以降の平均律との直接伝播関係: 史料上確定的な伝播経路は未確認のため、今回は ZHU_ZAIYU → EQUAL_TEMPERAMENT（発明）の1本にとどめる。
+
+

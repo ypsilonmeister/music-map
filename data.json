@@ -5469,7 +5469,7 @@
    "year": 1817,
    "yearConf": "推定",
    "source": null,
-   "step": 17,
+   "step": 18,
    "wiki": "ガムラン",
    "wiki_en": "Gamelan",
    "field_en": "Folk & Traditional",
@@ -5489,7 +5489,7 @@
    "year": 1817,
    "yearConf": "推定",
    "source": null,
-   "step": 17,
+   "step": 18,
    "wiki": null,
    "wiki_en": "Colotomy",
    "field_en": "Folk & Traditional",
@@ -5509,7 +5509,7 @@
    "year": 1817,
    "yearConf": "推定",
    "source": null,
-   "step": 17,
+   "step": 18,
    "wiki": null,
    "wiki_en": "Gong chime",
    "field_en": "Folk & Traditional",
@@ -5529,7 +5529,7 @@
    "year": 1817,
    "yearConf": "推定",
    "source": null,
-   "step": 17,
+   "step": 18,
    "wiki": "スレンドロ",
    "wiki_en": "Slendro",
    "field_en": "Folk & Traditional",
@@ -5549,7 +5549,7 @@
    "year": 1817,
    "yearConf": "推定",
    "source": null,
-   "step": 17,
+   "step": 18,
    "wiki": "ペロッグ",
    "wiki_en": "Pelog",
    "field_en": "Folk & Traditional",
@@ -5569,7 +5569,7 @@
    "year": 1817,
    "yearConf": "推定",
    "source": null,
-   "step": 17,
+   "step": 18,
    "wiki": null,
    "wiki_en": "Gong ageng",
    "field_en": "Folk & Traditional",
@@ -5589,7 +5589,7 @@
    "year": 1817,
    "yearConf": "推定",
    "source": null,
-   "step": 17,
+   "step": 18,
    "wiki": null,
    "wiki_en": "Bonang",
    "field_en": "Folk & Traditional",
@@ -5609,7 +5609,7 @@
    "year": 1966,
    "yearConf": "推定",
    "source": null,
-   "step": 17,
+   "step": 18,
    "wiki": null,
    "wiki_en": "Kotekan",
    "field_en": "Folk & Traditional",
@@ -5629,7 +5629,7 @@
    "year": 1930,
    "yearConf": "推定",
    "source": null,
-   "step": 17,
+   "step": 18,
    "wiki": "ケチャ",
    "wiki_en": "Kecak",
    "field_en": "Folk & Traditional",
@@ -5649,7 +5649,7 @@
    "year": 1800,
    "yearConf": "推定",
    "source": null,
-   "step": 17,
+   "step": 18,
    "wiki": "ヴィーナ",
    "wiki_en": "Saraswati veena",
    "field_en": "Folk & Traditional",
@@ -5669,7 +5669,7 @@
    "year": 1800,
    "yearConf": "推定",
    "source": null,
-   "step": 17,
+   "step": 18,
    "wiki": "ムリダンガム",
    "wiki_en": "Mridangam",
    "field_en": "Folk & Traditional",
@@ -5689,7 +5689,7 @@
    "year": 1800,
    "yearConf": "推定",
    "source": null,
-   "step": 17,
+   "step": 18,
    "wiki": "タブラ",
    "wiki_en": "Tabla",
    "field_en": "Folk & Traditional",
@@ -5709,7 +5709,7 @@
    "year": 1750,
    "yearConf": "推定",
    "source": null,
-   "step": 17,
+   "step": 18,
    "wiki": null,
    "wiki_en": "Khyal",
    "field_en": "Folk & Traditional",
@@ -5729,7 +5729,7 @@
    "year": 1500,
    "yearConf": "推定",
    "source": null,
-   "step": 17,
+   "step": 18,
    "wiki": "ドゥルパド",
    "wiki_en": "Dhrupad",
    "field_en": "Folk & Traditional",
@@ -5749,7 +5749,7 @@
    "year": 1800,
    "yearConf": "推定",
    "source": null,
-   "step": 17,
+   "step": 18,
    "wiki": null,
    "wiki_en": "Tanpura",
    "field_en": "Folk & Traditional",
@@ -5769,7 +5769,7 @@
    "year": 1767,
    "yearConf": "確定",
    "source": null,
-   "step": 17,
+   "step": 18,
    "wiki": null,
    "wiki_en": "Tyagaraja",
    "field_en": "Folk & Traditional",
@@ -5779,6 +5779,286 @@
    "nobel": null,
    "nobel_en": null,
    "desc_en": "A major composer of kritis in the Carnatic tradition."
+  },
+  {
+   "id": "GUQIN",
+   "name": "古琴（技法）",
+   "field": "民族・伝統",
+   "group": "民族・伝統",
+   "desc": "7弦を張る中国の伝統撥弦楽器と演奏技法。文人音楽の中核で無形文化遺産。",
+   "year": -1000,
+   "yearConf": "推定",
+   "source": null,
+   "step": 17,
+   "wiki": "古琴",
+   "wiki_en": "Guqin",
+   "field_en": "Folk & Traditional",
+   "name_en": "Guqin",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "A traditional Chinese seven-string zither and performance tradition central to literati music."
+  },
+  {
+   "id": "PIPA",
+   "name": "琵琶（技法）",
+   "field": "民族・伝統",
+   "group": "民族・伝統",
+   "desc": "西域から中国を経て東アジア一帯へ伝わった梨形の撥弦楽器と演奏技法。",
+   "year": 200,
+   "yearConf": "推定",
+   "source": null,
+   "step": 17,
+   "wiki": "琵琶",
+   "wiki_en": "Pipa",
+   "field_en": "Folk & Traditional",
+   "name_en": "Pipa",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "A pear-shaped Chinese plucked lute transmitted from Central Asia and influential across East Asia."
+  },
+  {
+   "id": "ERHU",
+   "name": "二胡（技法）",
+   "field": "民族・伝統",
+   "group": "民族・伝統",
+   "desc": "2本の弦を馬尾の弓で擦る中国の伝統擦弦楽器と奏法。唐代の奚琴に起源をもつ。",
+   "year": 900,
+   "yearConf": "推定",
+   "source": null,
+   "step": 17,
+   "wiki": "二胡",
+   "wiki_en": "Erhu",
+   "field_en": "Folk & Traditional",
+   "name_en": "Erhu",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "A two-stringed Chinese bowed spike fiddle descended from the Tang-dynasty xiqin."
+  },
+  {
+   "id": "GONGCHE_NOTATION",
+   "name": "工尺譜（技法）",
+   "field": "民族・伝統",
+   "group": "民族・伝統",
+   "desc": "漢字で音高を示す中国の伝統記譜法。唐宋以降に広まり崑曲・京劇などで用いられた。",
+   "year": 900,
+   "yearConf": "推定",
+   "source": null,
+   "step": 17,
+   "wiki": "工尺譜",
+   "wiki_en": "Gongche notation",
+   "field_en": "Folk & Traditional",
+   "name_en": "Gongche notation",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "A traditional Chinese musical notation system using characters to represent pitch, widely used in Kunqu and Peking opera."
+  },
+  {
+   "id": "TANGYUE",
+   "name": "唐楽（様式）",
+   "field": "民族・伝統",
+   "group": "民族・伝統",
+   "desc": "唐代の宮廷燕楽・舞楽を体系化した音楽様式。日本に伝わり雅楽の左方の中心となった。",
+   "year": 618,
+   "yearConf": "推定",
+   "source": null,
+   "step": 17,
+   "wiki": "唐楽",
+   "wiki_en": "Tang dynasty music",
+   "field_en": "Folk & Traditional",
+   "name_en": "Tangyue",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "Tang-dynasty court banquet music that entered Japan and became the core repertoire of gagaku."
+  },
+  {
+   "id": "YAYUE_CHINA",
+   "name": "中国雅楽（様式）",
+   "field": "民族・伝統",
+   "group": "民族・伝統",
+   "desc": "周代の礼楽を源流とする中国の宮廷祭祀音楽。東アジアの宮廷音楽の規範となった。",
+   "year": -1000,
+   "yearConf": "推定",
+   "source": null,
+   "step": 17,
+   "wiki": "雅楽 (中国)",
+   "wiki_en": "Yayue",
+   "field_en": "Folk & Traditional",
+   "name_en": "Chinese Yayue",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "Ritual court music of China originating in the Zhou dynasty, serving as a model across East Asia."
+  },
+  {
+   "id": "KUNQU",
+   "name": "崑曲（様式）",
+   "field": "民族・伝統",
+   "group": "民族・伝統",
+   "desc": "明代に江蘇省崑山で洗練された中国最古級の現存伝統戯曲。",
+   "year": 1540,
+   "yearConf": "推定",
+   "source": null,
+   "step": 17,
+   "wiki": "崑曲",
+   "wiki_en": "Kunqu",
+   "field_en": "Folk & Traditional",
+   "name_en": "Kunqu",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "One of the oldest extant forms of Chinese opera, refined in Kunshan during the Ming dynasty."
+  },
+  {
+   "id": "PEKING_OPERA",
+   "name": "京劇（様式）",
+   "field": "民族・伝統",
+   "group": "民族・伝統",
+   "desc": "18世紀末に北京で形成された中国を代表する伝統歌劇。唱・念・做・打を統合する。",
+   "year": 1790,
+   "yearConf": "推定",
+   "source": null,
+   "step": 17,
+   "wiki": "京劇",
+   "wiki_en": "Peking opera",
+   "field_en": "Folk & Traditional",
+   "name_en": "Peking opera",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "A major form of traditional Chinese theater formed in Beijing in the late 18th century."
+  },
+  {
+   "id": "ZHU_ZAIYU",
+   "name": "朱載堉（人物）",
+   "field": "民族・伝統",
+   "group": "民族・伝統",
+   "desc": "明代の皇族・音楽理論家。1584年に十二平均律（新法密率）の数学的算出を公表した。",
+   "year": 1536,
+   "yearConf": "確定",
+   "source": null,
+   "step": 17,
+   "wiki": "朱載堉",
+   "wiki_en": "Zhu Zaiyu",
+   "field_en": "Folk & Traditional",
+   "name_en": "Zhu Zaiyu",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "Ming-dynasty prince and music theorist who mathematically calculated twelve-tone equal temperament in 1584."
+  },
+  {
+   "id": "KOMAGAKU",
+   "name": "高麗楽（様式）",
+   "field": "民族・伝統",
+   "group": "民族・伝統",
+   "desc": "朝鮮半島三国の音楽が日本に伝わり再編された様式。雅楽の右方の中心をなす。",
+   "year": 700,
+   "yearConf": "推定",
+   "source": null,
+   "step": 17,
+   "wiki": "高麗楽",
+   "wiki_en": "Komagaku",
+   "field_en": "Folk & Traditional",
+   "name_en": "Komagaku",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "Japanese court music tradition derived from the Three Kingdoms of Korea, forming the right-side repertoire of gagaku."
+  },
+  {
+   "id": "GAYAGEUM",
+   "name": "伽耶琴（技法）",
+   "field": "民族・伝統",
+   "group": "民族・伝統",
+   "desc": "朝鮮半島の伝統12弦ツィター楽器と奏法。中国の箏を原型に伽耶で成立したとされる。",
+   "year": 550,
+   "yearConf": "推定",
+   "source": null,
+   "step": 17,
+   "wiki": "伽耶琴",
+   "wiki_en": "Gayageum",
+   "field_en": "Folk & Traditional",
+   "name_en": "Gayageum",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "A traditional Korean twelve-stringed zither developed in the Gaya confederacy from the Chinese zheng model."
+  },
+  {
+   "id": "JONGMYO_JERYEAK",
+   "name": "宗廟祭礼楽（様式）",
+   "field": "民族・伝統",
+   "group": "民族・伝統",
+   "desc": "朝鮮王朝の宗廟祭祀で演奏される宮廷儀礼音楽。宋代の雅楽・郷楽を受容して成立。",
+   "year": 1464,
+   "yearConf": "確定",
+   "source": null,
+   "step": 17,
+   "wiki": "宗廟祭礼楽",
+   "wiki_en": "Jongmyo jeryeak",
+   "field_en": "Folk & Traditional",
+   "name_en": "Jongmyo jeryeak",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "Royal ancestral ritual music of the Joseon dynasty combining native Korean and Song-derived court traditions."
+  },
+  {
+   "id": "PANSORI",
+   "name": "パンソリ（様式）",
+   "field": "民族・伝統",
+   "group": "民族・伝統",
+   "desc": "1人の歌い手（唱者）と太鼓（鼓手）のみで物語を歌い語る朝鮮の伝統芸能。",
+   "year": 1700,
+   "yearConf": "推定",
+   "source": null,
+   "step": 17,
+   "wiki": "パンソリ",
+   "wiki_en": "Pansori",
+   "field_en": "Folk & Traditional",
+   "name_en": "Pansori",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "A Korean genre of musical storytelling performed by a single singer and a drummer."
+  },
+  {
+   "id": "GUZHENG",
+   "name": "箏（中国）（技法）",
+   "field": "民族・伝統",
+   "group": "民族・伝統",
+   "desc": "柱（じ）で調弦する中国の多弦撥弦楽器。日本の箏や朝鮮の伽耶琴の源流となった。",
+   "year": -300,
+   "yearConf": "推定",
+   "source": null,
+   "step": 17,
+   "wiki": "古箏",
+   "wiki_en": "Guzheng",
+   "field_en": "Folk & Traditional",
+   "name_en": "Guzheng",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "A Chinese plucked zither with movable bridges, ancestral to the Japanese koto and Korean gayageum."
   }
  ],
  "edges": [
@@ -9861,7 +10141,7 @@
    "source": null,
    "year": 1817,
    "yearConf": "推定",
-   "step": 17
+   "step": 18
   },
   {
    "s": "COLOTOMIC_PUNCTUATION",
@@ -9872,7 +10152,7 @@
    "source": null,
    "year": 1817,
    "yearConf": "推定",
-   "step": 17
+   "step": 18
   },
   {
    "s": "SLENDRO",
@@ -9883,7 +10163,7 @@
    "source": null,
    "year": 1817,
    "yearConf": "推定",
-   "step": 17
+   "step": 18
   },
   {
    "s": "PELOG",
@@ -9894,7 +10174,7 @@
    "source": null,
    "year": 1817,
    "yearConf": "推定",
-   "step": 17
+   "step": 18
   },
   {
    "s": "GONG_CHIME",
@@ -9905,7 +10185,7 @@
    "source": null,
    "year": 1817,
    "yearConf": "推定",
-   "step": 17
+   "step": 18
   },
   {
    "s": "BONANG",
@@ -9916,7 +10196,7 @@
    "source": null,
    "year": 1817,
    "yearConf": "推定",
-   "step": 17
+   "step": 18
   },
   {
    "s": "GONG_AGENG",
@@ -9927,7 +10207,7 @@
    "source": null,
    "year": 1817,
    "yearConf": "推定",
-   "step": 17
+   "step": 18
   },
   {
    "s": "KOTEKAN",
@@ -9938,7 +10218,7 @@
    "source": null,
    "year": 1966,
    "yearConf": "推定",
-   "step": 17
+   "step": 18
   },
   {
    "s": "KOTEKAN",
@@ -9949,7 +10229,7 @@
    "source": null,
    "year": 1966,
    "yearConf": "推定",
-   "step": 17
+   "step": 18
   },
   {
    "s": "SARASVATI_VEENA",
@@ -9960,7 +10240,7 @@
    "source": null,
    "year": 1800,
    "yearConf": "推定",
-   "step": 17
+   "step": 18
   },
   {
    "s": "MRIDANGAM",
@@ -9971,7 +10251,7 @@
    "source": null,
    "year": 1800,
    "yearConf": "推定",
-   "step": 17
+   "step": 18
   },
   {
    "s": "MRIDANGAM",
@@ -9982,7 +10262,7 @@
    "source": null,
    "year": 1800,
    "yearConf": "推定",
-   "step": 17
+   "step": 18
   },
   {
    "s": "TABLA",
@@ -9993,7 +10273,7 @@
    "source": null,
    "year": 1800,
    "yearConf": "推定",
-   "step": 17
+   "step": 18
   },
   {
    "s": "TABLA",
@@ -10004,7 +10284,7 @@
    "source": null,
    "year": 1800,
    "yearConf": "推定",
-   "step": 17
+   "step": 18
   },
   {
    "s": "KHAYAL",
@@ -10015,7 +10295,7 @@
    "source": null,
    "year": 1750,
    "yearConf": "推定",
-   "step": 17
+   "step": 18
   },
   {
    "s": "RAGA",
@@ -10026,7 +10306,7 @@
    "source": null,
    "year": 1750,
    "yearConf": "推定",
-   "step": 17
+   "step": 18
   },
   {
    "s": "DHRUPAD",
@@ -10037,7 +10317,7 @@
    "source": null,
    "year": 1500,
    "yearConf": "推定",
-   "step": 17
+   "step": 18
   },
   {
    "s": "RAGA",
@@ -10048,7 +10328,7 @@
    "source": null,
    "year": 1500,
    "yearConf": "推定",
-   "step": 17
+   "step": 18
   },
   {
    "s": "TANPURA",
@@ -10059,7 +10339,7 @@
    "source": null,
    "year": 1800,
    "yearConf": "推定",
-   "step": 17
+   "step": 18
   },
   {
    "s": "TYAGARAJA",
@@ -10069,6 +10349,193 @@
    "basis_en": "Tyagaraja's kritis became core Carnatic repertoire; no sole-founder claim.",
    "source": null,
    "year": 1800,
+   "yearConf": "推定",
+   "step": 18
+  },
+  {
+   "s": "PENTATONIC_SCALE",
+   "t": "YAYUE_CHINA",
+   "type": "可能にした",
+   "basis": "五音音階（宮商角徴羽）が中国雅楽の音組織の基盤となった。",
+   "basis_en": "The pentatonic scale formed the tonal basis of Chinese Yayue court ritual music.",
+   "source": null,
+   "year": -350,
+   "yearConf": "推定",
+   "step": 17
+  },
+  {
+   "s": "PENTATONIC_SCALE",
+   "t": "GUQIN",
+   "type": "可能にした",
+   "basis": "古琴の調弦と旋律体系は五音音階を基礎としている。",
+   "basis_en": "Guqin tuning and melody rely on the Chinese pentatonic scale system.",
+   "source": null,
+   "year": -350,
+   "yearConf": "推定",
+   "step": 17
+  },
+  {
+   "s": "GUQIN",
+   "t": "YAYUE_CHINA",
+   "type": "実現",
+   "basis": "古琴は礼楽・文人音楽の代表的楽器として中国雅楽圏で演奏された。",
+   "basis_en": "The guqin served as a flagship instrument within the Chinese ritual and literati music tradition.",
+   "source": null,
+   "year": -1000,
+   "yearConf": "推定",
+   "step": 17
+  },
+  {
+   "s": "YAYUE_CHINA",
+   "t": "TANGYUE",
+   "type": "系譜",
+   "basis": "周〜漢代の礼楽・宮廷音楽の伝統が隋唐代の宮廷音楽（唐楽）へ継承された。",
+   "basis_en": "Zhou-to-Han ritual court traditions fed into the Tang-dynasty court music system.",
+   "source": null,
+   "year": 618,
+   "yearConf": "推定",
+   "step": 17
+  },
+  {
+   "s": "TANGYUE",
+   "t": "GAGAKU",
+   "type": "系譜",
+   "basis": "遣唐使らによって唐代の宮廷音楽（唐楽）が日本に伝えられ、雅楽の左方として確立された。",
+   "basis_en": "Tang court music was transmitted to Japan and established as the left-side repertoire of gagaku.",
+   "source": null,
+   "year": 800,
+   "yearConf": "推定",
+   "step": 17
+  },
+  {
+   "s": "KOMAGAKU",
+   "t": "GAGAKU",
+   "type": "系譜",
+   "basis": "朝鮮半島三国（高句麗・百済・新羅）の音楽が日本に伝えられ、高麗楽として雅楽の右方に編入された。",
+   "basis_en": "Music from the Korean Three Kingdoms entered Japan as komagaku, the right-side repertoire of gagaku.",
+   "source": null,
+   "year": 800,
+   "yearConf": "推定",
+   "step": 17
+  },
+  {
+   "s": "YAYUE_CHINA",
+   "t": "JONGMYO_JERYEAK",
+   "type": "系譜",
+   "basis": "高麗経由で受容された宋代の雅楽・大晟楽を基礎に、朝鮮王朝世宗・世祖期に宗廟祭礼楽が整備された。",
+   "basis_en": "Jongmyo jeryeak synthesized Song-derived Chinese yayue transmitted through Goryeo with Korean court traditions.",
+   "source": null,
+   "year": 1464,
+   "yearConf": "確定",
+   "step": 17
+  },
+  {
+   "s": "GUZHENG",
+   "t": "KOTO_JAPAN",
+   "type": "系譜",
+   "basis": "中国の箏が奈良時代に日本へ伝わり、日本の雅楽・箏曲の箏となった。",
+   "basis_en": "The Chinese guzheng was transmitted to Japan in the Nara period and adapted into the koto.",
+   "source": null,
+   "year": 750,
+   "yearConf": "推定",
+   "step": 17
+  },
+  {
+   "s": "GUZHENG",
+   "t": "GAYAGEUM",
+   "type": "系譜",
+   "basis": "中国の箏を原型として伽耶で12弦の伽耶琴が形成されたと『三国史記』に記される。",
+   "basis_en": "According to the Samguk sagi, the gayageum was created in Gaya based on the Chinese guzheng.",
+   "source": null,
+   "year": 550,
+   "yearConf": "推定",
+   "step": 17
+  },
+  {
+   "s": "PIPA",
+   "t": "TANGYUE",
+   "type": "実現",
+   "basis": "四弦琵琶は唐楽合奏の花形楽器として宮廷音楽を支えた。",
+   "basis_en": "The four-stringed pipa was a core ensemble instrument in Tang court music.",
+   "source": null,
+   "year": 618,
+   "yearConf": "推定",
+   "step": 17
+  },
+  {
+   "s": "PIPA",
+   "t": "GAGAKU",
+   "type": "可能にした",
+   "basis": "唐から伝来した琵琶（楽琵琶）が雅楽の管絃・合奏に不可欠な役割を担った。",
+   "basis_en": "The Tang-transmitted biwa/pipa became an essential part of Japanese gagaku ensembles.",
+   "source": null,
+   "year": 800,
+   "yearConf": "推定",
+   "step": 17
+  },
+  {
+   "s": "GONGCHE_NOTATION",
+   "t": "KUNQU",
+   "type": "可能にした",
+   "basis": "工尺譜による記譜の普及が明代の崑曲の洗練・伝承を可能にした。",
+   "basis_en": "Gongche notation enabled the refinement and transmission of Ming-dynasty Kunqu opera.",
+   "source": null,
+   "year": 1540,
+   "yearConf": "推定",
+   "step": 17
+  },
+  {
+   "s": "GONGCHE_NOTATION",
+   "t": "PEKING_OPERA",
+   "type": "可能にした",
+   "basis": "京劇の唱段の伝承・記譜に工尺譜が用いられた。",
+   "basis_en": "Peking opera melodies were recorded and transmitted using gongche notation.",
+   "source": null,
+   "year": 1790,
+   "yearConf": "推定",
+   "step": 17
+  },
+  {
+   "s": "KUNQU",
+   "t": "PEKING_OPERA",
+   "type": "系譜",
+   "basis": "京劇は崑曲の声腔・演出技法を直接吸収しつつ徽班進京を経て形成された。",
+   "basis_en": "Peking opera absorbed vocal styles and staging conventions from Kunqu.",
+   "source": null,
+   "year": 1790,
+   "yearConf": "推定",
+   "step": 17
+  },
+  {
+   "s": "ERHU",
+   "t": "PEKING_OPERA",
+   "type": "実現",
+   "basis": "二胡と同系の擦弦楽器（京胡など）が京劇の伴奏（文場）の中核を担った。",
+   "basis_en": "Bowed fiddles related to the erhu tradition anchored Peking opera accompaniment.",
+   "source": null,
+   "year": 1790,
+   "yearConf": "推定",
+   "step": 17
+  },
+  {
+   "s": "ZHU_ZAIYU",
+   "t": "EQUAL_TEMPERAMENT",
+   "type": "発明",
+   "basis": "朱載堉は1584年の『律呂精義』で2の12乗根に基づく十二平均律（新法密率）を世界で最初に正確に算出した。",
+   "basis_en": "Zhu Zaiyu published the first exact mathematical calculation of twelve-tone equal temperament in 1584.",
+   "source": null,
+   "year": 1584,
+   "yearConf": "確定",
+   "step": 17
+  },
+  {
+   "s": "PENTATONIC_SCALE",
+   "t": "PANSORI",
+   "type": "可能にした",
+   "basis": "朝鮮伝統音楽の五音基盤の旋法（界麺調など）がパンソリの表現を支えた。",
+   "basis_en": "Pentatonic-based Korean modes underpinned the vocal expression of pansori.",
+   "source": null,
+   "year": 1700,
    "yearConf": "推定",
    "step": 17
   }

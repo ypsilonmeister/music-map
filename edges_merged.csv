@@ -389,3 +389,20 @@ DHRUPAD,HINDUSTANI_MUSIC,帰属,北インド古典声楽の形式。資料F。,W
 RAGA,DHRUPAD,可能にした,アーラープがラーガの旋律的性格を段階的に展開する。資料F。,W-574,1500,推定,The alap gradually unfolds the melodic character of a raga.
 TANPURA,RAGA,可能にした,持続する基準音がその演奏の音程関係を聞き取る手掛かりになる。歴史的起源の主張ではない。資料E。,W-574,1800,推定,The drone supports audible pitch relations in performed raga.
 TYAGARAJA,CARNATIC_MUSIC,帰属,クリティが主要レパートリーをなす。様式の単独創始者とはしない。資料G。,W-574,1800,推定,Tyagaraja's kritis became core Carnatic repertoire; no sole-founder claim.
+PENTATONIC_SCALE,YAYUE_CHINA,可能にした,五音音階（宮商角徴羽）が中国雅楽の音組織の基盤となった。,W-573,-350,推定,The pentatonic scale formed the tonal basis of Chinese Yayue court ritual music.
+PENTATONIC_SCALE,GUQIN,可能にした,古琴の調弦と旋律体系は五音音階を基礎としている。,W-573,-350,推定,Guqin tuning and melody rely on the Chinese pentatonic scale system.
+GUQIN,YAYUE_CHINA,実現,古琴は礼楽・文人音楽の代表的楽器として中国雅楽圏で演奏された。,W-573,-1000,推定,The guqin served as a flagship instrument within the Chinese ritual and literati music tradition.
+YAYUE_CHINA,TANGYUE,系譜,周〜漢代の礼楽・宮廷音楽の伝統が隋唐代の宮廷音楽（唐楽）へ継承された。,W-573,618,推定,Zhou-to-Han ritual court traditions fed into the Tang-dynasty court music system.
+TANGYUE,GAGAKU,系譜,遣唐使らによって唐代の宮廷音楽（唐楽）が日本に伝えられ、雅楽の左方として確立された。,W-573,800,推定,Tang court music was transmitted to Japan and established as the left-side repertoire of gagaku.
+KOMAGAKU,GAGAKU,系譜,朝鮮半島三国（高句麗・百済・新羅）の音楽が日本に伝えられ、高麗楽として雅楽の右方に編入された。,W-573,800,推定,"Music from the Korean Three Kingdoms entered Japan as komagaku, the right-side repertoire of gagaku."
+YAYUE_CHINA,JONGMYO_JERYEAK,系譜,高麗経由で受容された宋代の雅楽・大晟楽を基礎に、朝鮮王朝世宗・世祖期に宗廟祭礼楽が整備された。,W-573,1464,確定,Jongmyo jeryeak synthesized Song-derived Chinese yayue transmitted through Goryeo with Korean court traditions.
+GUZHENG,KOTO_JAPAN,系譜,中国の箏が奈良時代に日本へ伝わり、日本の雅楽・箏曲の箏となった。,W-573,750,推定,The Chinese guzheng was transmitted to Japan in the Nara period and adapted into the koto.
+GUZHENG,GAYAGEUM,系譜,中国の箏を原型として伽耶で12弦の伽耶琴が形成されたと『三国史記』に記される。,W-573,550,推定,"According to the Samguk sagi, the gayageum was created in Gaya based on the Chinese guzheng."
+PIPA,TANGYUE,実現,四弦琵琶は唐楽合奏の花形楽器として宮廷音楽を支えた。,W-573,618,推定,The four-stringed pipa was a core ensemble instrument in Tang court music.
+PIPA,GAGAKU,可能にした,唐から伝来した琵琶（楽琵琶）が雅楽の管絃・合奏に不可欠な役割を担った。,W-573,800,推定,The Tang-transmitted biwa/pipa became an essential part of Japanese gagaku ensembles.
+GONGCHE_NOTATION,KUNQU,可能にした,工尺譜による記譜の普及が明代の崑曲の洗練・伝承を可能にした。,W-573,1540,推定,Gongche notation enabled the refinement and transmission of Ming-dynasty Kunqu opera.
+GONGCHE_NOTATION,PEKING_OPERA,可能にした,京劇の唱段の伝承・記譜に工尺譜が用いられた。,W-573,1790,推定,Peking opera melodies were recorded and transmitted using gongche notation.
+KUNQU,PEKING_OPERA,系譜,京劇は崑曲の声腔・演出技法を直接吸収しつつ徽班進京を経て形成された。,W-573,1790,推定,Peking opera absorbed vocal styles and staging conventions from Kunqu.
+ERHU,PEKING_OPERA,実現,二胡と同系の擦弦楽器（京胡など）が京劇の伴奏（文場）の中核を担った。,W-573,1790,推定,Bowed fiddles related to the erhu tradition anchored Peking opera accompaniment.
+ZHU_ZAIYU,EQUAL_TEMPERAMENT,発明,朱載堉は1584年の『律呂精義』で2の12乗根に基づく十二平均律（新法密率）を世界で最初に正確に算出した。,W-573,1584,確定,Zhu Zaiyu published the first exact mathematical calculation of twelve-tone equal temperament in 1584.
+PENTATONIC_SCALE,PANSORI,可能にした,朝鮮伝統音楽の五音基盤の旋法（界麺調など）がパンソリの表現を支えた。,W-573,1700,推定,Pentatonic-based Korean modes underpinned the vocal expression of pansori.
