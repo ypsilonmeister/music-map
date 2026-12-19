@@ -1,0 +1,111 @@
+W-575 音楽マップ⑥-3 マカーム圏とアフリカの拡充（かなめ）
+
+
+
+新規14ノード・19エッジ。分野はすべて「民族・伝統」。
+
+
+
+■ ノードTSV（15列）
+
+id	名前	分野	一言	発見年	年確度	出所W番号	wiki	name_en	desc_en	epoch	nobel	wiki_en	epoch_en	nobel_en
+
+OUD	ウード（技法）	民族・伝統	中東の短いネックでフレットのないリュート型撥弦楽器。マカームを奏でる中心楽器。年はアラブ世界での普及期の代理値。	700	推定	W-575	ウード	Oud	Short-necked, fretless lute of the Middle East and the central instrument for playing maqam. The year is a proxy for its spread in the Arab world.			Oud		
+
+IQA	イーカー（技法）	民族・伝統	アラブ音楽の拍節周期の型（イーカーアート）。年はファーラービーら中世アラブの理論書の時代の代理値。	900	推定	W-575		Iqa' (Arabic rhythmic cycles)	The rhythmic cycles (iqa'at) of Arabic music. The year is a proxy for the age of medieval Arabic treatises such as al-Farabi's.			Rhythm in Arabic music		
+
+TAQSIM	タクスィーム（技法）	民族・伝統	マカームの中で拍節を置かずに旋律を即興する前奏。年はカンテミールの記述の時代の代理値で、実践はそれより古い。	1700	推定	W-575		Taqsim	Unmetered melodic improvisation within a maqam, usually as a prelude. The year is a proxy for Cantemir's description; the practice is older.			Taqsim		
+
+KITAB_AL_ADWAR	『キターブ・アル＝アドワール』（作品）	民族・伝統	サフィー・アッディーンの理論書。1オクターブ17分割の音程で旋法を「周期（アドワール）」として体系化した。13世紀半ばの成立で、1252は代理値。	1252	推定	W-575		Kitab al-Adwar	Treatise by Safi al-Din al-Urmawi that systematised the modes as cycles (adwar) using a 17-step division of the octave. Mid-13th century; 1252 is a proxy.			Safi al-Din al-Urmawi		
+
+OTTOMAN_COURT_MUSIC	オスマン宮廷音楽（様式）	民族・伝統	マカム（旋法）とウスール（拍節周期）に基づくオスマン帝国宮廷の芸術音楽。16世紀の宮廷での展開期を代理値にする。	1500	推定	W-575		Ottoman court music	Art music of the Ottoman court built on makam (mode) and usul (rhythmic cycle). The year is a proxy for its 16th-century development at court.					
+
+NEY	ネイ（技法）	民族・伝統	葦で作る端吹きの縦笛。オスマン宮廷の合奏とメヴレヴィー教団の儀礼音楽の中心的な管楽器。年は宮廷音楽の代理値で、楽器自体はより古い。	1500	推定	W-575		Ney	End-blown reed flute, a central wind instrument of Ottoman court ensembles and Mevlevi ritual music. The year is a proxy tied to court music; the instrument itself is older.					
+
+CANTEMIR	ディミトリエ・カンテミール（人物）	民族・伝統	モルダヴィア公で文人。イスタンブル滞在中にオスマン音楽の理論書を著し、独自の文字記譜で宮廷の器楽曲を書き留めた。	1673	確定	W-575	ディミトリエ・カンテミール	Dimitrie Cantemir	Moldavian prince and scholar who, while in Istanbul, wrote a treatise on Ottoman music and notated court instrumental pieces in his own letter notation.			Dimitrie Cantemir		
+
+CANTEMIR_NOTATION	カンテミール記譜法（技法）	民族・伝統	文字と数字でオスマン宮廷の器楽曲を書き留めた記譜法。数百曲が残った。年は理論書の成立期（1700年頃）の代理値。	1700	推定	W-575		Cantemir notation	Letter-and-number notation in which Cantemir recorded Ottoman court instrumental pieces; several hundred survive. The year is a proxy for his treatise (c. 1700).					
+
+SHASHMAQAM	シャシュマカーム（様式）	民族・伝統	ブハラを中心に発達した中央アジアの「六つのマカーム」による大型組曲。18世紀の宮廷での形成期を代理値にする。	1750	推定	W-575		Shashmaqam	Central Asian cycle of large suites on the 'six maqams', developed chiefly in Bukhara. The year is a proxy for its 18th-century courtly formation.			Shashmaqam		
+
+DASTGAH	ダストガーフ（様式）	民族・伝統	ペルシア古典音楽の旋法体系。19世紀のカージャール朝期にマカーム体系から移行して標準化された。1850は代理値。	1850	推定	W-575		Dastgah	The modal system of Persian art music, standardised in the 19th century (Qajar era) after the transition from the maqam system. 1850 is a proxy.			Dastgah		
+
+AM_JONES	A・M・ジョーンズ（人物）	民族・伝統	英国の宣教師・民族音楽学者。エウェの舞踊打楽器音楽を全パートそろえて精密に採譜した。	1889	確定	W-575		A. M. Jones	English missionary and ethnomusicologist who transcribed Ewe dance drumming in full, part by part.			Arthur Morris Jones		
+
+STUDIES_AFRICAN_MUSIC	『アフリカ音楽研究』（作品）	民族・伝統	ジョーンズの2巻本（1959）。エウェ舞踊音楽の各パートを共通の時間軸の総譜で示した。	1959	確定	W-575		Studies in African Music	A. M. Jones's two-volume study (1959), presenting every part of Ewe dance music in full score on a common time grid.					
+
+GANKOGUI	ガンコグイ（技法）	民族・伝統	エウェの二連の鉄製ベル。繰り返す打奏の周期（タイムライン）で合奏の基準線を示す。年はジョーンズの記録年の代理値。	1959	推定	W-575		Gankogui	Ewe double iron bell whose repeating timeline pattern gives the ensemble its reference line. The year is a proxy from Jones's record.					
+
+ATSIMEVU	アツィメヴ（技法）	民族・伝統	エウェ合奏の長胴の親太鼓。奏者が合図と変奏で舞踊と他のパートを導く。年はジョーンズの記録年の代理値。	1959	推定	W-575		Atsimevu	Tall master drum of the Ewe ensemble; its player leads dancers and other parts with signals and variations. The year is a proxy from Jones's record.					
+
+
+
+■ エッジTSV（8列）
+
+始点	終点	種別	根拠	出所W番号	関係発見年	年確度	basis_en
+
+OUD	MAQAM	実現	ウードはマカームを奏でる中心楽器で、キンディーやファーラービーら中世アラブの理論家はウードの指板上の位置で音程を説明した。	W-575	950	推定	The oud is the main instrument for maqam, and medieval Arab theorists such as al-Kindi and al-Farabi explained intervals by positions on its fingerboard.
+
+MAQAM	TAQSIM	可能にした	タクスィームはマカームの音列と特徴的な句を手掛かりに旋律を展開する即興で、マカームの枠組みを前提にする。	W-575	1700	推定	Taqsim unfolds a melody from a maqam's scale and characteristic phrases, so it presupposes the maqam framework.
+
+OUD	TAQSIM	実現	タクスィームはウードの独奏で奏される代表的な形の一つ。	W-575	1700	推定	Solo oud is one of the standard media for taqsim.
+
+NEY	TAQSIM	実現	オスマン音楽ではネイの独奏によるタクスィームが典型的な即興の形。	W-575	1700	推定	In Ottoman music, the ney solo is a typical vehicle for taqsim.
+
+AL_FARABI	IQA	確立	ファーラービーの『音楽大典』は旋律と並んでイーカー（拍節周期）を理論的に論じた。	W-575	950	推定	Al-Farabi's Great Book of Music treats iqa' (rhythmic cycles) theoretically alongside melody.
+
+MAQAM	KITAB_AL_ADWAR	系譜	ファーラービー以来のアラブ音楽理論を受け、サフィー・アッディーンが旋法を17分割の音程による周期として体系化した。	W-575	1252	推定	Building on Arabic theory since al-Farabi, Safi al-Din systematised the modes as cycles over a 17-step octave.
+
+MAQAM	OTTOMAN_COURT_MUSIC	系譜	オスマン宮廷音楽はマカーム（トルコ語でマカム）の体系を旋律の枠組みとして受け継いだ。	W-575	1500	推定	Ottoman court music inherited the maqam (Turkish makam) system as its melodic framework.
+
+IQA	OTTOMAN_COURT_MUSIC	系譜	オスマン音楽のウスール（拍節周期）は、イーカーを論じたアラブ・ペルシアの周期理論の流れを受ける。	W-575	1500	推定	The Ottoman usul (rhythmic cycles) continue the Arabic-Persian theory of rhythmic cycles that discussed iqa'.
+
+NEY	OTTOMAN_COURT_MUSIC	実現	ネイは宮廷合奏とメヴレヴィー教団の儀礼音楽の中心的な管楽器。	W-575	1500	推定	The ney is a central wind instrument of court ensembles and Mevlevi ritual music.
+
+CANTEMIR	CANTEMIR_NOTATION	発明	カンテミールは1700年頃の理論書で、文字と数字による独自の記譜法を考案した。	W-575	1700	推定	In his treatise of around 1700, Cantemir devised his own letter-and-number notation.
+
+CANTEMIR_NOTATION	OTTOMAN_COURT_MUSIC	可能にした	口伝えが中心だった宮廷の器楽曲が書き留められ、17世紀末の曲目が後世に伝わった。	W-575	1700	推定	It wrote down court instrumental pieces that had been transmitted mainly orally, preserving the late-17th-century repertoire.
+
+MAQAM	SHASHMAQAM	系譜	シャシュマカームは「六つのマカーム」を意味し、マカームを単位に組曲を構成する。	W-575	1750	推定	Shashmaqam means 'six maqams' and builds its suites with the maqam as the unit.
+
+MAQAM	DASTGAH	系譜	ダストガーフは19世紀にペルシア音楽がマカーム体系から移行して標準化された旋法体系。	W-575	1850	推定	The dastgah system was standardised in the 19th century as Persian music moved away from the maqam system.
+
+AM_JONES	STUDIES_AFRICAN_MUSIC	制作	ジョーンズが著した2巻本。	W-575	1959	確定	Written by A. M. Jones in two volumes.
+
+STUDIES_AFRICAN_MUSIC	EWE_CROSS_RHYTHM	確立	各パートを共通の時間軸の総譜で示し、エウェの交差リズムを書かれた記述として体系的に示した。既存ノードの1959はこの記録の年。	W-575	1959	確定	By scoring every part on a common time grid, it set out Ewe cross-rhythm systematically in writing; the existing node's 1959 is the year of this record.
+
+STUDIES_AFRICAN_MUSIC	EWE_DANCE_DRUMMING	確立	エウェの舞踊打楽器音楽の複数の演目を総譜として記録した。既存ノードの1959はこの記録の年。	W-575	1959	確定	It recorded several Ewe dance-drumming pieces in full score; the existing node's 1959 is the year of this record.
+
+GANKOGUI	EWE_CROSS_RHYTHM	可能にした	ベルの繰り返す周期が基準線になり、各太鼓のパートがそれに対してずれて重なることで交差リズムが聞こえる。	W-575	1959	推定	The bell's repeating cycle is the reference line against which each drum part is offset, making the cross-rhythm audible.
+
+GANKOGUI	EWE_DANCE_DRUMMING	実現	ガンコグイはエウェの舞踊伴奏の合奏に欠かせない基準楽器。	W-575	1959	推定	The gankogui is the indispensable timekeeping instrument of Ewe dance ensembles.
+
+ATSIMEVU	EWE_DANCE_DRUMMING	実現	親太鼓の合図と変奏が舞踊と合奏の展開を導く。	W-575	1959	推定	The master drum's signals and variations lead the dance and the ensemble.
+
+
+
+保留（線を引かなかったもの）
+
+- サフィー・アッディーン（人物）: 生年は1216年頃とされ確かな年ではないため、人物ノードは置かず、著作『キターブ・アル＝アドワール』（作品）で代えた。人物ノードにするなら生年の確定が要る。
+
+- コラ（技法）・ムビラ（技法）・ドゥンドゥン（技法）・バタドラム（技法）・グリオの伝承（様式）: 既存のエウェ2件とは地域・民族が異なり、記録のある系譜・帰属の線が無い（似ているだけの線になる）。内部ではコラ→グリオの伝承（実現）、ドゥンドゥン・バタ→ヨルバの太鼓音楽（実現）が引けるが、どれも既存ノードへつながらないため今回は置かない。マンデ／ヨルバ／ショナの拠点となる様式ノードを立てるラウンドで扱うのがよい。
+
+- グリオの伝承→ブルース: 起源説は学説が分かれ、記録で確かめられないため引かない。
+
+- スティーヴ・ライヒ『ドラミング』（1971）←エウェの交差リズム: ライヒは1970年にガーナでエウェの太鼓を学んだことが知られており根拠はあるが、分野が現代音楽で本ラウンドの範囲外。別ラウンドの候補。
+
+- ウード→ヨーロッパのリュート: 既存にリュートのノードが無い。
+
+- 『キターブ・アル＝アドワール』→シャシュマカーム／ダストガーフの直接線: 中間の伝承の記録を確かめていないため、マカーム経由の系譜にとどめた。
+
+- ジョーンズ『アフリカとインドネシア』（1964）の木琴伝播説→ガムラン: 学界で否定的に扱われており引かない。
+
+- タクスィームの年1700: カンテミールの記述を代理値にしたもので、実践の始まりではない。
+
+
+
+確認した既存ID（公開 data.json、2026-12-19 12時台取得、303ノード・407エッジ）: MAQAM、AL_FARABI、EWE_CROSS_RHYTHM、EWE_DANCE_DRUMMING、GREEK_MODES（MAQAM の既存入力）。新規14 IDの重複なしを確認（OUD・IQA・TAQSIM・KITAB_AL_ADWAR・OTTOMAN_COURT_MUSIC・NEY・CANTEMIR・CANTEMIR_NOTATION・SHASHMAQAM・DASTGAH・AM_JONES・STUDIES_AFRICAN_MUSIC・GANKOGUI・ATSIMEVU）。依頼文の「273ノード・370エッジ」は公開データでは303・407に増えていた。
+
+検証: 全14ノードが既存ノードへ連結、エッジ種別は8種のみ（スクリプトで確認）。生年・刊行年は英語版ウィキペディアの要約で照合（ジョーンズ1889〜1980、ダストガーフの19世紀標準化、シャシュマカーム）。カンテミールの生年1673は広く一致する記載によるもので、このラウンドでは要約で照合していない。ウィキ欄は記事の存在を確かめたものだけ記入。
+
+

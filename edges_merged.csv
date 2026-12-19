@@ -406,3 +406,22 @@ KUNQU,PEKING_OPERA,系譜,京劇は崑曲の声腔・演出技法を直接吸収
 ERHU,PEKING_OPERA,実現,二胡と同系の擦弦楽器（京胡など）が京劇の伴奏（文場）の中核を担った。,W-573,1790,推定,Bowed fiddles related to the erhu tradition anchored Peking opera accompaniment.
 ZHU_ZAIYU,EQUAL_TEMPERAMENT,発明,朱載堉は1584年の『律呂精義』で2の12乗根に基づく十二平均律（新法密率）を世界で最初に正確に算出した。,W-573,1584,確定,Zhu Zaiyu published the first exact mathematical calculation of twelve-tone equal temperament in 1584.
 PENTATONIC_SCALE,PANSORI,可能にした,朝鮮伝統音楽の五音基盤の旋法（界麺調など）がパンソリの表現を支えた。,W-573,1700,推定,Pentatonic-based Korean modes underpinned the vocal expression of pansori.
+OUD,MAQAM,実現,ウードはマカームを奏でる中心楽器で、キンディーやファーラービーら中世アラブの理論家はウードの指板上の位置で音程を説明した。,W-575,950,推定,"The oud is the main instrument for maqam, and medieval Arab theorists such as al-Kindi and al-Farabi explained intervals by positions on its fingerboard."
+MAQAM,TAQSIM,可能にした,タクスィームはマカームの音列と特徴的な句を手掛かりに旋律を展開する即興で、マカームの枠組みを前提にする。,W-575,1700,推定,"Taqsim unfolds a melody from a maqam's scale and characteristic phrases, so it presupposes the maqam framework."
+OUD,TAQSIM,実現,タクスィームはウードの独奏で奏される代表的な形の一つ。,W-575,1700,推定,Solo oud is one of the standard media for taqsim.
+NEY,TAQSIM,実現,オスマン音楽ではネイの独奏によるタクスィームが典型的な即興の形。,W-575,1700,推定,"In Ottoman music, the ney solo is a typical vehicle for taqsim."
+AL_FARABI,IQA,確立,ファーラービーの『音楽大典』は旋律と並んでイーカー（拍節周期）を理論的に論じた。,W-575,950,推定,Al-Farabi's Great Book of Music treats iqa' (rhythmic cycles) theoretically alongside melody.
+MAQAM,KITAB_AL_ADWAR,系譜,ファーラービー以来のアラブ音楽理論を受け、サフィー・アッディーンが旋法を17分割の音程による周期として体系化した。,W-575,1252,推定,"Building on Arabic theory since al-Farabi, Safi al-Din systematised the modes as cycles over a 17-step octave."
+MAQAM,OTTOMAN_COURT_MUSIC,系譜,オスマン宮廷音楽はマカーム（トルコ語でマカム）の体系を旋律の枠組みとして受け継いだ。,W-575,1500,推定,Ottoman court music inherited the maqam (Turkish makam) system as its melodic framework.
+IQA,OTTOMAN_COURT_MUSIC,系譜,オスマン音楽のウスール（拍節周期）は、イーカーを論じたアラブ・ペルシアの周期理論の流れを受ける。,W-575,1500,推定,The Ottoman usul (rhythmic cycles) continue the Arabic-Persian theory of rhythmic cycles that discussed iqa'.
+NEY,OTTOMAN_COURT_MUSIC,実現,ネイは宮廷合奏とメヴレヴィー教団の儀礼音楽の中心的な管楽器。,W-575,1500,推定,The ney is a central wind instrument of court ensembles and Mevlevi ritual music.
+CANTEMIR,CANTEMIR_NOTATION,発明,カンテミールは1700年頃の理論書で、文字と数字による独自の記譜法を考案した。,W-575,1700,推定,"In his treatise of around 1700, Cantemir devised his own letter-and-number notation."
+CANTEMIR_NOTATION,OTTOMAN_COURT_MUSIC,可能にした,口伝えが中心だった宮廷の器楽曲が書き留められ、17世紀末の曲目が後世に伝わった。,W-575,1700,推定,"It wrote down court instrumental pieces that had been transmitted mainly orally, preserving the late-17th-century repertoire."
+MAQAM,SHASHMAQAM,系譜,シャシュマカームは「六つのマカーム」を意味し、マカームを単位に組曲を構成する。,W-575,1750,推定,Shashmaqam means 'six maqams' and builds its suites with the maqam as the unit.
+MAQAM,DASTGAH,系譜,ダストガーフは19世紀にペルシア音楽がマカーム体系から移行して標準化された旋法体系。,W-575,1850,推定,The dastgah system was standardised in the 19th century as Persian music moved away from the maqam system.
+AM_JONES,STUDIES_AFRICAN_MUSIC,制作,ジョーンズが著した2巻本。,W-575,1959,確定,Written by A. M. Jones in two volumes.
+STUDIES_AFRICAN_MUSIC,EWE_CROSS_RHYTHM,確立,各パートを共通の時間軸の総譜で示し、エウェの交差リズムを書かれた記述として体系的に示した。既存ノードの1959はこの記録の年。,W-575,1959,確定,"By scoring every part on a common time grid, it set out Ewe cross-rhythm systematically in writing; the existing node's 1959 is the year of this record."
+STUDIES_AFRICAN_MUSIC,EWE_DANCE_DRUMMING,確立,エウェの舞踊打楽器音楽の複数の演目を総譜として記録した。既存ノードの1959はこの記録の年。,W-575,1959,確定,It recorded several Ewe dance-drumming pieces in full score; the existing node's 1959 is the year of this record.
+GANKOGUI,EWE_CROSS_RHYTHM,可能にした,ベルの繰り返す周期が基準線になり、各太鼓のパートがそれに対してずれて重なることで交差リズムが聞こえる。,W-575,1959,推定,"The bell's repeating cycle is the reference line against which each drum part is offset, making the cross-rhythm audible."
+GANKOGUI,EWE_DANCE_DRUMMING,実現,ガンコグイはエウェの舞踊伴奏の合奏に欠かせない基準楽器。,W-575,1959,推定,The gankogui is the indispensable timekeeping instrument of Ewe dance ensembles.
+ATSIMEVU,EWE_DANCE_DRUMMING,実現,親太鼓の合図と変奏が舞踊と合奏の展開を導く。,W-575,1959,推定,The master drum's signals and variations lead the dance and the ensemble.
