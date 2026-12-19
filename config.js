@@ -26,6 +26,13 @@ export const EDGE_STYLES = {
 export const BACKGROUND_TEXTURE = { src: 'bg_texture.png', opacity: 0.15, tile: 256 };
 export const UI_CSS = 'ui.css';
 export const LINEAGE_TYPES = ['系譜', '師弟', '確立', '可能にした']; // 系譜の道でたどる辺の種別
+export const CROSS_MAP_LINKS = {
+  'AL_FARABI': { map: 'philosophy-map', node: 'AL_FARABI' },
+  'TABULA_RASA': { map: 'philosophy-map', node: 'TABULA_RASA' },
+};
+export const CROSS_MAP_NAMES = {
+  'philosophy-map': { ja: '思想と哲学の関連地図', en: 'Map of Philosophy' },
+};
 
 export const STORAGE_KEY = 'music-map:lang';
 
