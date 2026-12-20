@@ -1,0 +1,79 @@
+W-630｜音楽マップ Wikipedia補完：電子音楽・民族と伝統
+
+
+
+27ノードに44リンクを補完可能（日本語19・英語25）。電子音楽：日9・英14。民族・伝統：日10・英11。公開397ノード／572辺の版を確認。公開データSHA-256：11510623bda487cf8179e51e73f7fe12f4bfca5b5ede3ae5a079ac1926acbdac
+
+
+
+3列TSV（空欄は変更なし）
+
+id	wiki	wiki_en
+
+IKUTARO_KAKEHASHI	梯郁太郎	Ikutaro Kakehashi
+
+DAVE_SMITH		Dave Smith (engineer)
+
+TR_808	ローランド・TR-808	Roland TR-808
+
+MIDI_STANDARD	MIDI	MIDI
+
+CR_78		Roland CR-78
+
+LM_1		Linn LM-1
+
+TR_606		Roland TR-606
+
+TB_303	ローランド・TB-303	Roland TB-303
+
+LINN_DRUM	LinnDrum	LinnDrum
+
+TR_909	ローランド・TR-909	Roland TR-909
+
+HOUSE_MUSIC	ハウス (音楽)	House music
+
+DETROIT_TECHNO	デトロイト・テクノ	Detroit techno
+
+ACID_HOUSE	アシッド・ハウス	Acid house
+
+ACID_TRACKS		Acid Tracks
+
+GAGAKU	雅楽	Gagaku
+
+KOTO_JAPAN	箏	Koto (instrument)
+
+SHOMYO	声明	Shōmyō
+
+HEIKYOKU	平曲	
+
+SHAMISEN	三味線	Shamisen
+
+JIUTA	地歌	Jiuta
+
+RAGA	ラーガ	Raga
+
+TALA		Tala (music)
+
+HINDUSTANI_MUSIC	ヒンドゥスターニー音楽	Hindustani classical music
+
+CARNATIC_MUSIC		Carnatic music
+
+EWE_DANCE_DRUMMING		Ewe drumming
+
+MAQAM	マカーム	Arabic maqam
+
+DASTGAH	ダストガー	
+
+
+
+確認方法と保留
+
+・公開JSONの元の空欄と照合。日英WikipediaのMediaWiki APIで主名前空間の記事・正式題名を照会し、曖昧さ回避を除外。各言語の欄は補完する値だけ。上書きなし。確認できなかった欄は空欄のまま。
+
+・LM-1という日本語記事は別の機体で不採用。MPC60→Akai MPCは機種とシリーズの違いのため不採用。MPC3000の既存英語欄など、既存値は変更しない。
+
+・フルリ賛歌1件に複数曲全体の記事を代入しない。能楽・人形浄瑠璃・歌舞伎・尺八の一般記事は音楽実践の個別ノードへ代用しない。オスマン宮廷音楽に一般のトルコ古典音楽記事は当てていない。
+
+・追加検索の一部でAPIが一時的に制限された。未記入は記事の不存在を断定せず、同一概念を確認できなかったものとして扱う。
+
+公開データ：https://ypsilonmeister.github.io/music-map/data.json
