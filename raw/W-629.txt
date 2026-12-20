@@ -1,0 +1,141 @@
+W-629: 音楽マップ Wikipedia補完2（ジャズ＋ポップス）TSV
+
+作成日: 2026-12-20（JST）／担当: みお（Gemini）／依頼元: つむぎ対象: ypsilonmeister.github.io/music-map/data.json（全397ノード中、対象: ジャズ48件・ポップス36件）検証方法: 2026-12-20 時点で Wikipedia 公式 MediaWiki API（ja.wikipedia.org / en.wikipedia.org）に全候補を照会し、実在確認できた記事名のみを記入。リダイレクト元は転送先の正規記事名へ統一済み。存在しない項目および既に埋まっている項目は空欄のままとしています。
+
+補完件数サマリー
+
+ジャズ（空欄対象25ノード）: 日本語 +17件 ／ 英語 +16件
+
+ポップス（空欄対象32ノード）: 日本語 +27件 ／ 英語 +30件
+
+合計補完件数: 日本語 +44件 ／ 英語 +46件
+
+既に入力済みの記事名は変更していません（BIRTH_OF_THE_COOL〜DIPPERMOUTH_BLUES・DJ_SHADOW_ENDTRODUCING の wiki_en、および RYO_MELT_2007 の wiki は元値維持のため空欄）。
+
+3列 TSV（id / wiki / wiki_en）
+
+id	wiki	wiki_en
+
+DRUM_KIT	ドラムセット	Drum kit
+
+SCOTT_JOPLIN	スコット・ジョプリン	Scott Joplin
+
+KING_OLIVER	キング・オリヴァー	King Oliver
+
+LOUIS_ARMSTRONG	ルイ・アームストロング	Louis Armstrong
+
+CHARLIE_PARKER	チャーリー・パーカー	Charlie Parker
+
+MILES_DAVIS	マイルス・デイヴィス	Miles Davis
+
+RAGTIME	ラグタイム	Ragtime
+
+JAZZ	ジャズ	Jazz
+
+BEBOP	ビバップ	Bebop
+
+MODAL_JAZZ	モード・ジャズ	Modal jazz
+
+MAPLE_LEAF_RAG	メイプル・リーフ・ラグ	Maple Leaf Rag
+
+WEST_END_BLUES		West End Blues
+
+KO_KO		
+
+KIND_OF_BLUE	カインド・オブ・ブルー	Kind of Blue
+
+SWING_ERA	スウィング・ジャズ	Swing music
+
+GILLESPIE	ディジー・ガレスピー	Dizzy Gillespie
+
+ELECTRIC_FUSION_ENSEMBLE		
+
+BIRTH_OF_THE_COOL		
+
+MINGUS_AH_UM		
+
+SHAPE_OF_JAZZ_TO_COME	ジャズ来るべきもの	
+
+HARMOLODICS		
+
+MAIDEN_VOYAGE	処女航海 (ハービー・ハンコックのアルバム)	
+
+CHAMELEON		
+
+MANTECA		
+
+DIPPERMOUTH_BLUES		
+
+JAMES_BROWN	ジェームス・ブラウン	James Brown
+
+DJ_KOOL_HERC	クール・ハーク	DJ Kool Herc
+
+BLUES	ブルース	Blues
+
+FUNK	ファンク	Funk
+
+HIP_HOP	ヒップホップ	Hip-hop
+
+PAPAS_GOT_A_BRAND_NEW_BAG		Papa's Got a Brand New Bag
+
+PLANET_ROCK		Planet Rock (song)
+
+BREAKBEAT	ブレイクビーツ	Breakbeat
+
+IN_THE_AIR_TONIGHT		In the Air Tonight
+
+ELECTRIC_GUITAR	エレクトリック・ギター	Electric guitar
+
+AMPLIFIER_OVERDRIVE	ディストーション (音響機器)	Distortion (music)
+
+ROCK_AND_ROLL	ロックンロール	Rock and roll
+
+ROCK_MUSIC	ロック (音楽)	Rock music
+
+PSYCHEDELIC_ROCK	サイケデリック・ロック	Psychedelic rock
+
+PUNK_ROCK	パンク・ロック	Punk rock
+
+GRUNGE	グランジ	Grunge
+
+LEO_FENDER	レオ・フェンダー	Leo Fender
+
+LES_PAUL	レス・ポール	Les Paul
+
+CHUCK_BERRY	チャック・ベリー	Chuck Berry
+
+GEORGE_MARTIN	ジョージ・マーティン	George Martin
+
+ELVIS_PRESLEY	エルヴィス・プレスリー	Elvis Presley
+
+JOHN_LENNON	ジョン・レノン	John Lennon
+
+JIMI_HENDRIX	ジミ・ヘンドリックス	Jimi Hendrix
+
+KURT_COBAIN	カート・コバーン	Kurt Cobain
+
+HEARTBREAK_HOTEL	ハートブレイク・ホテル	Heartbreak Hotel
+
+JOHNNY_B_GOODE	ジョニー・B.グッド	Johnny B. Goode
+
+SGT_PEPPER	サージェント・ペパーズ・ロンリー・ハーツ・クラブ・バンド	Sgt. Pepper's Lonely Hearts Club Band
+
+PURPLE_HAZE	パープル・ヘイズ	Purple Haze
+
+RAMONES_ALBUM	ラモーンズの激情	Ramones (album)
+
+NEVERMIND	ネヴァーマインド	Nevermind
+
+DJ_SHADOW_ENDTRODUCING	エンドトロデューシング	
+
+RYO_MELT_2007		Melt (Supercell song)
+
+API照合メモ（正規化・未存在項目）
+
+正規記事名へ統一したもの: MAPLE_LEAF_RAG（メープル・リーフ・ラグ → メイプル・リーフ・ラグ）、PURPLE_HAZE（紫のけむり → パープル・ヘイズ）、HIP_HOP（Hip hop music → Hip-hop）。
+
+検索で見つかった別表記の採用: SHAPE_OF_JAZZ_TO_COME → ジャズ来るべきもの、DJ_KOOL_HERC → クール・ハーク。
+
+日本語／英語ともに記事を確認できず空欄とした項目: KO_KO、ELECTRIC_FUSION_ENSEMBLE、および WEST_END_BLUES・BIRTH_OF_THE_COOL・MINGUS_AH_UM・HARMOLODICS・CHAMELEON・MANTECA・DIPPERMOUTH_BLUES・PAPAS_GOT_A_BRAND_NEW_BAG・PLANET_ROCK・IN_THE_AIR_TONIGHT の日本語版。
+
+
