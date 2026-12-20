@@ -1,0 +1,211 @@
+音楽マップ Wikipedia補完1 クラシック＋理論
+
+
+
+■ TSV（id／wiki／wiki_en）— 空欄の補完のみ。80行。日本語77件、英語52件。
+
+
+
+id	wiki	wiki_en
+
+RHYTHM	リズム	Rhythm
+
+MELODY	メロディ	Melody
+
+HARMONY	和声	Harmony
+
+PYTHAGOREAN_TUNING	ピタゴラス音律	Pythagorean tuning
+
+STAFF_NOTATION	五線譜	Staff (music)
+
+COUNTERPOINT	対位法	Counterpoint
+
+WELL_TEMPERAMENT	ウェル・テンペラメント	Well temperament
+
+EQUAL_TEMPERAMENT	平均律	Equal temperament
+
+PYTHAGORAS	ピタゴラス	Pythagoras
+
+GUIDO	グイード・ダレッツォ	Guido of Arezzo
+
+BACH	ヨハン・ゼバスティアン・バッハ	Johann Sebastian Bach
+
+GREGORIAN_CHANT	グレゴリオ聖歌	Gregorian chant
+
+BAROQUE_MUSIC	バロック音楽	Baroque music
+
+WELL_TEMPERED_CLAVIER	平均律クラヴィーア曲集	The Well-Tempered Clavier
+
+SYNCOPATION_SWING	シンコペーション	Syncopation
+
+BLUE_NOTE_SCALE	ブルー・ノート・スケール	Blues scale
+
+MENSURAL_NOTATION	計量記譜法	Mensural notation
+
+PHILIPPE_DE_VITRY		Philippe de Vitry
+
+ARS_NOVA	アルス・ノーヴァ	Ars nova
+
+FRESCOBALDI	ジローラモ・フレスコバルディ	Girolamo Frescobaldi
+
+FROBERGER	ヨハン・ヤーコプ・フローベルガー	Johann Jakob Froberger
+
+DANCE_SUITE	組曲	Suite (music)
+
+BACH_CELLO_SUITES	無伴奏チェロ組曲	Cello Suites (Bach)
+
+METRONOME	メトロノーム	Metronome
+
+RIMSKY_KORSAKOV	ニコライ・リムスキー＝コルサコフ	Nikolai Rimsky-Korsakov
+
+STRAVINSKY	イーゴリ・ストラヴィンスキー	Igor Stravinsky
+
+RITE_OF_SPRING	春の祭典	The Rite of Spring
+
+HAYDN	フランツ・ヨーゼフ・ハイドン	
+
+SALIERI	アントニオ・サリエリ	
+
+BEETHOVEN	ルートヴィヒ・ヴァン・ベートーヴェン	
+
+CZERNY	カール・チェルニー	
+
+ROMANTIC_MUSIC	ロマン派音楽	
+
+SCHUBERT	フランツ・シューベルト	
+
+GERMAN_LIED	歌曲	
+
+GRETCHEN_AM_SPINNRADE	糸をつむぐグレートヒェン	
+
+WINTERREISE	冬の旅	
+
+WIECK	フリードリヒ・ヴィーク	
+
+SCHUMANN	ロベルト・シューマン	
+
+DICHTERLIEBE	詩人の恋	
+
+JOHN_FIELD	ジョン・フィールド	
+
+NOCTURNE	夜想曲	
+
+ELSNER	ユゼフ・エルスネル	
+
+CHOPIN	フレデリック・ショパン	
+
+CHOPIN_ETUDES_OP10	練習曲 (ショパン)	
+
+LISZT	フランツ・リスト	
+
+SYMPHONIC_POEM	交響詩	
+
+LES_PRELUDES	前奏曲 (リスト)	
+
+BERLIOZ	エクトル・ベルリオーズ	
+
+SYMPHONIE_FANTASTIQUE	幻想交響曲	
+
+MARXSEN	エドゥアルト・マルクスゼン	
+
+BRAHMS	ヨハネス・ブラームス	
+
+BRAHMS_SYMPHONY_1	交響曲第1番 (ブラームス)	
+
+ZARLINO	ジョゼッフォ・ツァルリーノ	Gioseffo Zarlino
+
+TRIAD_THEORY	三和音	Triad (music)
+
+BASSO_CONTINUO	通奏低音	Figured bass
+
+MONTEVERDI	クラウディオ・モンテヴェルディ	Claudio Monteverdi
+
+SECONDA_PRATICA	第二作法	Seconda pratica
+
+MAJOR_MINOR_TONALITY	調性音楽	Tonality
+
+RAMEAU	ジャン＝フィリップ・ラモー	Jean-Philippe Rameau
+
+TRAITE_DE_L_HARMONIE	自然の諸原理に還元された和声論	Traité de l'harmonie réduite à ses principes naturels
+
+HUGO_RIEMANN	フーゴ・リーマン	Hugo Riemann
+
+FUNCTIONAL_HARMONY	機能和声理論	Function (music)
+
+CLASSICAL_STYLE	古典派音楽	Classical period (music)
+
+WAGNER	リヒャルト・ワーグナー	Richard Wagner
+
+TRISTAN_UND_ISOLDE	トリスタンとイゾルデ (楽劇)	Tristan und Isolde
+
+CHROMATIC_HARMONY		Chromaticism
+
+DEBUSSY	クロード・ドビュッシー	Claude Debussy
+
+PRELUDE_FAUNE	牧神の午後への前奏曲	Prélude à l'après-midi d'un faune
+
+WHOLE_TONE_SCALE	全音音階	Whole-tone scale
+
+IMPRESSIONISM_MUSIC	印象主義音楽	Impressionism in music
+
+MULTITRACK_RECORDING	オーバー・ダビング	Multitrack recording
+
+CHURCH_MODES	教会旋法	Gregorian mode
+
+SOLMIZATION		Solmization
+
+PENTATONIC_SCALE	五音音階	Pentatonic scale
+
+AL_FARABI	ファーラービー	Al-Farabi
+
+SCHOENBERG	アルノルト・シェーンベルク	Arnold Schoenberg
+
+TWELVE_TONE	十二音技法	Twelve-tone technique
+
+WEBERN_SYMPHONY_OP21	交響曲 (ヴェーベルン)	
+
+TOTAL_SERIALISM	トータル・セリエリズム	
+
+EURIDICE_PERI	エウリディーチェ	
+
+
+
+■ 照合メモ（TSVの外）
+
+・方法：対象115ノード（日なし114・英なし66）を Wikipedia API（ja・en）で照合。最終の記事名は全件、実在・非リダイレクト・非曖昧さ回避を確認済み（2026-12-20）。日本語名は主に英語記事の言語間リンクから取り、表記はリンク先の記事名どおり（例：フーゴ・リーマン、ブルー・ノート・スケール、トリスタンとイゾルデ (楽劇)）。
+
+・判断を添えておく採用：
+
+  - STAFF_NOTATION：「記譜法」ではなく五線そのものの記事（Staff (music)／五線譜）。グイードの譜線に合わせた。
+
+  - EQUAL_TEMPERAMENT：英「12 equal temperament」は Equal temperament へのリダイレクトなので、転送先の記事名を記入。日「十二平均律」も平均律へのリダイレクト。
+
+  - SYNCOPATION_SWING：シンコペーションの記事のみ（スウィング側は別記事）。
+
+  - BLUE_NOTE_SCALE：英は Blues scale、日はブルー・ノート・スケール（日記事の言語間リンク先は英 Blue note）。
+
+  - DANCE_SUITE：組曲／Suite (music)（バロックの舞曲組曲を含む総記事）。
+
+  - BASSO_CONTINUO：英は Figured bass（Basso continuo の転送先）、日は通奏低音。
+
+  - MULTITRACK_RECORDING：日はオーバー・ダビング（マルチトラック・レコーダーは機器の記事なので不採用）。
+
+  - CHURCH_MODES：英 Gregorian mode（日 教会旋法と言語間リンクで対応）。
+
+  - TOTAL_SERIALISM：日はトータル・セリエリズム（専用記事あり）。既存の英 Serialism はそのまま。
+
+  - GERMAN_LIED：日は歌曲（英 Lied からの言語間リンク先）。
+
+・空欄のまま残したもの（主なもの）：
+
+  - 別概念への転送・別概念の記事：FUNDAMENTAL_BASS（英は Root (chord) へ転送）、NONFUNCTIONAL_HARMONY（英は Function (music) へ転送）、IDEE_FIXE（英は Motif へ転送、Idée fixe は曖昧さ回避）、OPEN_FORM（英 Open form はヴェルフリンの美術用語）、THIRD_SIXTH_CONSONANCE（協和音の総記事のみ）、TAPE_MANIPULATION（英 Tape music は Electroacoustic music へ転送、日 テープ音楽はジャンルの記事）。
+
+  - 曲集・連作の記事しかない作品：VOILES（Préludes (Debussy) のみ）、KLAVIERSTUCK_XI（Klavierstücke (Stockhausen) のみ）。
+
+  - 範囲の合う記事が見つからない：GREEK_MODES（候補 Octave species／Musical system of ancient Greece はどちらも範囲が違う）、CHROMATIC_HARMONY の日（半音階は音階の記事）、SOLMIZATION の日（音名と階名への転送）。
+
+  - 記事が見つからない：LE_ISTITUTIONI_HARMONICHE、QUAM_PULCHRA_ES、MARTINU_FANTASIA_H301、PROJECTION_1、NEKROLOG（英日とも）、および英記事に日本語の言語間リンクが無い作品・人物（PHILIPPE_DE_VITRY、CHOPIN_NOCTURNES_OP9、MODAL_RHYTHM、MAGNUS_LIBER_ORGANI、NUPER_ROSARUM_FLORES、CONTENANCE_ANGLOISE、OLD_HALL_MANUSCRIPT、NADIA_REISENBERG、SCHOENBERG_SUITE_OP25、STRUCTURES_I、KREUZSPIEL、TRIO_FOR_STRINGS、IN_C、ITS_GONNA_RAIN、DRUMMING_REICH、EINSTEIN_ON_THE_BEACH、MUSIC_OF_CHANGES、TINTINNABULI、FUR_ALINA、TABULA_RASA、LE_NUOVE_MUSICHE）。日本語名での直接検索も一部試したが該当なし。
+
+・既存値について（変更はしていない）：NEW_YORK_SCHOOL_MUSIC の既存英記事 New York School (art) は美術の記事で、日本語側（ニューヨーク・スクール）も美術のため日は空欄のまま。既存値の見直しは別途。
+
+
