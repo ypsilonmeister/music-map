@@ -7949,7 +7949,7 @@
    "year": 1300,
    "yearConf": "推定",
    "source": null,
-   "step": 24,
+   "step": 25,
    "wiki": "三弦",
    "wiki_en": "Sanxian",
    "field_en": "Folk & Traditional",
@@ -7969,7 +7969,7 @@
    "year": 1477,
    "yearConf": "推定",
    "source": null,
-   "step": 24,
+   "step": 25,
    "wiki": "三線",
    "wiki_en": "Sanshin",
    "field_en": "Folk & Traditional",
@@ -7979,6 +7979,26 @@
    "nobel": null,
    "nobel_en": null,
    "desc_en": "A Ryukyuan three-stringed plucked lute established by the late 15th century; transmitted to Sakai around 1558–1559, becoming the direct origin of the Japanese shamisen."
+  },
+  {
+   "id": "PRAN_NATH",
+   "name": "プラン・ナート（人物）",
+   "field": "民族・伝統",
+   "group": "民族・伝統",
+   "desc": "キラナ・ガラナのカヤール歌手（1918–1996）。1970年に渡米し、ラ・モンテ・ヤングとテリー・ライリーを弟子に、北インド声楽を米国の実験音楽に伝えた。",
+   "year": 1918,
+   "yearConf": "確定",
+   "source": null,
+   "step": 24,
+   "wiki": "プラン・ナート",
+   "wiki_en": "Pran Nath (musician)",
+   "field_en": "Folk & Traditional",
+   "name_en": "Pran Nath",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "Kirana-gharana khayal singer (1918–1996) who came to the US in 1970 and taught La Monte Young and Terry Riley, bringing North Indian vocal music into American experimental music."
   }
  ],
  "edges": [
@@ -14360,7 +14380,7 @@
    "source": null,
    "year": 1814,
    "yearConf": "確定",
-   "step": 24
+   "step": 25
   },
   {
    "s": "SANXIAN",
@@ -14371,7 +14391,7 @@
    "source": null,
    "year": 1477,
    "yearConf": "推定",
-   "step": 24
+   "step": 25
   },
   {
    "s": "SANSHIN",
@@ -14382,7 +14402,7 @@
    "source": null,
    "year": 1560,
    "yearConf": "推定",
-   "step": 24
+   "step": 25
   },
   {
    "s": "NOH_MUSIC",
@@ -14394,6 +14414,94 @@
    "year": 1603,
    "yearConf": "推定",
    "step": 7
+  },
+  {
+   "s": "TALA",
+   "t": "OLIVIER_MESSIAEN",
+   "type": "可能にした",
+   "basis": "メシアンはシャールンガデーヴァの120のデーシー・ターラ（ラヴィニャック百科所収）から付加価値・不正確な拡大縮小・逆行不能リズムを導き、『わが音楽語法』（1944）に明記した。ターラの周期としての用法ではなく、個々のリズム型の転用。",
+   "basis_en": "From Sharngadeva’s 120 deshi-talas (via Lavignac’s Encyclopédie) Messiaen derived added values, inexact augmentation and non-retrogradable rhythms, as stated in Technique de mon langage musical (1944); he used the patterns, not the tala cycle.",
+   "source": null,
+   "year": 1944,
+   "yearConf": "確定",
+   "step": 15
+  },
+  {
+   "s": "TALA",
+   "t": "ADDITIVE_PROCESS",
+   "type": "可能にした",
+   "basis": "グラスは『チャパクァ』（1965〜66）の記譜でアッラ・ラカーの演奏から2と3の連なりと16拍の周期を見いだし、加算的過程を作ったと述べる。本人はのちにインド音楽を加算的と読んだのは狭い読みだったと認めている。",
+   "basis_en": "Glass says he built his additive process from the groupings of twos and threes and the 16-beat cycle he found while notating Shankar’s Chappaqua score with Alla Rakha (1965–66); he later called the additive reading of Indian music a narrow one.",
+   "source": null,
+   "year": 1968,
+   "yearConf": "推定",
+   "step": 21
+  },
+  {
+   "s": "TABLA",
+   "t": "SGT_PEPPER",
+   "type": "実現",
+   "basis": "収録曲「ウィズイン・ユー・ウィズアウト・ユー」（1967年録音）でタブラがティーンタール（16拍）とジャプタール（10拍）を刻む。",
+   "basis_en": "On “Within You Without You” (recorded 1967) the tabla keeps tintal (16 beats) and jhaptal (10 beats).",
+   "source": null,
+   "year": 1967,
+   "yearConf": "確定",
+   "step": 18
+  },
+  {
+   "s": "TANPURA",
+   "t": "SGT_PEPPER",
+   "type": "実現",
+   "basis": "同曲はタンプーラ3台の持続音を土台に録音された。",
+   "basis_en": "The same track was built on a drone of three tamburas.",
+   "source": null,
+   "year": 1967,
+   "yearConf": "確定",
+   "step": 18
+  },
+  {
+   "s": "TANPURA",
+   "t": "DRONE_SUSTAIN_TECH",
+   "type": "可能にした",
+   "basis": "ヤングは、アリー・アクバル・カーンの録音のタンブーラの音を『弦楽三重奏曲』（1958）など持続音作品への主要な影響の一つに挙げる（Boon 2001 の報告）。",
+   "basis_en": "Young credits the tambura sound on an early Ali Akbar Khan recording as a major influence on his sustained-tone pieces such as Trio for Strings (1958), as reported by Boon (2001).",
+   "source": null,
+   "year": 1958,
+   "yearConf": "推定",
+   "step": 21
+  },
+  {
+   "s": "PRAN_NATH",
+   "t": "LA_MONTE_YOUNG",
+   "type": "師弟",
+   "basis": "ヤングとザジーラは1970年にプラン・ナートを米国に招き、正式な弟子となって1996年まで師事した。",
+   "basis_en": "Young and Zazeela brought Pran Nath to the US in 1970 and became his formal disciples until his death in 1996.",
+   "source": null,
+   "year": 1970,
+   "yearConf": "確定",
+   "step": 24
+  },
+  {
+   "s": "PRAN_NATH",
+   "t": "TERRY_RILEY",
+   "type": "師弟",
+   "basis": "ライリーは1970年5月にプラン・ナートに入門し、同年9月から師事のため渡印した。",
+   "basis_en": "Riley took formal initiation with Pran Nath in May 1970 and went to India that September to study with him.",
+   "source": null,
+   "year": 1970,
+   "yearConf": "確定",
+   "step": 24
+  },
+  {
+   "s": "PRAN_NATH",
+   "t": "KHAYAL",
+   "type": "帰属",
+   "basis": "キラナ・ガラナのカヤール歌手。アブドゥル・ワーヒド・カーンに師事した。",
+   "basis_en": "A khayal singer of the Kirana gharana and disciple of Abdul Wahid Khan.",
+   "source": null,
+   "year": 1937,
+   "yearConf": "推定",
+   "step": 24
   }
  ],
  "palette": {

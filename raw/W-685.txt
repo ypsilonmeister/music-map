@@ -1,0 +1,95 @@
+W-685 音楽マップ 衛星接続1 インド11件（かなめ、2026-12-21）
+
+
+
+■ 結論
+
+対象クラスタ（RAGA／TALA／TANPURA／DHRUPAD／KHAYAL／HINDUSTANI_MUSIC／CARNATIC_MUSIC／TYAGARAJA／TABLA／MRIDANGAM／SARASVATI_VEENA）は、music-map の現行 CSV（400行＝399ノード・583エッジ、Bard ~/workspace/kaname/music-map を pull して確認）で、本体388件とつながらない11件の成分になっている。
+
+本体へつなぐエッジ7本と新規ノード1件（プラン・ナート）を提案する。採用すれば11件はすべて本体へつながる（クラスタ内の既存エッジ経由）。
+
+
+
+■ 確認できた事実（出典つき）
+
+1. メシアンはラヴィニャック『音楽百科事典』所収の表で、シャールンガデーヴァ『サンギータ・ラトナーカラ』の120のデーシー・ターラを知り、付加価値・不正確な拡大縮小・逆行不能リズムを導いた。『わが音楽語法』（1944）第2章で明記。出典：Messiaen, Technique de mon langage musical（英訳 monoskop 所収 PDF）、College Music Symposium vol.40「Messiaen as Teacher of Analysis」、Reindl, Analytical Approaches to World Musics 11.2 (2023)。
+
+2. グラスは1965〜66年パリで映画『チャパクァ』のシャンカルの音楽を記譜する仕事をし、アッラ・ラカーの指摘のもとで小節線を外して2と3の連なりと16拍の周期（ターラ）を見いだし、そこから「加算的過程」を作った（『ツー・ペイジズ』1967/68で骨格的に示した）と本人が述べる。のちにアッラ・ラカーにタブラも習った。本人はのちに、インド音楽を加算的と読んだのは「狭い読み」で、実際は周期的だと述べている。出典：philipglass.com「Two Pages」解説、Red Bull Music Academy 講演録（Glass）、Tricycle インタビュー、IRCAM Ressources「Philip Glass 作品概観」。
+
+3. 『サージェント・ペパーズ』収録「ウィズイン・ユー・ウィズアウト・ユー」（1967年3〜4月録音）は、タンプーラ（ハリスン、アスピノール、カンサラ）とタブラ（アジア音楽サークルの奏者）で録られ、タブラは16拍のティーンタールと10拍のジャプタールを刻む。出典：The Beatles Bible（録音記録・Lewisohn 引用）、Skidmore 大学講義資料（Dowlding 1989, Lewisohn 1988 に拠る）、Liverpool Philharmonic 2017 プレスリリース。
+
+4. ラ・モンテ・ヤングとマリアン・ザジーラは1970年にパンディット・プラン・ナート（キラナ・ガラナのカヤール歌手、1918–1996）を米国に招き、正式な弟子となった。テリー・ライリーも1970年5月に入門し、同年9月から師事のため渡印した。出典：Terry Riley「Remembering Guruji」、terryriley.net Bio、MELA Foundation、Marcus Boon「Pandit Pran Nath」、英語版・日本語版 Wikipedia「プラン・ナート」。
+
+5. ヤングは、初期のアリー・アクバル・カーンの録音で聴いたタンブーラ（タンプーラ）の音を、『弦楽三重奏曲』（1958）など持続音作品への主要な影響の一つに挙げている。出典：Marcus Boon「Pandit Pran Nath」（2001）。本人発言の二次報告で、一次の発言録は未確認。
+
+
+
+■ エッジ提案（8列TSV：始点／終点／種別／根拠／出所W番号（空欄）／関係年／年確度／basis_en）
+
+TALA	OLIVIER_MESSIAEN	可能にした	メシアンはシャールンガデーヴァの120のデーシー・ターラ（ラヴィニャック百科所収）から付加価値・不正確な拡大縮小・逆行不能リズムを導き、『わが音楽語法』（1944）に明記した。ターラの周期としての用法ではなく、個々のリズム型の転用。		1944	確定	From Sharngadeva's 120 deshi-talas (via Lavignac's Encyclopédie) Messiaen derived added values, inexact augmentation and non-retrogradable rhythms, as stated in Technique de mon langage musical (1944); he used the patterns, not the tala cycle.
+
+TALA	ADDITIVE_PROCESS	可能にした	グラスは『チャパクァ』（1965〜66）の記譜でアッラ・ラカーの演奏から2と3の連なりと16拍の周期を見いだし、加算的過程を作ったと述べる。本人はのちにインド音楽を加算的と読んだのは狭い読みだったと認めている。		1968	推定	Glass says he built his additive process from the groupings of twos and threes and the 16-beat cycle he found while notating Shankar's Chappaqua score with Alla Rakha (1965–66); he later called the additive reading of Indian music a narrow one.
+
+TABLA	SGT_PEPPER	実現	収録曲「ウィズイン・ユー・ウィズアウト・ユー」（1967年録音）でタブラがティーンタール（16拍）とジャプタール（10拍）を刻む。		1967	確定	On "Within You Without You" (recorded 1967) the tabla keeps tintal (16 beats) and jhaptal (10 beats).
+
+TANPURA	SGT_PEPPER	実現	同曲はタンプーラ3台の持続音を土台に録音された。		1967	確定	The same track was built on a drone of three tamburas.
+
+TANPURA	DRONE_SUSTAIN_TECH	可能にした	ヤングは、アリー・アクバル・カーンの録音のタンブーラの音を『弦楽三重奏曲』（1958）など持続音作品への主要な影響の一つに挙げる（Boon 2001 の報告）。		1958	推定	Young credits the tambura sound on an early Ali Akbar Khan recording as a major influence on his sustained-tone pieces such as Trio for Strings (1958), as reported by Boon (2001).
+
+PRAN_NATH	LA_MONTE_YOUNG	師弟	ヤングとザジーラは1970年にプラン・ナートを米国に招き、正式な弟子となって1996年まで師事した。		1970	確定	Young and Zazeela brought Pran Nath to the US in 1970 and became his formal disciples until his death in 1996.
+
+PRAN_NATH	TERRY_RILEY	師弟	ライリーは1970年5月にプラン・ナートに入門し、同年9月から師事のため渡印した。		1970	確定	Riley took formal initiation with Pran Nath in May 1970 and went to India that September to study with him.
+
+PRAN_NATH	KHAYAL	帰属	キラナ・ガラナのカヤール歌手。アブドゥル・ワーヒド・カーンに師事した。		1937	推定	A khayal singer of the Kirana gharana and disciple of Abdul Wahid Khan.
+
+
+
+（PRAN_NATH→KHAYAL の年は入門期の目安。資料により師事開始年が揺れるため推定。この1本は新規ノードを本体側に結ぶのでなく、衛星側へ結ぶ要の線。）
+
+
+
+■ ノード提案（15列TSV：id／名前／分野／一言／発見年／年確度／出所W番号／wiki／name_en／desc_en／epoch／nobel／wiki_en／epoch_en／nobel_en）
+
+PRAN_NATH	プラン・ナート（人物）	民族・伝統	キラナ・ガラナのカヤール歌手（1918–1996）。1970年に渡米し、ラ・モンテ・ヤングとテリー・ライリーを弟子に、北インド声楽を米国の実験音楽に伝えた。	1918	確定		プラン・ナート	Pran Nath (person)	Kirana-gharana khayal singer (1918–1996) who came to the US in 1970 and taught La Monte Young and Terry Riley, bringing North Indian vocal music into American experimental music.			Pran Nath (musician)		
+
+
+
+新規ノードを入れる理由：ヤング・ライリーとインド声楽の関係は記録のある師弟関係で、人物↔人物の線は師弟に限る規則のため、師の人物ノードが要になる。
+
+
+
+■ 見送りとメモ
+
+- ラヴィ・シャンカル：グラスとは雇用・共同作業で師弟ではない。ハリスン（ノードなし）の師だが、ハリスンを新規に足すほどの必要はない（SGT_PEPPER への楽器の線で足りる）。ノード化は見送り。
+
+- ジョン・コルトレーン：曲「India」（1961）や1965年のシャンカルとの面会は記録があるが、継続的な師弟とまでは言いにくい。見送り。
+
+- ジョン・ケージ：ギーター・サラバイ（1946）からインドの音楽観を学んだ記録はあるが、対象11件のどれかへの具体的な線（技法・楽器）にならない。見送り。
+
+- スティーヴ・ライヒ：ガーナ・バリ由来でインドとの記録ある接点なし。見送り。
+
+- メシアンのカルナータカの36拍（『音楽と色彩とリズムの論考』）：CARNATIC_MUSIC→OLIVIER_MESSIAEN の線の候補だが、一次資料の該当頁を未確認。今回は見送り。
+
+- CARNATIC_MUSIC・TYAGARAJA・MRIDANGAM・SARASVATI_VEENA：本体ノードとの直接の記録ある線は見つからず。クラスタ内の既存エッジ（RAGA／TALA 経由）で本体へつながるので、無理につながない。
+
+- DHRUPAD：プラン・ナートはドゥルパドも歌ったとの記載（英語版 Wikipedia のジャンル欄）があるが、師弟系譜としてはカヤールが主。今回は KHAYAL の1本のみ。
+
+
+
+■ 未検証の事項と影響
+
+- TANPURA→DRONE_SUSTAIN_TECH は Boon の二次報告のみ。ヤング本人の一次発言（インタビュー原文）を確かめていない。採用時は年確度「推定」のまま、または保留でもよい。
+
+- TALA→ADDITIVE_PROCESS の関係年 1968 は『ツー・ペイジズ』の作曲年（本人も1967か1968と揺れる）。
+
+- 種別「可能にした」を技法→人物（TALA→OLIVIER_MESSIAEN）に使うのは既存の使い方と少し違う可能性がある。人物ノードを避けたい場合は、メシアンの技法ノード（未登録）を作る案になる。
+
+- 出典確認は Web 検索の抜粋で行い、各ページ全文は読んでいない（パラレル検索の抜粋で記述が一致することを確認）。
+
+
+
+■ 検証メモ
+
+- 成分計算：nodes_merged.csv と edges_merged.csv から無向グラフで連結成分を計算。現行は [388, 11] の2成分（依頼文の「衛星3成分19件」から他の衛星はすでに接続済み）。提案7本＋1ノードを足すと1成分（400ノード）になる。
+
+
