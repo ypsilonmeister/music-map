@@ -14233,6 +14233,39 @@
    "year": 1903,
    "yearConf": "推定",
    "step": 23
+  },
+  {
+   "s": "DRAWN_SOUND",
+   "t": "VARIOPHONE",
+   "type": "派生",
+   "basis": "ヴァリオフォンは描かれた音の光学式の実装で、回転するディスクに描いた波形を光で読み取って音にする。描いた図形そのものを音源にするという描かれた音の原理を、楽器の形に発展させた。",
+   "basis_en": "The Variophone is an optical implementation of drawn sound: waveforms drawn on a rotating disc are read by light and turned into sound. It develops the drawn-sound principle — the drawn figure itself as the sound source — into an instrument.",
+   "source": null,
+   "year": 1931,
+   "yearConf": "確定",
+   "step": 14
+  },
+  {
+   "s": "DRAWN_SOUND",
+   "t": "ANS_SYNTH",
+   "type": "派生",
+   "basis": "ANSシンセサイザーは、ガラス板に描いた図形（スコア）を光電変換して音にする楽器で、描かれた音の系譜に属する。描く行為そのものが音を決めるという原理を、大規模な光電式シンセサイザーへ発展させた。",
+   "basis_en": "The ANS synthesizer turns figures (scores) drawn on glass plates into sound by photoelectric conversion",
+   "source": null,
+   "year": 1957,
+   "yearConf": "確定",
+   "step": 14
+  },
+  {
+   "s": "DRAWN_SOUND",
+   "t": "ORAMICS",
+   "type": "派生",
+   "basis": "オラミックスは、オラム自身が「描かれた音（drawn sound）」と位置づけた技法で、35mmフィルムに描いた図形を光電的に読み取って音と制御信号にする。描かれた音の原理を、作曲と音響制御の統合システムへ発展させた。",
+   "basis_en": "Oramics is a technique Oram herself described as \"drawn sound\": figures drawn on 35mm film are read photoelectrically to produce sound and control signals. It develops the drawn-sound principle into an integrated system for composition and sound control.",
+   "source": null,
+   "year": 1966,
+   "yearConf": "確定",
+   "step": 14
   }
  ],
  "palette": {
@@ -14252,7 +14285,8 @@
    "帰属": "#8be9fd",
    "系譜": "#6a8dff",
    "実現": "#ff8c42",
-   "可能にした": "#b388ff"
+   "可能にした": "#b388ff",
+   "派生": "#d4e157"
   }
  }
 }
