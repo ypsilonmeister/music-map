@@ -1,0 +1,59 @@
+中国戯曲クラスタ：本体への接続案
+
+崑曲・京劇・工尺譜・二胡の4件に、既存ノードだけで本体へつながる辺を1本ずつ提案。どれか1本で成分はつながるが、4本は別々の史料で裏づけられる。公開地図は未変更。
+
+照合：2026-12-21の公開版397ノード・575辺。無向成分は378・11・4・4。4辺の仮追加で397ノード・579辺、成分382・11・4となり、対象4件が本体に入る。重複・未定義端点なし。
+
+
+
+エッジ提案（8列TSV）
+
+始点	終点	種別	根拠	出所W番号	関係年	年確度	basis_en
+
+PENTATONIC_SCALE	KUNQU	可能にした	1746年刊の『九宮大成南北詞宮譜』が記録する崑曲の南曲では、五音音階が旋律の骨格を成し、七音を用いる北曲とは区別される。		1746	確定	The 1746 printed edition of the Jiugong Dacheng documents a pentatonic melodic framework for Kunqu’s southern airs, in contrast to the seven-note northern airs.
+
+GONGCHE_NOTATION	GUZHENG	可能にした	1814年編纂の『絃索備考』巻五は、箏の13曲を工尺譜の音名と弦番号・奏法符号を組み合わせて書き留めた。		1814	確定	Volume five of Xiansuo Beikao, compiled in 1814, records thirteen zheng pieces using gongche pitch signs, string numbers, and playing instructions.
+
+PENTATONIC_SCALE	ERHU	実現	劉天華が1928年に作曲した二胡独奏曲『良宵』では、五音音階が独奏旋律に使われている。		1928	確定	Liu Tianhua used the Chinese pentatonic scale in the melody of his 1928 erhu solo Liangxiao (Nocturnal Peace).
+
+STAFF_NOTATION	PEKING_OPERA	可能にした	1930年に梅蘭芳が寄贈した『梅蘭芳歌曲譜』では、京劇『覇王別姫』の南梆子の唱段を五線譜と工尺譜の両方で読める。		1930	確定	In the collection of Mei Lanfang’s repertoire he donated in 1930, the nanbangzi aria from the Peking opera Farewell My Concubine can be read in both staff and gongche notation.
+
+新規ノード：なし。
+
+
+
+照合資料と年の採り方
+
+・崑曲：香港理工大学のデジタル版は南曲の五音と北曲の七音を区別。1746年は台湾国家図書館の所蔵本の刊年で、編纂・完成年の資料差とは区別する。五音を崑曲全体の規則にはしない。
+
+https://wapp.lib.polyu.edu.hk/ninemodes/intro-zh.html
+
+https://catalog.digitalarchives.tw/item/00/08/6e/c8.html
+
+・工尺譜：李姝涵による原譜研究（PDF第43ページ）。1814年は『絃索備考』の編纂年。巻五の工尺譜字・弦番号・奏法符号が根拠。工尺譜の発明年や古琴の減字譜との同一性は主張しない。
+
+https://rijtm.kcua.ac.jp/wp-content/uploads/2024/10/0dba94912de7a4ae5d596814eed9a5dd.pdf#page=43
+
+・二胡：シンガポール華楽団の公演プログラム（PDF第8ページ）。1928年と五音の使用は、劉天華の『良宵』に限る。全二胡作品の旋法・調弦、または西洋ヴァイオリンからの起源ではない。
+
+https://sco-prod.s3.ap-southeast-1.amazonaws.com/sco/20210828_Virtuoso%20Series%20II_Bow.pdf#page=8
+
+・京劇：ハワイ大学マノア校図書館所蔵の寄贈譜は、英語版に五線譜、中国語版に伝統記譜を収める。Joys Hoi Yan Cheungの原譜研究（本文25–26頁）で『覇王別姫』の南梆子と工尺譜を照合。1930年は所蔵本で確かめられる寄贈年。
+
+https://sites.google.com/hawaii.edu/100years-chinesestudies-uhm/building-a-strong-library-collection/origins-of-some-early-donations
+
+https://deepblue.lib.umich.edu/bitstream/2027.42/60665/1/jhcheung_1.pdf#page=44
+
+
+
+見送り
+
+・工尺譜→五線譜を「系譜」で結ばない。梅蘭芳譜は併記であり、記譜法が互いに派生した証拠ではない。
+
+・京劇における京胡を二胡一般と同一視しない。今回の二胡外部接続は独奏資料を用いる。
+
+・古琴の減字譜と工尺譜を同一視せず、同じ地域・類似した音色だけの線は追加しない。
+
+照合対象：https://ypsilonmeister.github.io/music-map/data.json
+
+

@@ -14266,6 +14266,50 @@
    "year": 1966,
    "yearConf": "確定",
    "step": 14
+  },
+  {
+   "s": "PENTATONIC_SCALE",
+   "t": "KUNQU",
+   "type": "可能にした",
+   "basis": "1746年刊の『九宮大成南北詞宮譜』が記録する崑曲の南曲では、五音音階が旋律の骨格を成し、七音を用いる北曲とは区別される。",
+   "basis_en": "The 1746 printed edition of the Jiugong Dacheng documents a pentatonic melodic framework for Kunqu’s southern airs, in contrast to the seven-note northern airs.",
+   "source": null,
+   "year": 1746,
+   "yearConf": "確定",
+   "step": 17
+  },
+  {
+   "s": "GONGCHE_NOTATION",
+   "t": "GUZHENG",
+   "type": "可能にした",
+   "basis": "1814年編纂の『絃索備考』巻五は、箏の13曲を工尺譜の音名と弦番号・奏法符号を組み合わせて書き留めた。",
+   "basis_en": "Volume five of Xiansuo Beikao, compiled in 1814, records thirteen zheng pieces using gongche pitch signs, string numbers, and playing instructions.",
+   "source": null,
+   "year": 1814,
+   "yearConf": "確定",
+   "step": 17
+  },
+  {
+   "s": "PENTATONIC_SCALE",
+   "t": "ERHU",
+   "type": "可能にした",
+   "basis": "劉天華が1928年に作曲した二胡独奏曲『良宵』では、五音音階が独奏旋律に使われている。",
+   "basis_en": "Liu Tianhua used the Chinese pentatonic scale in the melody of his 1928 erhu solo Liangxiao (Nocturnal Peace).",
+   "source": null,
+   "year": 1928,
+   "yearConf": "確定",
+   "step": 17
+  },
+  {
+   "s": "STAFF_NOTATION",
+   "t": "PEKING_OPERA",
+   "type": "可能にした",
+   "basis": "1930年に梅蘭芳が寄贈した『梅蘭芳歌曲譜』では、京劇『覇王別姫』の南梆子の唱段を五線譜と工尺譜の両方で読める。",
+   "basis_en": "In the collection of Mei Lanfang’s repertoire he donated in 1930, the nanbangzi aria from the Peking opera Farewell My Concubine can be read in both staff and gongche notation.",
+   "source": null,
+   "year": 1930,
+   "yearConf": "確定",
+   "step": 17
   }
  ],
  "palette": {
