@@ -141,7 +141,7 @@ RAMEAU,TRAITE_DE_L_HARMONIE,制作,ラモーの第一の理論書（1722年）,W
 RAMEAU,FUNDAMENTAL_BASS,発明,『和声論』で根音の連なりとしての基礎低音を提唱した,W-406,1722,確定,"He proposed the fundamental bass, a line of chord roots, in the Traité."
 TRIAD_THEORY,FUNDAMENTAL_BASS,可能にした,三和音を単位とみなす考えがあって初めて、転回形にも共通する根音が定義できた,W-406,1722,推定,Only once the triad was a unit could a root shared by its inversions be defined.
 HUGO_RIEMANN,FUNCTIONAL_HARMONY,発明,『簡易和声学』（1893年）で和音の機能という用語と枠組みを示した,W-406,1893,確定,He introduced the term and framework of harmonic function in Vereinfachte Harmonielehre (1893).
-FUNDAMENTAL_BASS,FUNCTIONAL_HARMONY,可能にした,根音の動きで進行を説明するラモーの方法を、リーマンは三つの機能に整理した,W-406,1893,推定,Riemann reorganised Rameau's root-motion account of progressions into three functions.
+FUNDAMENTAL_BASS,FUNCTIONAL_HARMONY,派生,根音の動きで進行を説明するラモーの方法を、リーマンは三つの機能に整理した,W-406,1893,推定,Riemann reorganised Rameau's root-motion account of progressions into three functions.
 MAJOR_MINOR_TONALITY,CLASSICAL_STYLE,可能にした,主音を中心とする明快な和声進行が、古典派の均整のとれた形式の土台になった,W-406,1750,推定,Clear harmonic progressions centred on the tonic underpinned the balanced forms of the Classical style.
 BAROQUE_MUSIC,CLASSICAL_STYLE,系譜,通奏低音と対位法の時代から、旋律と伴奏を分けた明快な様式へ移った,W-406,1750,推定,Music moved from the age of continuo and counterpoint to a clearer melody-and-accompaniment style.
 MAJOR_MINOR_TONALITY,CHROMATIC_HARMONY,可能にした,半音階和声は長短調の枠の中で解決を先送りする技法であり、調性を前提とする,W-406,1859,推定,Chromatic harmony delays resolution within major-minor tonality and presupposes it.
@@ -336,7 +336,7 @@ SCHOENBERG_SUITE_OP25,SECOND_VIENNESE_SCHOOL,帰属,師シェーンベルクの�
 ANTON_WEBERN,WEBERN_SYMPHONY_OP21,制作,ウェーベルン作曲（1927〜28年）。,W-478,1928,確定,Composed by Webern (1927-28).
 TWELVE_TONE,WEBERN_SYMPHONY_OP21,実現,ウェーベルン最初の十二音の管弦楽曲。,W-478,1928,確定,Webern's first twelve-tone orchestral work.
 WEBERN_SYMPHONY_OP21,SECOND_VIENNESE_SCHOOL,帰属,弟子ウェーベルンの十二音期の代表作。,W-478,1928,確定,A representative work of Webern's twelve-tone period.
-TWELVE_TONE,TOTAL_SERIALISM,可能にした,高さの音列の考え方を、長さ・強さ・音域などの他の要素へ広げた。,W-478,1951,推定,"The idea of the pitch row was extended to other elements such as duration, dynamics and register."
+TWELVE_TONE,TOTAL_SERIALISM,派生,高さの音列の考え方を、長さ・強さ・音域などの他の要素へ広げた。,W-478,1951,推定,"The idea of the pitch row was extended to other elements such as duration, dynamics and register."
 OLIVIER_MESSIAEN,PIERRE_BOULEZ,師弟,ブーレーズはパリ音楽院でメシアンに学んだ初期の弟子。,W-478,1944,推定,Boulez was one of Messiaen's early pupils at the Paris Conservatoire.
 OLIVIER_MESSIAEN,KARLHEINZ_STOCKHAUSEN,師弟,シュトックハウゼンは1952年にメシアンに学んだ。,W-478,1952,確定,Stockhausen studied with Messiaen in 1952.
 PIERRE_BOULEZ,STRUCTURES_I,制作,ブーレーズ作曲（1952年）。,W-478,1952,確定,Composed by Boulez (1952).
@@ -573,4 +573,4 @@ PELLEAS_ET_MELISANDE,IMPRESSIONISM_MUSIC,帰属,ドビュッシーの響きの�
 GAMELAN,PAGODES,系譜,ドビュッシーは1889年のパリ万博でジャワのガムランを聴き、『塔（パゴダ）』にその響きと重なり合う音型が写された（Philharmonie de Paris、College Music Symposium 52ほか）。,W-593,1903,推定,"Debussy heard Javanese gamelan at the 1889 Paris Exposition, and its sound and layered figures are reflected in Pagodes."
 DRAWN_SOUND,VARIOPHONE,派生,ヴァリオフォンは描かれた音の光学式の実装で、回転するディスクに描いた波形を光で読み取って音にする。描いた図形そのものを音源にするという描かれた音の原理を、楽器の形に発展させた。,,1931,確定,The Variophone is an optical implementation of drawn sound: waveforms drawn on a rotating disc are read by light and turned into sound. It develops the drawn-sound principle — the drawn figure itself as the sound source — into an instrument.
 DRAWN_SOUND,ANS_SYNTH,派生,ANSシンセサイザーは、ガラス板に描いた図形（スコア）を光電変換して音にする楽器で、描かれた音の系譜に属する。描く行為そのものが音を決めるという原理を、大規模な光電式シンセサイザーへ発展させた。,,1957,確定,The ANS synthesizer turns figures (scores) drawn on glass plates into sound by photoelectric conversion, and belongs to the drawn-sound lineage. It develops the principle that the act of drawing itself determines the sound into a large-scale photoelectronic synthesizer.
-DRAWN_SOUND,ORAMICS,派生,オラミックスは、オラム自身が「描かれた音（drawn sound）」と位置づけた技法で、35mmフィルムに描いた図形を光電的に読み取って音と制御信号にする。描かれた音の原理を、作曲と音響制御の統合システムへ発展させた。,,1966,確定,Oramics is a technique Oram herself described as "drawn sound": figures drawn on 35mm film are read photoelectrically to produce sound and control signals. It develops the drawn-sound principle into an integrated system for composition and sound control.
+DRAWN_SOUND,ORAMICS,派生,オラミックスは、オラム自身が「描かれた音（drawn sound）」と位置づけた技法で、35mmフィルムに描いた図形を光電的に読み取って音と制御信号にする。描かれた音の原理を、作曲と音響制御の統合システムへ発展させた。,,1966,確定,"Oramics is a technique Oram herself described as ""drawn sound"": figures drawn on 35mm film are read photoelectrically to produce sound and control signals. It develops the drawn-sound principle into an integrated system for composition and sound control."

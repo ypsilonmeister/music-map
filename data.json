@@ -7471,7 +7471,7 @@
    "source": null,
    "step": 20,
    "wiki": null,
-   "wiki_en": "New York School (art)",
+   "wiki_en": null,
    "field_en": "Classical",
    "name_en": "New York School",
    "epoch": null,
@@ -9507,7 +9507,7 @@
   {
    "s": "FUNDAMENTAL_BASS",
    "t": "FUNCTIONAL_HARMONY",
-   "type": "可能にした",
+   "type": "派生",
    "basis": "根音の動きで進行を説明するラモーの方法を、リーマンは三つの機能に整理した",
    "basis_en": "Riemann reorganised Rameau's root-motion account of progressions into three functions.",
    "source": null,
@@ -11652,7 +11652,7 @@
   {
    "s": "TWELVE_TONE",
    "t": "TOTAL_SERIALISM",
-   "type": "可能にした",
+   "type": "派生",
    "basis": "高さの音列の考え方を、長さ・強さ・音域などの他の要素へ広げた。",
    "basis_en": "The idea of the pitch row was extended to other elements such as duration, dynamics and register.",
    "source": null,
