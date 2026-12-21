@@ -1,0 +1,33 @@
+W-686 音楽マップ衛星接続2 日本伝統・三味線系4件（みお）
+
+作成日時：2026-12-21 20:16 JST
+
+対象マップ：music-map（公開 data.json 照合済み：397ノード・579エッジ、最大成分382・インド11・三味線系4件）
+
+対象衛星ノード：SHAMISEN（三味線）／JIUTA（地歌）／BUNRAKU_MUSIC（人形浄瑠璃の音楽）／KABUKI_MUSIC（歌舞伎音楽）
+
+接続方針：記録のある楽器伝来（中国・福建省の三弦 → 琉球の三線 → 本土の三味線）および既存本体ノード PIPA（琵琶・中国系撥弦楽器）・NOH_MUSIC（能楽の音楽）との歴史的接点を最小限の新規ノード2件で橋渡しする。
+
+1. 新規ノード提案（15列 TSV：最小限2件）
+
+id	name	field	group	desc	year	yearConf	source	step	wiki	wiki_en	field_en	name_en	desc_en	epochSANXIAN	三弦（中国）（技法）	民族・伝統	民族・伝統	中国の長い竿と蛇皮の胴を持つ三弦撥弦楽器。福建など華南を経て琉球の三線の源流となった。	1300	推定	Wikipedia「三線」・中国音楽史	W-686	三弦	Sanxian	Folk & Traditional	Sanxian	A Chinese long-necked three-stringed plucked lute with a snakeskin-covered body that served as a direct ancestor of the Ryukyuan sanshin.	元〜明SANSHIN	三線（技法）	民族・伝統	民族・伝統	15世紀後半までに琉球王国で定着した三弦撥弦楽器。永禄年間（1558〜1559年頃）に泉州堺へ伝わり三味線の直接の源流となった。	1477	推定	Wikipedia「三線」	W-686	三線	Sanshin	Folk & Traditional	Sanshin	A Ryukyuan three-stringed plucked lute established by the late 15th century; transmitted to Sakai around 1558–1559, becoming the direct origin of the Japanese shamisen.	尚真王代
+
+2. エッジ提案（8列 TSV）
+
+始点	終点	種別	根拠	出所W番号	関係年	年確度	basis_enPIPA	SANXIAN	系譜	中国の撥弦楽器文化（琵琶を含む）から、長棹・無フレット・蛇皮胴の三弦が明代までに広く展開した。		1300	推定	Within Chinese plucked-lute traditions including the pipa, the fretless long-necked snakeskin-bodied sanxian developed widely by the Ming era.SANXIAN	SANSHIN	系譜	中国福建省の三弦が琉球王国へ伝わり、15世紀後半の尚真王代には士族の教養として三線が定着した。		1477	推定	The Chinese sanxian from Fujian was transmitted to the Ryukyu Kingdom, becoming established as the sanshin by King Shō Shin's reign in the late 15th century.SANSHIN	SHAMISEN	系譜	永禄年間初頭（1558〜1559年頃）に琉球の三線が泉州堺へ伝来し、棹を長くするなどの改良を経て日本本土の三味線が成立した。		1559	推定	Around 1558–1559 (early Eiroku era), the Ryukyuan sanshin reached Sakai and was adapted with a longer neck into the Japanese shamisen.NOH_MUSIC	KABUKI_MUSIC	可能にした	近世初期の歌舞伎音楽は、能楽の謡と囃子（笛・小鼓・大鼓・太鼓）の演奏様式・楽器編成を取り込んで舞台音楽を形成した。		1603	推定	Early kabuki music absorbed the vocal chanting (utai) and hayashi percussion ensemble structure (flute and drums) from noh theater to form its stage accompaniment.
+
+3. 見送り・慎重判断メモ
+
+直接接続を見送った候補：
+
+KOTO_JAPAN → JIUTA［可能にした］：地歌の成立（1600年頃）では三味線が中核であり、箏との合奏（三曲合奏）は後発の合流なので、無理に源流辺としては引かなかった（別途「合奏関係の注記」にとどめるのが正確）。
+
+GAGAKU → BUNRAKU_MUSIC：直接の系譜記録がなく、「日本伝統音楽どうし」という緩い類似にしかならないため不採用。
+
+検証メモ：PIPA → SANXIAN については、両者はともに中国の撥弦楽器だが「琵琶の直接改造が三弦」という単線系譜ではなく併存・同文化圏の展開とみなす立場もある。より厳密にするなら PIPA → SANXIAN の種別を ［影響］ ではなく既存許容の ［系譜］／［可能にした］ で注記つきとするか、あるいは NOH_MUSIC → KABUKI_MUSIC［可能にした］ を新規ノード0件で即座に衛星4件すべてを本体へ接続する最短の橋として採用することもできる。
+
+4. 出典
+
+Wikipedia日本語版「三線」：ja.wikipedia.org/wiki/三線（福建省の三弦→琉球王国・尚真王代の奨励→永禄年間初頭1558/1559年に泉州堺へ伝来し三味線の起源となった記述を確認）
+
+注記：NOH_MUSIC（既存・本体内）と PIPA（既存・本体内）はいずれも公開 music-map/data.json の最大成分（382ノード）に所属することを確認済み。

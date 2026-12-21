@@ -7939,6 +7939,46 @@
    "nobel": null,
    "nobel_en": null,
    "desc_en": "Debussy's only completed opera, after Maeterlinck's play, premiered at the Opéra-Comique on 30 April 1902. It has no arias and moves in declamation that follows the rise and fall of the words."
+  },
+  {
+   "id": "SANXIAN",
+   "name": "三弦（中国）（技法）",
+   "field": "民族・伝統",
+   "group": "民族・伝統",
+   "desc": "中国の長い竿と蛇皮の胴を持つ三弦撥弦楽器。福建など華南を経て琉球の三線の源流となった。",
+   "year": 1300,
+   "yearConf": "推定",
+   "source": null,
+   "step": 24,
+   "wiki": "三弦",
+   "wiki_en": "Sanxian",
+   "field_en": "Folk & Traditional",
+   "name_en": "Sanxian",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "A Chinese long-necked three-stringed plucked lute with a snakeskin-covered body that served as a direct ancestor of the Ryukyuan sanshin."
+  },
+  {
+   "id": "SANSHIN",
+   "name": "三線（技法）",
+   "field": "民族・伝統",
+   "group": "民族・伝統",
+   "desc": "15世紀後半までに琉球王国で定着した三弦撥弦楽器。永禄年間（1558〜1559年頃）に泉州堺へ伝わり三味線の直接の源流となった。",
+   "year": 1477,
+   "yearConf": "推定",
+   "source": null,
+   "step": 24,
+   "wiki": "三線",
+   "wiki_en": "Sanshin",
+   "field_en": "Folk & Traditional",
+   "name_en": "Sanshin",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "A Ryukyuan three-stringed plucked lute established by the late 15th century; transmitted to Sakai around 1558–1559, becoming the direct origin of the Japanese shamisen."
   }
  ],
  "edges": [
@@ -14310,6 +14350,50 @@
    "year": 1930,
    "yearConf": "確定",
    "step": 17
+  },
+  {
+   "s": "GONGCHE_NOTATION",
+   "t": "SANXIAN",
+   "type": "可能にした",
+   "basis": "1814年編纂の『絃索備考』は、三弦を中心とする絃索合奏の13套曲を、工尺譜の音名と弦番号・奏法符号を組み合わせて書き留めた。",
+   "basis_en": "Xiansuo Beikao, compiled in 1814, records thirteen suites for the string ensemble centered on the sanxian, using gongche pitch signs combined with string numbers and playing instructions.",
+   "source": null,
+   "year": 1814,
+   "yearConf": "確定",
+   "step": 24
+  },
+  {
+   "s": "SANXIAN",
+   "t": "SANSHIN",
+   "type": "系譜",
+   "basis": "中国福建省の三弦が琉球王国へ伝わり、15世紀後半の尚真王代には士族の教養として三線が定着した。",
+   "basis_en": "The Chinese sanxian from Fujian was transmitted to the Ryukyu Kingdom, becoming established as the sanshin by King Shō Shin’s reign in the late 15th century.",
+   "source": null,
+   "year": 1477,
+   "yearConf": "推定",
+   "step": 24
+  },
+  {
+   "s": "SANSHIN",
+   "t": "SHAMISEN",
+   "type": "系譜",
+   "basis": "永禄年間初頭（1558〜1559年頃）に琉球の三線が泉州堺へ伝来し、棹を長くするなどの改良を経て日本本土の三味線が成立した。",
+   "basis_en": "Around 1558–1559 (early Eiroku era), the Ryukyuan sanshin reached Sakai and was adapted with a longer neck into the Japanese shamisen.",
+   "source": null,
+   "year": 1560,
+   "yearConf": "推定",
+   "step": 24
+  },
+  {
+   "s": "NOH_MUSIC",
+   "t": "KABUKI_MUSIC",
+   "type": "可能にした",
+   "basis": "近世初期の歌舞伎音楽は、能楽の謡と囃子（笛・小鼓・大鼓・太鼓）の演奏様式・楽器編成を取り込んで舞台音楽を形成した。",
+   "basis_en": "Early kabuki music absorbed the vocal chanting (utai) and hayashi percussion ensemble structure (flute and drums) from noh theater to form its stage accompaniment.",
+   "source": null,
+   "year": 1603,
+   "yearConf": "推定",
+   "step": 7
   }
  ],
  "palette": {
