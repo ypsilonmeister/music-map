@@ -183,6 +183,21 @@ export const TYPE_LABELS = {
   '派生': { ja: '派生', en: 'Derived' },
 };
 
+// ノード種別ごとの形状（map-engine Issue #27）。人物=球／作品=板／技法・要素=八面体／様式=リング。
+export const TYPE_SHAPES = {
+  '人物': { shape: 'sphere', ja: '人物', en: 'Person' },
+  '作品': { shape: 'plate', ja: '作品', en: 'Work' },
+  '技法': { shape: 'octahedron', ja: '技法', en: 'Technique' },
+  '様式': { shape: 'ring', ja: '様式', en: 'Style' },
+  '要素': { shape: 'octahedron', ja: '要素', en: 'Element' },
+};
+
+// 種別はノード名末尾の（種別）から読む（data.json に種別フィールドが無いため）。
+export const NODE_TYPE_OF = node => {
+  const m = /（([^）]+)）$/.exec(node.name || '');
+  return m ? m[1] : null;
+};
+
 export const GROUP_LABELS = {
   '数学': { ja: '数学', en: 'Math' },
   '物理': { ja: '物理', en: 'Physics' },
